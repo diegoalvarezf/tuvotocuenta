@@ -171,13 +171,14 @@
     "nombre": "Escaños en Blanco para Dejar Escaños Vacíos",
     "circunscripciones": 12,
     "web": "https://escanos.org",
-    "documentos": [
-      {
-        "titulo": "Artículo único (web)",
-        "url": "https://escanos.org/conocenos/programa-electoral-de-escanos-en-blanco/"
-      }
-    ],
-    "programa": null
+    "documentos": [],
+    "programa": {
+      "titulo": "Programa electoral: artículo único (página web)",
+      "url": "https://escanos.org/conocenos/programa-electoral-de-escanos-en-blanco/",
+      "archivo": "https://web.archive.org/web/20261129101724/https://escanos.org/conocenos/programa-electoral-de-escanos-en-blanco/",
+      "fecha": "2026-11-29",
+      "web": true
+    }
   },
   {
     "siglas": "FE de las JONS",

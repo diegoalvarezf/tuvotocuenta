@@ -101620,5 +101620,23 @@
     "pagina": 49,
     "concreta": false,
     "revisada": true
+  },
+  {
+    "partido": "Escaños en Blanco",
+    "tema": "Otros",
+    "resumen": "No tomar posesión de los escaños que obtenga: sus candidatos elegidos no adquirirán la condición plena de diputado.",
+    "cita": "No tomaremos posesión del cargo. Nuestros candidatos, si resultan elegidos, no adquirirán la condición plena de diputado",
+    "pagina": 1,
+    "concreta": true,
+    "revisada": true
+  },
+  {
+    "partido": "Escaños en Blanco",
+    "tema": "Otros",
+    "resumen": "No solicitar ni aceptar subvenciones públicas, en particular las que se dan por escaños, votos y envío de propaganda electoral.",
+    "cita": "Asimismo, el partido Escaños en Blanco ni solicitará ni aceptará subvenciones públicas (en particular las adjudicables por escaños, votos y envío de propaganda electoral)",
+    "pagina": 1,
+    "concreta": true,
+    "revisada": true
   }
 ]
