@@ -30,6 +30,8 @@ export interface Candidatura {
   grupo: string;
   votos: number;
   escanos: number;
+  // Solo en los resultados de 2026: siglas con que la misma candidatura figura en 2023, si se escribían distinto
+  siglas2023?: string;
 }
 
 export interface Provincia {

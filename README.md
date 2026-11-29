@@ -80,7 +80,7 @@ Todos los datos salen de fuentes oficiales mediante los scripts de `scripts/`. L
 | Programas nuevos en las webs oficiales | `rastrear-programas.mjs` | Webs de las formaciones |
 | Texto de un programa por página | `programa-paginas.mjs`, `programa-web.mjs` | PDF o página web oficial |
 | Propuestas de un programa | `programa-extraer.mjs`, `propuestas-incorporar.mjs` | Programa oficial |
-| Resultados del 29 de noviembre | `resultados-2026.mjs` | Ministerio del Interior |
+| Resultados del 29 de noviembre | `avance-2026.mjs`, `resultados-2026.mjs` | Ministerio del Interior (web de resultados provisionales) |
 | Icono e imágenes para compartir | `favicon.mjs`, `og.mjs` | La propia web |
 
 Ejemplo, votaciones del Congreso:
@@ -108,10 +108,14 @@ La web solo publica las propuestas que una persona ha marcado como `revisada: tr
 
 ### Noche electoral
 
-Cuando haya resultados, se convierten al formato de `congreso-2023.json` y se ejecuta:
+`avance-2026.mjs` lee el avance del Congreso de la web oficial de resultados del Ministerio del Interior y lo convierte al formato de `congreso-2023.json`. Comprueba las 52 provincias, que las candidaturas coinciden con las proclamadas y que los escaños salen de aplicar D'Hondt a los votos, y escribe la orden siguiente con el porcentaje escrutado:
 
 ```bash
-node scripts/resultados-2026.mjs provincias-2026.json 99.5 provisional <url-fuente> "Ministerio del Interior, avance de resultados"
+node scripts/avance-2026.mjs provincias-2026.json
+```
+
+```bash
+node scripts/resultados-2026.mjs provincias-2026.json 99.5 provisional https://resultados.29neleccionesgenerales.es "Ministerio del Interior, resultados provisionales"
 ```
 
 El script comprueba que los escaños de cada provincia coinciden con el Real Decreto 806/2026. Al existir `src/data/congreso-2026.json`, cada provincia muestra el resultado comparado con 2023 y los tests verifican que el reparto cuadra con la ley D'Hondt.

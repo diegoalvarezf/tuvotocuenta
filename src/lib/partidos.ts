@@ -3,15 +3,16 @@
 const COLORES: [RegExp, string][] = [
   [/PSOE|PSC/, '#e1251b'],
   [/^PP$/, '#1d6fc4'],
-  [/^VOX$/, '#5bb031'],
-  [/SUMAR|Frente Amplio/, '#d6336c'],
-  [/^Podemos$/i, '#6b2a7c'],
+  [/^VOX$/i, '#5bb031'],
+  // Frente Amplio se presenta con otros nombres en algunas provincias (FA, Comuns-Front Ampli, Fronte Ampla…)
+  [/SUMAR|Frente Ampli|Front Ampli|^FA$|^ARAMÉS/i, '#d6336c'],
+  [/^Podemos$|^PAZ, ?CASA Y TRABAJO$/i, '#6b2a7c'],
   [/^ERC/, '#f2a516'],
-  [/JUNTS/, '#16b3a6'],
-  [/Bildu/, '#a3b818'],
+  [/JUNTS|^JxCat/i, '#16b3a6'],
+  [/Bildu/i, '#a3b818'],
   [/PNV/, '#2f7d3e'],
   [/B\.?N\.?G/, '#6aa9d8'],
-  [/^CCa/, '#e9c600'],
+  [/^CCa|-CCa$/, '#e9c600'],
   [/U\.?P\.?N/, '#30489a'],
 ];
 

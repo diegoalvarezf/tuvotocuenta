@@ -97,7 +97,7 @@ const senado23 = (senado2023.provincias.find((x) => x.id === p.id)?.circunscripc
               <td class="num cifra">{n(c.votos)}</td>
               <td class="num cifra">{pct(c.votos / r26.votosValidos)}</td>
               <td class="num cifra">{c.escanos || '–'}</td>
-              <td class="num cifra suave">{cambio(c.siglas, c.escanos)}</td>
+              <td class="num cifra suave">{cambio(c.siglas2023 ?? c.siglas, c.escanos)}</td>
             </tr>
           ))}
           {otros26 > 0 && (
