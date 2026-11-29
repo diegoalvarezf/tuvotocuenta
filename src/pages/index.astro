@@ -6,7 +6,7 @@ import Hemiciclo from '../components/Hemiciclo.astro';
 import congreso2023 from '../data/congreso-2023.json';
 import votaciones from '../data/votaciones.json';
 import propuestas from '../data/propuestas.json';
-import { provincias } from '../lib/provincias';
+import { provincias, resultados2026 } from '../lib/provincias';
 import senado2026 from '../data/senado-2026.json';
 
 const n = (x: number) => x.toLocaleString('es-ES', { useGrouping: 'always' } as Intl.NumberFormatOptions);
@@ -29,6 +29,16 @@ const reparto = [...grupos.values()].map((g) => {
   return { siglas, nombre: NOMBRES[siglas] ?? siglas, escanos: g.escanos };
 });
 
+// Resultado del 29 de noviembre, si ya se ha cargado: el total nacional que da Interior
+const NOMBRES_2026: Record<string, string> = { FA: 'Frente Amplio', VOX: 'Vox', PODEMOS: 'Podemos', JxCat: 'Junts', 'EAJ-PNV': 'PNV', 'EH BILDU': 'EH Bildu', 'B.N.G.': 'BNG', 'CCa-1ºCAN': 'CCa' };
+const t26 = resultados2026?.total;
+const reparto26 = t26 ? t26.candidaturas.filter((c) => c.escanos > 0).map((c) => ({ siglas: c.siglas, nombre: NOMBRES_2026[c.siglas] ?? c.siglas, escanos: c.escanos, votos: c.votos })) : [];
+const hora26 = resultados2026
+  ? new Date(resultados2026.actualizado).toLocaleString('es-ES', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Madrid' })
+  : '';
+const pct = (x: number) => `${(x * 100).toLocaleString('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 })} %`;
+const en2023 = [...reparto].sort((a, b) => b.escanos - a.escanos).map((r) => `${r.nombre} ${r.escanos}`).join(', ');
+
 // Cifras de cada sección
 const porEscano = (p: (typeof provincias)[number]) => Math.round(p.votosValidos / p.escanos2023);
 const extremos = [...provincias].sort((a, b) => porEscano(a) - porEscano(b));
@@ -44,7 +54,38 @@ const senadores = senado2026.provincias.flatMap((p) => p.circunscripciones).redu
   <p class="entradilla">Toda la información para votar, en un solo sitio y fácil de leer. Sin interpretaciones, directa de la fuente.</p>
   <TuProvincia />
 
-  <section class="congreso" aria-labelledby="congreso-titulo">
+  {t26 && resultados2026 && (
+    <section class="congreso resultado" aria-labelledby="resultado-titulo">
+      <p class="antetitulo">Elecciones del 29 de noviembre</p>
+      <h2 id="resultado-titulo">{resultados2026.provisional ? 'Resultado provisional' : 'Resultado definitivo'}</h2>
+      <p class="estado suave">
+        {resultados2026.provisional && `Escrutado el ${resultados2026.escrutado.toLocaleString('es-ES')} % · `}actualizado el {hora26}
+      </p>
+      <Hemiciclo reparto={reparto26} etiqueta={`Congreso tras el 29 de noviembre: ${reparto26.map((r) => `${r.nombre} ${r.escanos}`).join(', ')}`} />
+      <p class="pie-grafico suave">La mayoría absoluta son 176 escaños.</p>
+      <table class="tabla-26">
+        <thead>
+          <tr><th>Candidatura</th><th class="num">Votos</th><th class="num">%</th><th class="num">Escaños</th></tr>
+        </thead>
+        <tbody>
+          {reparto26.map((c) => (
+            <tr>
+              <td>{c.nombre}</td>
+              <td class="num cifra">{n(c.votos)}</td>
+              <td class="num cifra">{pct(c.votos / t26.votosValidos)}</td>
+              <td class="num cifra">{c.escanos}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <span class="fuente-26">Fuente: <a href={resultados2026.fuente.url} target="_blank" rel="noopener">{resultados2026.fuente.nombre}</a></span>
+      <p class="pie-grafico suave">En 2023: {en2023}.</p>
+      <Fuente de="resultados2023" calculo />
+      <a class="a-senado" href="/tu-voto"><span class="subrayado">El resultado en tu provincia</span> <span aria-hidden="true">→</span></a>
+    </section>
+  )}
+
+  <section class="congreso" aria-labelledby="congreso-titulo" hidden={Boolean(t26)}>
     <p class="antetitulo">Domingo 29 de noviembre</p>
     <h2 id="congreso-titulo">Se eligen los 350 escaños del Congreso</h2>
     <Fuente de="convocatoria2026" />
@@ -92,6 +133,14 @@ const senadores = senado2026.provincias.flatMap((p) => p.circunscripciones).redu
   .congreso h2 { margin: 4px 0 0; font-size: 28px; }
   .congreso :global(.hemiciclo) { margin-top: 18px; }
   .pie-grafico { font-size: 13px; margin: 12px 0 0; }
+  .congreso[hidden] { display: none; }
+  .estado { font-size: 14px; margin: 6px 0 0; }
+  .tabla-26 { width: 100%; border-collapse: collapse; font-size: 14px; margin-top: 14px; }
+  .tabla-26 th { text-align: left; font-weight: 500; color: var(--suave); font-size: 13px; padding: 8px 0; border-bottom: 1px solid var(--linea); }
+  .tabla-26 td { padding: 9px 0; border-bottom: 1px solid var(--linea); }
+  .tabla-26 .num { text-align: right; padding-left: 8px; white-space: nowrap; }
+  .fuente-26 { display: block; margin-top: 8px; font-size: 13px; color: var(--suave); }
+  .fuente-26 a { color: var(--suave); }
   .a-senado { display: block; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--linea); font-size: 15px; text-decoration: none; }
   .a-senado .subrayado { text-decoration: underline; text-underline-offset: 3px; }
 

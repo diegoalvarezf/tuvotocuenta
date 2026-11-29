@@ -13,7 +13,14 @@ if (!entrada || !escrutado || !['provisional', 'definitivo'].includes(estado) ||
   process.exit(1);
 }
 
-const provincias = JSON.parse(readFileSync(entrada, 'utf8'));
+// La entrada es la lista de provincias o, si viene de avance-2026.mjs, { total, provincias } con el total nacional de Interior
+const leido = JSON.parse(readFileSync(entrada, 'utf8'));
+const provincias = Array.isArray(leido) ? leido : leido.provincias;
+const total = Array.isArray(leido) ? null : leido.total;
+if (total) {
+  const suma = total.candidaturas.reduce((s, c) => s + c.escanos, 0);
+  if (suma !== 350) throw new Error(`El total nacional suma ${suma} escaños, no 350`);
+}
 for (const e of escanos2026) {
   const p = provincias.find((x) => x.id === e.id);
   if (!p) throw new Error(`Falta la provincia ${e.nombre}`);
@@ -27,6 +34,7 @@ const salida = {
   provisional: estado === 'provisional',
   actualizado: new Date().toISOString(),
   fuente: { nombre, url },
+  ...(total && { total }),
   provincias,
 };
 writeFileSync('src/data/congreso-2026.json', JSON.stringify(salida, null, 2) + '\n');

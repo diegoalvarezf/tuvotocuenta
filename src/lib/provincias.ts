@@ -19,6 +19,8 @@ export interface Resultados2026 {
   provisional: boolean;
   actualizado: string;
   fuente: { nombre: string; url: string };
+  // Total nacional que da Interior, con las candidaturas agrupadas por partido
+  total?: { censo: number; votantes: number; blanco: number; nulos: number; votosValidos: number; candidaturas: Candidatura[] };
   provincias: DatosProvincia[];
 }
 const archivo2026 = import.meta.glob<Resultados2026>('../data/congreso-2026.json', { eager: true, import: 'default' });

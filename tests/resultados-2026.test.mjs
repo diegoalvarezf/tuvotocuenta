@@ -17,4 +17,11 @@ test('resultados de 2026 coherentes con el Real Decreto y la ley D\'Hondt', { sk
     const calc = repartir(p.candidaturas.map((c, i) => ({ id: String(i), votos: c.votos })), p.escanos, p.votosValidos);
     p.candidaturas.forEach((c, i) => assert.equal(calc.get(String(i)), c.escanos, `${p.nombre}, ${c.siglas}`));
   }
+  // El total nacional, si está, reparte los 350 y coincide con la suma de las provincias por partido
+  if (r.total) {
+    assert.equal(r.total.candidaturas.reduce((s, c) => s + c.escanos, 0), 350);
+    const porGrupo = new Map();
+    for (const p of r.provincias) for (const c of p.candidaturas) porGrupo.set(c.grupo, (porGrupo.get(c.grupo) ?? 0) + c.escanos);
+    for (const c of r.total.candidaturas) assert.equal(c.escanos, porGrupo.get(c.grupo) ?? 0, `total nacional, ${c.siglas}`);
+  }
 });

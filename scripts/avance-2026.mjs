@@ -69,8 +69,36 @@ export function convertir(avance, catalogo) {
     }
     return { id: p23.id, nombre: p23.nombre, escanos, censo: m.censoNoche, votantes: e.votosTotales.pro, blanco: e.votosBlancos.pro, nulos: e.votosNulos.pro, votosValidos: e.votosValidos.pro, escrutado: e.porcCensoNocheEscrutado.pro, candidaturas };
   });
+  // Total nacional: el que da Interior, con las candidaturas agrupadas (PSC, PSdeG… con el PSOE). Se cruza con las provincias.
   const n = avance.scope.escrutinio;
-  return { provincias, avisos, escrutado: n.porcCensoNocheEscrutado.pro, hora: n.fecha.pro, total: Object.fromEntries(n.partidos.filter((q) => q.cargos.pro > 0).map((q) => [partidos[q.codigo]?.siglas ?? q.codigo, q.cargos.pro]).sort((a, b) => b[1] - a[1])) };
+  const total = {
+    censo: avance.scope.censoNoche,
+    votantes: n.votosTotales.pro,
+    blanco: n.votosBlancos.pro,
+    nulos: n.votosNulos.pro,
+    votosValidos: n.votosValidos.pro,
+    // «00» es la fila con que Interior suma el resto de candidaturas: no es una candidatura y no puede tener escaños
+    candidaturas: n.partidos
+      .filter((q) => {
+        if (q.codigo !== '00') return true;
+        if (q.cargos.pro > 0) throw new Error('Total nacional: la fila «resto» (00) tiene escaños');
+        return false;
+      })
+      .map((q) => {
+        const c = partidos[q.codigo];
+        if (!c) throw new Error(`Total nacional: candidatura ${q.codigo} sin nombre en el catálogo`);
+        return { siglas: c.siglas, nombre: c.nombre, grupo: q.codigo, votos: q.votos.pro, escanos: q.cargos.pro };
+      })
+      .sort((a, b) => b.escanos - a.escanos || b.votos - a.votos || a.siglas.localeCompare(b.siglas, 'es')),
+  };
+  const porGrupo = new Map();
+  for (const p of provincias) for (const c of p.candidaturas) porGrupo.set(c.grupo, (porGrupo.get(c.grupo) ?? 0) + c.escanos);
+  for (const c of total.candidaturas) {
+    if ((porGrupo.get(c.grupo) ?? 0) !== c.escanos) avisos.push(`Total nacional, ${c.siglas}: Interior da ${c.escanos} escaños y las provincias suman ${porGrupo.get(c.grupo) ?? 0}`);
+  }
+  const sumaTotal = total.candidaturas.reduce((x, c) => x + c.escanos, 0);
+  if (sumaTotal !== 350) avisos.push(`Total nacional: ${sumaTotal} escaños asignados de 350`);
+  return { provincias, total, avisos, escrutado: n.porcCensoNocheEscrutado.pro, hora: n.fecha.pro };
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
@@ -96,9 +124,9 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     writeFileSync(join(guardar, 'avance.json'), JSON.stringify(avance));
   }
   const r = convertir(avance, catalogo);
-  writeFileSync(salida, JSON.stringify(r.provincias.map(({ escrutado, ...p }) => p), null, 2) + '\n');
+  writeFileSync(salida, JSON.stringify({ total: r.total, provincias: r.provincias.map(({ escrutado, ...p }) => p) }, null, 2) + '\n');
   console.log(`Escrutado ${r.escrutado} % del censo (dato de Interior de ${r.hora})`);
-  console.log(`Escaños: ${Object.entries(r.total).map(([s, e]) => `${s} ${e}`).join(', ') || 'aún sin asignar'}`);
+  console.log(`Escaños: ${r.total.candidaturas.filter((c) => c.escanos > 0).map((c) => `${c.siglas} ${c.escanos}`).join(', ') || 'aún sin asignar'}`);
   const atrasadas = r.provincias.filter((p) => p.escrutado < r.escrutado - 10).map((p) => `${p.nombre} ${p.escrutado} %`);
   if (atrasadas.length) console.log(`Provincias atrasadas: ${atrasadas.join(', ')}`);
   if (r.avisos.length) console.log(`AVISOS (${r.avisos.length}):\n  ${r.avisos.slice(0, 40).join('\n  ')}`);
