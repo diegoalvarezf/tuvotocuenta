@@ -6,6 +6,7 @@ import Base from '../../layouts/Base.astro';
 import Escanos from '../../components/Escanos.astro';
 import Fuente from '../../components/Fuente.astro';
 import { provincias, resultados2026, ultimoEscano, type Provincia } from '../../lib/provincias';
+import participacion from '../../data/participacion-2026.json';
 import { color } from '../../lib/partidos';
 import { UMBRAL } from '../../lib/dhondt';
 
@@ -26,6 +27,9 @@ const palabra = (x: number) => (x === 1 ? 'diputado' : 'diputados');
 
 // Resultado del 29 de noviembre (si ya existe) y cambio de escaños frente a 2023 por siglas
 const r26 = p.r2026;
+// Último avance de participación de la jornada en esta provincia; deja de mostrarse cuando hay resultados
+const avance = r26 ? undefined : participacion.provincias.find((x) => x.id === p.id)?.avances.at(-1);
+const dec = (x: number) => x.toLocaleString('es-ES', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 const principales26 = r26 ? r26.candidaturas.filter((c) => c.votos / r26.votosValidos >= 0.01 || c.escanos > 0) : [];
 const otros26 = r26 ? r26.candidaturas.filter((c) => !principales26.includes(c)).reduce((s, c) => s + c.votos, 0) : 0;
 const cambio = (siglas: string, escanos: number) => {
@@ -68,6 +72,12 @@ const senado23 = (senado2023.provincias.find((x) => x.id === p.id)?.circunscripc
     <div><dt class="cifra">{n(Math.round(p.votosValidos / p.escanos2023))}</dt><dd>votos costó un escaño en 2023</dd></div>
   </dl>
   <Fuente de={presentadas ? ['convocatoria2026', 'candidaturas2026', 'resultados2023'] : ['convocatoria2026', 'resultados2023']} calculo />
+  {avance && (
+    <p class="participacion suave">
+      Participación a las {avance.hora}: <strong>{dec(avance.participacion)} %</strong>{avance.participacion2023 !== undefined && ` (en 2023, a esa hora: ${dec(avance.participacion2023)} %)`}.
+      Fuente: <a href={participacion.fuente.url} target="_blank" rel="noopener">{participacion.fuente.nombre}</a>.
+    </p>
+  )}
 
   <div class="acciones" data-provincia-actual data-slug={p.slug} data-nombre={p.nombre}>
     <nav class="saltos" aria-label="Ir a una sección">
@@ -486,6 +496,9 @@ const senado23 = (senado2023.provincias.find((x) => x.id === p.id)?.circunscripc
   .tabla td:first-child { overflow-wrap: anywhere; }
   .fuera td { color: var(--suave); }
   .estado { font-size: 14px; margin: 0; }
+  .participacion { font-size: 14px; margin: 12px 0 0; }
+  .participacion strong { color: var(--tinta); font-weight: 600; }
+  .participacion a { color: var(--suave); }
   .fuente-26 { display: block; margin-top: 6px; font-size: 13px; color: var(--suave); }
   .fuente-26 a { color: var(--suave); }
   .punto { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--c); margin-right: 10px; }

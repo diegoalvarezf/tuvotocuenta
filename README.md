@@ -80,6 +80,7 @@ Todos los datos salen de fuentes oficiales mediante los scripts de `scripts/`. L
 | Programas nuevos en las webs oficiales | `rastrear-programas.mjs` | Webs de las formaciones |
 | Texto de un programa por página | `programa-paginas.mjs`, `programa-web.mjs` | PDF o página web oficial |
 | Propuestas de un programa | `programa-extraer.mjs`, `propuestas-incorporar.mjs` | Programa oficial |
+| Avances de participación del 29 de noviembre | `participacion-2026.mjs` | Ministerio del Interior (web de resultados provisionales) |
 | Resultados del 29 de noviembre | `avance-2026.mjs`, `resultados-2026.mjs` | Ministerio del Interior (web de resultados provisionales) |
 | Icono e imágenes para compartir | `favicon.mjs`, `og.mjs` | La propia web |
 

@@ -8,6 +8,7 @@ import votaciones from '../data/votaciones.json';
 import propuestas from '../data/propuestas.json';
 import { provincias, resultados2026 } from '../lib/provincias';
 import senado2026 from '../data/senado-2026.json';
+import participacion from '../data/participacion-2026.json';
 
 const n = (x: number) => x.toLocaleString('es-ES', { useGrouping: 'always' } as Intl.NumberFormatOptions);
 
@@ -38,6 +39,10 @@ const hora26 = resultados2026
   : '';
 const pct = (x: number) => `${(x * 100).toLocaleString('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 })} %`;
 const en2023 = [...reparto].sort((a, b) => b.escanos - a.escanos).map((r) => `${r.nombre} ${r.escanos}`).join(', ');
+
+// Último avance de participación de la jornada (14:00 o 18:00), con el de 2023 a la misma hora
+const avance = participacion.avances.at(-1);
+const dec = (x: number) => x.toLocaleString('es-ES', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 
 // Cifras de cada sección
 const porEscano = (p: (typeof provincias)[number]) => Math.round(p.votosValidos / p.escanos2023);
@@ -89,6 +94,14 @@ const senadores = senado2026.provincias.flatMap((p) => p.circunscripciones).redu
     <p class="antetitulo">Domingo 29 de noviembre</p>
     <h2 id="congreso-titulo">Se eligen los 350 escaños del Congreso</h2>
     <Fuente de="convocatoria2026" />
+    {avance && (
+      <p class="participacion">
+        <span class="suave">Participación a las {avance.hora}</span>
+        <strong class="cifra">{dec(avance.participacion)} %</strong>
+        {avance.participacion2023 !== undefined && <span class="suave">En 2023, a esa hora: {dec(avance.participacion2023)} %</span>}
+        <span class="fuente-26">Fuente: <a href={participacion.fuente.url} target="_blank" rel="noopener">{participacion.fuente.nombre}</a>{avance.mesas < 100 && `, con el ${dec(avance.mesas)} % de las mesas`}</span>
+      </p>
+    )}
     <Hemiciclo reparto={reparto} etiqueta={`Congreso elegido en 2023: ${reparto.map((r) => `${r.nombre} ${r.escanos}`).join(', ')}`} />
     <p class="pie-grafico suave">Así quedó en 2023, de más a menos escaños.</p>
     <Fuente de="resultados2023" calculo />
@@ -134,6 +147,8 @@ const senadores = senado2026.provincias.flatMap((p) => p.circunscripciones).redu
   .congreso :global(.hemiciclo) { margin-top: 18px; }
   .pie-grafico { font-size: 13px; margin: 12px 0 0; }
   .congreso[hidden] { display: none; }
+  .participacion { display: flex; flex-direction: column; gap: 2px; margin: 16px 0 0; padding: 14px 0 0; border-top: 1px solid var(--linea); font-size: 14px; }
+  .participacion strong { font-family: var(--serif); font-weight: 400; font-size: 44px; line-height: 1.05; letter-spacing: -0.02em; }
   .estado { font-size: 14px; margin: 6px 0 0; }
   .tabla-26 { width: 100%; border-collapse: collapse; font-size: 14px; margin-top: 14px; }
   .tabla-26 th { text-align: left; font-weight: 500; color: var(--suave); font-size: 13px; padding: 8px 0; border-bottom: 1px solid var(--linea); }

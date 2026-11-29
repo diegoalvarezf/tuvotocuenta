@@ -25,3 +25,17 @@ test('resultados de 2026 coherentes con el Real Decreto y la ley D\'Hondt', { sk
     for (const c of r.total.candidaturas) assert.equal(c.escanos, porGrupo.get(c.grupo) ?? 0, `total nacional, ${c.siglas}`);
   }
 });
+
+test('los avances de participación del 29N son coherentes: 52 provincias y porcentajes posibles', () => {
+  const p = JSON.parse(readFileSync(new URL('../src/data/participacion-2026.json', import.meta.url), 'utf8'));
+  assert.match(p.fuente.url, /^https:\/\//);
+  assert.ok(p.avances.length >= 1 && p.avances.length <= 2);
+  assert.equal(p.provincias.length, 52);
+  for (const a of [...p.avances, ...p.provincias.flatMap((x) => x.avances)]) {
+    assert.match(a.hora, /^(14|18):00$/);
+    assert.ok(a.participacion > 0 && a.participacion < 100, `${a.hora}: ${a.participacion}`);
+    assert.ok(a.mesas > 0 && a.mesas <= 100);
+  }
+  // La participación de las 18:00 no puede ser menor que la de las 14:00
+  for (const x of [p, ...p.provincias]) if (x.avances.length === 2) assert.ok(x.avances[1].participacion >= x.avances[0].participacion);
+});

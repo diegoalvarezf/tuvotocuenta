@@ -1,0 +1,589 @@
+{
+  "actualizado": "2026-11-29T13:29:37.024Z",
+  "fuente": {
+    "nombre": "Ministerio del Interior, avances de participación",
+    "url": "https://resultados.29neleccionesgenerales.es"
+  },
+  "avances": [
+    {
+      "hora": "14:00",
+      "participacion": 45.75,
+      "mesas": 99.87,
+      "participacion2023": 40.48
+    }
+  ],
+  "provincias": [
+    {
+      "id": "15",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 43.76,
+          "mesas": 99.8,
+          "participacion2023": 38.42
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 49.83,
+          "mesas": 99.82,
+          "participacion2023": 45.36
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 48.07,
+          "mesas": 100,
+          "participacion2023": 44.57
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 46.37,
+          "mesas": 100,
+          "participacion2023": 40.93
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 45.59,
+          "mesas": 100,
+          "participacion2023": 36.23
+        }
+      ]
+    },
+    {
+      "id": "33",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 44.95,
+          "mesas": 99.51,
+          "participacion2023": 39.04
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 44.65,
+          "mesas": 100,
+          "participacion2023": 43.25
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 44.75,
+          "mesas": 100,
+          "participacion2023": 44.9
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 45.66,
+          "mesas": 99.77,
+          "participacion2023": 37.08
+        }
+      ]
+    },
+    {
+      "id": "48",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 47.29,
+          "mesas": 100,
+          "participacion2023": 36.59
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 45.54,
+          "mesas": 99.73,
+          "participacion2023": 40.26
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 45.34,
+          "mesas": 100,
+          "participacion2023": 45.6
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 42.68,
+          "mesas": 99.75,
+          "participacion2023": 39.32
+        }
+      ]
+    },
+    {
+      "id": "39",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 46.28,
+          "mesas": 99.73,
+          "participacion2023": 42.99
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 51.39,
+          "mesas": 99.86,
+          "participacion2023": 46.46
+        }
+      ]
+    },
+    {
+      "id": "51",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 38.4,
+          "mesas": 100,
+          "participacion2023": 27.44
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 47.27,
+          "mesas": 100,
+          "participacion2023": 45.46
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 44.83,
+          "mesas": 100,
+          "participacion2023": 46.06
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 48.6,
+          "mesas": 99.73,
+          "participacion2023": 45.41
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 48.37,
+          "mesas": 99.88,
+          "participacion2023": 38.62
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 43.52,
+          "mesas": 99.55,
+          "participacion2023": 34.66
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 45.26,
+          "mesas": 100,
+          "participacion2023": 43.46
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 49.05,
+          "mesas": 99.48,
+          "participacion2023": 41.03
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 42.14,
+          "mesas": 100,
+          "participacion2023": 39.38
+        }
+      ]
+    },
+    {
+      "id": "22",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 46.86,
+          "mesas": 99.75,
+          "participacion2023": 41.28
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 43.09,
+          "mesas": 100,
+          "participacion2023": 37.27
+        }
+      ]
+    },
+    {
+      "id": "23",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 43.85,
+          "mesas": 100,
+          "participacion2023": 45.9
+        }
+      ]
+    },
+    {
+      "id": "26",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 50.85,
+          "mesas": 99.61,
+          "participacion2023": 45.75
+        }
+      ]
+    },
+    {
+      "id": "35",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 35.4,
+          "mesas": 99.93,
+          "participacion2023": 28.74
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 42.74,
+          "mesas": 100,
+          "participacion2023": 39.54
+        }
+      ]
+    },
+    {
+      "id": "25",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 42.25,
+          "mesas": 99.64,
+          "participacion2023": 35.05
+        }
+      ]
+    },
+    {
+      "id": "27",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 42.66,
+          "mesas": 100,
+          "participacion2023": 37.26
+        }
+      ]
+    },
+    {
+      "id": "28",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 47.19,
+          "mesas": 99.98,
+          "participacion2023": 40.82
+        }
+      ]
+    },
+    {
+      "id": "29",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 42.87,
+          "mesas": 99.88,
+          "participacion2023": 40.11
+        }
+      ]
+    },
+    {
+      "id": "52",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 34.13,
+          "mesas": 100,
+          "participacion2023": 23.29
+        }
+      ]
+    },
+    {
+      "id": "30",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 47.69,
+          "mesas": 99.77,
+          "participacion2023": 44.24
+        }
+      ]
+    },
+    {
+      "id": "31",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 49.1,
+          "mesas": 99.16,
+          "participacion2023": 41.27
+        }
+      ]
+    },
+    {
+      "id": "32",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 43.96,
+          "mesas": 100,
+          "participacion2023": 39.03
+        }
+      ]
+    },
+    {
+      "id": "34",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 45.61,
+          "mesas": 100,
+          "participacion2023": 41.08
+        }
+      ]
+    },
+    {
+      "id": "36",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 44.17,
+          "mesas": 100,
+          "participacion2023": 40.31
+        }
+      ]
+    },
+    {
+      "id": "37",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 44.71,
+          "mesas": 100,
+          "participacion2023": 41.74
+        }
+      ]
+    },
+    {
+      "id": "38",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 35.32,
+          "mesas": 100,
+          "participacion2023": 29.07
+        }
+      ]
+    },
+    {
+      "id": "40",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 46.95,
+          "mesas": 100,
+          "participacion2023": 43.87
+        }
+      ]
+    },
+    {
+      "id": "41",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 45.12,
+          "mesas": 100,
+          "participacion2023": 42.77
+        }
+      ]
+    },
+    {
+      "id": "42",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 45.64,
+          "mesas": 98.83,
+          "participacion2023": 40.71
+        }
+      ]
+    },
+    {
+      "id": "43",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 45.27,
+          "mesas": 100,
+          "participacion2023": 37.55
+        }
+      ]
+    },
+    {
+      "id": "44",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 47.74,
+          "mesas": 99.69,
+          "participacion2023": 41.92
+        }
+      ]
+    },
+    {
+      "id": "45",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 48.01,
+          "mesas": 100,
+          "participacion2023": 45.34
+        }
+      ]
+    },
+    {
+      "id": "46",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 51.58,
+          "mesas": 99.96,
+          "participacion2023": 46.77
+        }
+      ]
+    },
+    {
+      "id": "47",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 45.77,
+          "mesas": 100,
+          "participacion2023": 42.59
+        }
+      ]
+    },
+    {
+      "id": "49",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 43.37,
+          "mesas": 98.91,
+          "participacion2023": 40.87
+        }
+      ]
+    },
+    {
+      "id": "50",
+      "avances": [
+        {
+          "hora": "14:00",
+          "participacion": 49.99,
+          "mesas": 99.93,
+          "participacion2023": 42.28
+        }
+      ]
+    }
+  ]
+}
