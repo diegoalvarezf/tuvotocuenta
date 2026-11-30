@@ -43,11 +43,13 @@ const hora = resultados2026
   : '';
 
 // Lo mínimo para el simulador en el navegador
+// Parte de los votos del 29 de noviembre si ya están cargados; si no, de los de 2023
+const simuladas = r26 ? principales26 : principales;
 const datos = {
   escanos: p.escanos2026,
-  votosValidos: p.votosValidos,
-  candidaturas: principales.map((c) => ({ siglas: c.siglas, votos: c.votos, color: color(c.siglas) })),
-  otros,
+  votosValidos: r26 ? r26.votosValidos : p.votosValidos,
+  candidaturas: simuladas.map((c) => ({ siglas: c.siglas, votos: c.votos, color: color(c.siglas) })),
+  otros: r26 ? otros26 : otros,
 };
 const presentadas = candidaturas2026.provincias.find((x) => x.id === p.id);
 // Senado: la provincia, o sus islas en Baleares y Canarias
@@ -320,12 +322,14 @@ const senado23 = (senado2023.provincias.find((x) => x.id === p.id)?.circunscripc
   <Fuente de={['resultados2023', 'loreg']} calculo />
 
   <h2 id="simular">¿Y si cambian los votos?</h2>
-  <p class="suave">Mueve votos de una candidatura a otra y mira cómo quedarían los {p.escanos2026} escaños de 2026, partiendo de los votos de 2023.</p>
+  <p class="suave">Mueve votos de una candidatura a otra y {r26
+    ? `mira cómo habrían quedado los ${p.escanos2026} escaños, partiendo de los votos del 29 de noviembre${resultados2026?.provisional ? ' (resultado provisional)' : ''}.`
+    : `mira cómo quedarían los ${p.escanos2026} escaños de 2026, partiendo de los votos de 2023.`}</p>
 
   <div class="simulador" data-simulador data-datos={JSON.stringify(datos)}>
     <div class="controles">
-      <label>Quitar votos a <span class="desplegable"><select name="de">{principales.map((c, i) => <option value={i} selected={i === 0}>{c.siglas}</option>)}</select></span></label>
-      <label>y dárselos a <span class="desplegable"><select name="a">{principales.map((c, i) => <option value={i} selected={i === 1}>{c.siglas}</option>)}</select></span></label>
+      <label>Quitar votos a <span class="desplegable"><select name="de">{simuladas.map((c, i) => <option value={i} selected={i === 0}>{c.siglas}</option>)}</select></span></label>
+      <label>y dárselos a <span class="desplegable"><select name="a">{simuladas.map((c, i) => <option value={i} selected={i === 1}>{c.siglas}</option>)}</select></span></label>
     </div>
     <label class="deslizador">
       <span class="deslizador-texto"><span>Porcentaje de sus votos</span><strong class="cifra" data-pct>0 %</strong></span>
@@ -338,7 +342,14 @@ const senado23 = (senado2023.provincias.find((x) => x.id === p.id)?.circunscripc
   </div>
   <p class="suave nota">Reparto por la ley D'Hondt con mínimo del 3 % (art. 163 de la LOREG).</p>
 
-  <Fuente de={['resultados2023', 'convocatoria2026', 'loreg']} calculo />
+  {r26 && resultados2026 ? (
+    <>
+      <span class="fuente-26">Cálculo propio con datos de: <a href={resultados2026.fuente.url} target="_blank" rel="noopener">{resultados2026.fuente.nombre}</a></span>
+      <Fuente de={['convocatoria2026', 'loreg']} />
+    </>
+  ) : (
+    <Fuente de={['resultados2023', 'convocatoria2026', 'loreg']} calculo />
+  )}
 </Base>
 
 <script>
@@ -404,7 +415,7 @@ const senado23 = (senado2023.provincias.find((x) => x.id === p.id)?.circunscripc
       });
       caja.setAttribute('aria-label', `Reparto simulado: ${datos.candidaturas.map((c, k) => `${c.siglas} ${escanos(k)}`).join(', ')}`);
 
-      // Escaños de cada candidatura: los de 2023 y los simulados
+      // Escaños de cada candidatura: los de partida y los simulados
       lista.replaceChildren(
         ...datos.candidaturas
           .map((c, k) => ({ c, k, antes: escanosBase(k), ahora: escanos(k) }))
