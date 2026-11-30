@@ -1,5 +1,6 @@
 {
   "fuente": "BOE-A-2026-23103",
+  "correccion": "BOE-A-2026-23383",
   "provincias": [
     {
       "id": "02",
@@ -2910,7 +2911,7 @@
               "texto": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA (PCTE)",
               "formacion": "PCTE",
               "candidatos": [
-                "Lucía Antoñanzas Gil"
+                "Alejandro García Cáncer"
               ]
             },
             {
@@ -3499,20 +3500,20 @@
             },
             {
               "orden": 4,
-              "texto": "PARTIT COMUNISTA DELS TREBALLADORS DE CATALUNYA (PCTC)",
-              "formacion": "PCTE",
-              "candidatos": [
-                "Albert Camarasa Escubedo"
-              ]
-            },
-            {
-              "orden": 5,
-              "texto": "VOX (VOX)",
+              "texto": "VOX",
               "formacion": "Vox",
               "candidatos": [
                 "Ana Belén Rodríguez Ros",
                 "Francisco Javier Vaquero Rodríguez",
                 "María Dolores Zamora Carmona"
+              ]
+            },
+            {
+              "orden": 5,
+              "texto": "PARTIT COMUNISTA DELS TREBALLADORS DE CATALUNYA (PCTC)",
+              "formacion": "PCTE",
+              "candidatos": [
+                "Albert Camarasa Escubedo"
               ]
             },
             {

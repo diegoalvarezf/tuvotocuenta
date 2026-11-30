@@ -40,7 +40,7 @@ const porNombre = [...provincias].sort((a, b) => a.slug.localeCompare(b.slug, 'e
     <div><dt class="cifra">{circs.length}</dt><dd>circunscripciones: provincias, islas, Ceuta y Melilla</dd></div>
     <div><dt class="cifra">{candidatos}</dt><dd>candidatos, sin contar suplentes</dd></div>
   </dl>
-  <Fuente de={['candidaturas2026', 'loreg']} detalle="arts. 165 y 166 de la ley electoral" calculo />
+  <Fuente de={['candidaturas2026', 'candidaturas2026correccion', 'loreg']} detalle="arts. 165 y 166 de la ley electoral" calculo />
 
   {res2026.total.length > 0 && (
     <section class="res-26" aria-labelledby="res-26-titulo">

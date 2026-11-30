@@ -70,7 +70,7 @@ Todos los datos salen de fuentes oficiales mediante los scripts de `scripts/`. L
 |---|---|---|
 | Resultados de 2023 por provincia | `infoelectoral-congreso.mjs` | Ministerio del Interior (infoelectoral) |
 | Escaños de 2026 por provincia | `boe-escanos.mjs` | Real Decreto 806/2026 (BOE) |
-| Candidaturas proclamadas al Congreso y al Senado (por provincia e isla) | `boe-candidaturas.mjs` | BOE-A-2026-23103 |
+| Candidaturas proclamadas al Congreso y al Senado (por provincia e isla) | `boe-candidaturas.mjs` | BOE-A-2026-23103 y su corrección de errores (BOE-A-2026-23383) |
 | Resultados del Senado de 2023 (votos por candidato) | `infoelectoral-senado.mjs` | Ministerio del Interior (infoelectoral, `03202307_TOTA.zip`) |
 | Votaciones del Pleno (XV legislatura) | `congreso-votaciones.mjs` | Datos abiertos del Congreso |
 | Votaciones destacadas | `votaciones-destacadas.mjs` | Datos abiertos del Congreso |
@@ -124,9 +124,9 @@ El script comprueba que los escaños de cada provincia coinciden con el Real Dec
 
 ## Chat de dudas
 
-`/preguntar` responde preguntas sobre las propuestas, las candidaturas y las votaciones del Congreso. Es el único código que se ejecuta en el servidor (`api/chat.js`, función de Vercel):
+`/preguntar` responde preguntas sobre las propuestas, las candidaturas, el resultado del 29 de noviembre y las votaciones del Congreso. Es el único código que se ejecuta en el servidor (`api/chat.js`, función de Vercel):
 
-- El modelo no responde de memoria: solo puede llamar a tres herramientas que leen los datos publicados: propuestas (`api/_buscar.js`), candidaturas (`api/_candidaturas.js`) y votaciones, decretos ley y coincidencia de voto (`api/_votaciones.js`).
+- El modelo no responde de memoria: solo puede llamar a tres herramientas que leen los datos publicados: propuestas (`api/_buscar.js`), candidaturas y resultados (`api/_candidaturas.js`) y votaciones, decretos ley y coincidencia de voto (`api/_votaciones.js`).
 - Cada afirmación lleva una referencia, y la página muestra debajo la cita y el enlace a su fuente (página del programa, votación o BOE).
 - No recomienda el voto ni valora las propuestas.
 - Necesita la variable de entorno `ANTHROPIC_API_KEY`. Sin ella el chat está apagado y la página no se enlaza (`CHAT_ACTIVO` en `src/lib/chat.ts`).

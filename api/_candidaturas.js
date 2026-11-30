@@ -20,10 +20,10 @@ const OTROS = {
 const ISLAS = { ibiza: 'Eivissa', eivissa: 'Eivissa' };
 
 // Identificador de la cita: fuera del rango de las propuestas (que son 0, 1, 2…)
-const CAMARAS = { congreso: 1, senado: 2, senado2023: 3 };
+const CAMARAS = { congreso: 1, senado: 2, senado2023: 3, congreso2026: 4, senado2026: 5 };
 export const idCandidaturas = (provincia, camara) => 900000 + Number(provincia) * 10 + CAMARAS[camara];
 
-// Senado 2023 de una circunscripción: elegidos, los dos siguientes y la diferencia entre el último elegido y el primero fuera
+// Senado (2023 o 2026) de una circunscripción: elegidos, los dos siguientes y la diferencia entre el último elegido y el primero fuera
 function resumen2023(c) {
   const elegidos = c.candidatos.filter((x) => x.elegido);
   const fuera = c.candidatos.filter((x) => !x.elegido);
@@ -39,8 +39,23 @@ function resumen2023(c) {
   };
 }
 
-// Nombres y URL como en «Tu voto» (resultados de 2023); escaños, los de 2026
-export function crearCandidaturas(congreso, senado, escanos, resultados2023, senado2023) {
+// Resultado del Congreso del 29 de noviembre de 2026 en una provincia o en toda España: votos, porcentaje y escaños
+const estado = (r) => (r.provisional ? `Resultado provisional, con el ${String(r.escrutado).replace('.', ',')} % escrutado` : 'Resultado definitivo');
+function resumenCongreso(r) {
+  const pct = (v) => Math.round((v / r.votosValidos) * 1000) / 10;
+  const con = r.candidaturas.filter((c) => c.escanos > 0 || c.votos / r.votosValidos >= 0.01);
+  return {
+    censo: r.censo,
+    votantes: r.votantes,
+    votos_en_blanco: r.blanco,
+    votos_nulos: r.nulos,
+    candidaturas: con.map((c) => ({ siglas: c.siglas, votos: c.votos, porcentaje_sobre_votos_validos: pct(c.votos), escanos: c.escanos })),
+  };
+}
+
+// Nombres y URL como en «Tu voto» (resultados de 2023); escaños, los de 2026.
+// congreso2026 y senadoRes2026 son los resultados del 29 de noviembre, si ya están cargados.
+export function crearCandidaturas(congreso, senado, escanos, resultados2023, senado2023, congreso2026 = null, senadoRes2026 = null) {
   const provincias = resultados2023.map((r) => ({ id: r.id, nombre: r.nombre.split('/').at(-1), escanos: escanos.find((e) => e.id === r.id).escanos, slug: slug(r.id, r.nombre) }));
   const indice = new Map();
   for (const p of provincias) {
@@ -58,7 +73,29 @@ export function crearCandidaturas(congreso, senado, escanos, resultados2023, sen
     return candidatos.length ? indice.get(candidatos[0]) : null;
   }
 
+  // Resultado de toda España: total del Congreso y senadores por candidatura, como los da Interior
+  function nacional(camara) {
+    const salida = { ambito: 'España' };
+    if (camara !== 'senado' && congreso2026?.total) {
+      salida.congreso = { resultado_2026: { id: idCandidaturas(0, 'congreso2026'), estado: estado(congreso2026), diputados: 350, mayoria_absoluta: 176, ...resumenCongreso(congreso2026.total) } };
+    }
+    if (camara !== 'congreso' && senadoRes2026?.total) {
+      salida.senado = {
+        resultado_2026: {
+          id: idCandidaturas(0, 'senado2026'),
+          estado: estado(senadoRes2026),
+          senadores_elegidos_por_los_votantes: senadoRes2026.total.reduce((s, t) => s + t.senadores, 0),
+          senadores_por_candidatura: senadoRes2026.total,
+          nota: 'Son las siglas y agrupaciones que usa el Ministerio del Interior. Además, los parlamentos autonómicos designan otros senadores, que no están en este resultado.',
+        },
+      };
+    }
+    if (!salida.congreso && !salida.senado) return { error: 'Todavía no hay resultados cargados.' };
+    return salida;
+  }
+
   function consultar({ provincia, camara = 'ambas' } = {}) {
+    if (/^(espana|nacional|total|todo el pais|toda espana|estado)$/.test(plano(provincia ?? ''))) return nacional(camara);
     const lugar = resolver(provincia);
     if (!lugar) {
       return { error: 'No reconozco esa provincia. Pide al usuario que diga su provincia (o su isla en Baleares y Canarias).', provincias: provincias.map((p) => p.nombre) };
@@ -74,6 +111,8 @@ export function crearCandidaturas(congreso, senado, escanos, resultados2023, sen
         como_se_vota: 'Se vota una lista cerrada y bloqueada de una candidatura; los escaños se reparten entre listas con la ley D’Hondt (mínimo del 3 % de los votos válidos).',
         candidaturas: c.candidaturas.map((k) => ({ candidatura: k.texto, cabeza_de_lista: k.candidatos[0], personas_en_la_lista: k.candidatos.length })),
       };
+      const r26 = congreso2026?.provincias.find((x) => x.id === p.id);
+      if (r26) salida.congreso.resultado_2026 = { id: idCandidaturas(p.id, 'congreso2026'), estado: estado(congreso2026), ...resumenCongreso(r26) };
     }
     if (camara !== 'congreso') {
       const s = senado.provincias.find((x) => x.id === p.id);
@@ -89,6 +128,15 @@ export function crearCandidaturas(congreso, senado, escanos, resultados2023, sen
         })),
         ...(!lugar.isla && circs.length > 1 && { nota: 'En esta provincia el Senado se vota por islas: cada votante solo ve las candidaturas de su isla.' }),
       };
+      const s26 = senadoRes2026?.provincias.find((x) => x.id === p.id);
+      if (s26) {
+        const c26 = s26.circunscripciones.filter((c) => !lugar.isla || c.isla === lugar.isla);
+        salida.senado.resultado_2026 = {
+          id: idCandidaturas(p.id, 'senado2026'),
+          estado: senadoRes2026.provisional ? 'Resultado provisional' : 'Resultado definitivo',
+          circunscripciones: c26.map((c) => ({ ...resumen2023(c), ...(senadoRes2026.provisional && { porcentaje_escrutado: c.escrutado }) })),
+        };
+      }
       const s23 = senado2023?.provincias.find((x) => x.id === p.id);
       if (s23) {
         // En 2023 Eivissa y Formentera votaban juntas («Eivissa-Formentera»)
@@ -106,7 +154,23 @@ export function crearCandidaturas(congreso, senado, escanos, resultados2023, sen
   // Lo que la página necesita para enlazar la cita
   function fuente(id) {
     const n = Number(id) - 900000;
-    const camara = n % 10 === 3 ? 'senado2023' : n % 10 === 2 ? 'senado' : 'congreso';
+    const camara = Object.keys(CAMARAS).find((k) => CAMARAS[k] === n % 10);
+    if (!camara) return null;
+    if (camara === 'congreso2026' || camara === 'senado2026') {
+      const datos = camara === 'congreso2026' ? congreso2026 : senadoRes2026;
+      const p26 = provincias.find((x) => Number(x.id) === Math.floor(n / 10));
+      if (!datos || (!p26 && Math.floor(n / 10) !== 0)) return null;
+      const nombreCamara = camara === 'congreso2026' ? 'Congreso' : 'Senado';
+      const donde = p26 ? p26.nombre : 'España';
+      return {
+        partido: `${nombreCamara} 2026 · ${donde}`,
+        origen: `Resultado del ${nombreCamara} en ${donde} · ${datos.fuente.nombre}`,
+        cita: `${estado(datos)} de las elecciones del 29 de noviembre de 2026 al ${nombreCamara} en ${donde}.`,
+        pagina: null,
+        enlace: p26 ? `/tu-voto/${p26.slug}#${camara === 'congreso2026' ? 'resultado' : 'senado-2026'}` : camara === 'congreso2026' ? '/' : '/tu-voto/senado',
+        textoEnlace: 'Ver el resultado completo',
+      };
+    }
     const p = provincias.find((x) => Number(x.id) === Math.floor(n / 10));
     if (!p) return null;
     if (camara === 'senado2023') {
@@ -137,7 +201,9 @@ let cache;
 export function candidaturas() {
   if (!cache) {
     const leer = (f) => JSON.parse(readFileSync(join(process.cwd(), 'src/data', f), 'utf8'));
-    cache = crearCandidaturas(leer('candidaturas-2026.json'), leer('senado-2026.json'), leer('escanos-2026.json'), leer('congreso-2023.json'), leer('senado-2023.json'));
+    // Los resultados de 2026 solo existen desde la noche electoral
+    const opcional = (f) => { try { return leer(f); } catch { return null; } };
+    cache = crearCandidaturas(leer('candidaturas-2026.json'), leer('senado-2026.json'), leer('escanos-2026.json'), leer('congreso-2023.json'), leer('senado-2023.json'), opcional('congreso-2026.json'), opcional('senado-resultados-2026.json'));
   }
   return cache;
 }

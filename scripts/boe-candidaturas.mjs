@@ -129,7 +129,7 @@ function leerSenado(l, i) {
   if (nombre) actual.candidatos.push(nombre.replace(/\s*[([](?:[^()[\]]|\([^()]*\)?)*[)\]]?$/, '').trim());
 }
 
-// Corrección de errores publicada en el BOE del 7-11-2026 (BOE-A-2026-23383), solo la parte del Congreso.
+// Corrección de errores publicada en el BOE del 7-11-2026 (BOE-A-2026-23383), parte del Congreso.
 // No se incluye la de una suplente de SALF en Navarra: los suplentes no se guardan.
 const CORRECCIONES = [
   { provincia: 'HUESCA', orden: 5, cambiar: ['Milagros Roca Pérez', 'Milagros Roca López'] },
@@ -151,6 +151,26 @@ for (const c of CORRECCIONES) {
     cand.candidatos[i] = c.cambiar[1];
   }
 }
+
+// La misma corrección de errores, parte del Senado. Solo lo que cambia titulares u orden: en La Rioja el titular del PCTE
+// era su suplente, y en Tarragona VOX y el PCTC tenían el orden cambiado. El resto corrige suplentes o quita el partido
+// pegado al nombre, que aquí no se guarda.
+const CORRECCIONES_SENADO = [
+  { provincia: 'LA RIOJA', orden: 1, candidatos: ['Alejandro García Cáncer'] },
+  { provincia: 'TARRAGONA', orden: 4, nuevoOrden: 5 },
+  { provincia: 'TARRAGONA', orden: 5, nuevoOrden: 4, texto: 'VOX' },
+];
+const cambiosSenado = CORRECCIONES_SENADO.map((c) => {
+  const cand = senado.get(`${c.provincia}|`)?.find((x) => x.orden === c.orden);
+  if (!cand) throw new Error(`Corrección del Senado sin candidatura: ${c.provincia} ${c.orden}`);
+  return [cand, c];
+});
+for (const [cand, c] of cambiosSenado) {
+  if (c.candidatos) cand.candidatos = c.candidatos;
+  if (c.texto) cand.texto = c.texto;
+  if (c.nuevoOrden) cand.orden = c.nuevoOrden;
+}
+for (const lista of senado.values()) lista.sort((x, y) => x.orden - y.orden);
 
 // Agrupa las variantes de una misma formación: ortografía, idioma y federaciones territoriales. Lo demás, por sus siglas.
 const FORMACIONES = [
@@ -233,7 +253,7 @@ const senadoProvincias = Object.entries(JUNTAS).map(([boe, id]) => {
   if (!circunscripciones.length) throw new Error(`Sin candidaturas al Senado para ${boe}`);
   return { id, circunscripciones };
 });
-writeFileSync('src/data/senado-2026.json', JSON.stringify({ fuente: 'BOE-A-2026-23103', provincias: senadoProvincias }, null, 2) + '\n');
+writeFileSync('src/data/senado-2026.json', JSON.stringify({ fuente: 'BOE-A-2026-23103', correccion: 'BOE-A-2026-23383', provincias: senadoProvincias }, null, 2) + '\n');
 
 writeFileSync('src/data/candidaturas-2026.json', JSON.stringify({ fuente: 'BOE-A-2026-23103', correccion: 'BOE-A-2026-23383', provincias }, null, 2) + '\n');
 

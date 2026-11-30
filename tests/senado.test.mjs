@@ -8,7 +8,7 @@ const leer = (f) => JSON.parse(readFileSync(new URL(`../src/data/${f}`, import.m
 const senado = leer('senado-2026.json');
 const congreso2023 = leer('congreso-2023.json');
 const senado2023 = leer('senado-2023.json');
-const c = crearCandidaturas(leer('candidaturas-2026.json'), senado, leer('escanos-2026.json'), congreso2023, senado2023);
+const c = crearCandidaturas(leer('candidaturas-2026.json'), senado, leer('escanos-2026.json'), congreso2023, senado2023, leer('congreso-2026.json'), leer('senado-resultados-2026.json'));
 
 test('el Senado tiene las 52 provincias y 60 circunscripciones (Baleares y Canarias por islas)', () => {
   assert.equal(senado.provincias.length, 52);
@@ -109,6 +109,10 @@ test('el resultado del Senado de 2026 cuadra con las candidaturas proclamadas y 
       assert.equal(c.isla, b.isla, donde);
       assert.equal(c.escanos, b.escanos, donde);
       assert.equal(c.candidatos.length, b.candidaturas.reduce((s, k) => s + k.candidatos.length, 0), donde);
+      // Los mismos nombres que proclamó el BOE (con su corrección de errores), sin contar tildes ni apodos
+      const plano = (t) => t.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/\([^)]*\)/g, ' ').replace(/[^a-zñ]+/g, ' ').trim();
+      const boe = new Set(b.candidaturas.flatMap((k) => k.candidatos).map(plano));
+      for (const k of c.candidatos) assert.ok(boe.has(plano(k.nombre)), `${donde}: ${k.nombre}`);
       // Salen elegidos los más votados, tantos como puestos (art. 166.1.b)
       const orden = [...c.candidatos].sort((x, y) => y.votos - x.votos);
       assert.deepEqual(c.candidatos.map((k) => k.votos), orden.map((k) => k.votos), donde);
@@ -120,4 +124,31 @@ test('el resultado del Senado de 2026 cuadra con las candidaturas proclamadas y 
   }
   assert.equal(elegidos, 209);
   assert.equal(res.total.reduce((s, t) => s + t.senadores, 0), 209);
+});
+
+test('el Senado recoge la corrección de errores del BOE (BOE-A-2026-23383)', () => {
+  const rioja = senado.provincias.find((p) => p.id === '26').circunscripciones[0].candidaturas.find((k) => k.formacion === 'PCTE');
+  assert.deepEqual(rioja.candidatos, ['Alejandro García Cáncer']);
+  const tarragona = senado.provincias.find((p) => p.id === '43').circunscripciones[0].candidaturas;
+  assert.equal(tarragona.find((k) => k.formacion === 'Vox').orden, 4);
+  assert.equal(tarragona.find((k) => k.formacion === 'PCTE').orden, 5);
+  assert.deepEqual(tarragona.map((k) => k.orden), [1, 2, 3, 4, 5, 6, 7]);
+});
+
+test('el chat conoce el resultado de 2026 por provincia y nacional, con su fuente', () => {
+  const a = c.consultar({ provincia: 'Asturias' });
+  const r = a.congreso.resultado_2026;
+  assert.match(r.estado, /provisional|definitivo/i);
+  assert.equal(r.candidaturas.reduce((s, k) => s + k.escanos, 0), a.congreso.diputados);
+  assert.match(c.fuente(r.id).enlace, /^\/tu-voto\/asturias#resultado$/);
+  const s = a.senado.resultado_2026;
+  assert.equal(s.circunscripciones[0].elegidos.length, 4);
+  assert.match(c.fuente(s.id).enlace, /#senado-2026$/);
+  const n = c.consultar({ provincia: 'España' });
+  assert.equal(n.congreso.resultado_2026.candidaturas.reduce((t, k) => t + k.escanos, 0), 350);
+  assert.equal(n.senado.resultado_2026.senadores_elegidos_por_los_votantes, 209);
+  assert.equal(c.fuente(n.congreso.resultado_2026.id).enlace, '/');
+  assert.equal(c.fuente(n.senado.resultado_2026.id).enlace, '/tu-voto/senado');
+  // Una isla devuelve solo su senador
+  assert.equal(c.consultar({ provincia: 'Formentera', camara: 'senado' }).senado.resultado_2026.circunscripciones.length, 1);
 });
