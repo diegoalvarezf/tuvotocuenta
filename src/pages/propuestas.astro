@@ -69,8 +69,8 @@ const enlaceCita = (p: Propuesta) => {
 const esWeb = (siglas: string) => Boolean((fuenteDe(siglas) as Programa)?.web);
 ---
 
-<Base title="Programas electorales 2026 comparados por temas · tuvotocuenta" description="Qué propone cada partido para el 29 de noviembre, tema a tema, con la cita literal y la página exacta de su programa.">
-  <h1>Lo que<br /><em>proponen</em></h1>
+<Base title="Programas electorales 2026 comparados por temas · tuvotocuenta" description="Qué propuso cada partido para el 29 de noviembre, tema a tema, con la cita literal y la página exacta de su programa.">
+  <h1>Lo que<br /><em>propusieron</em></h1>
   <p class="entradilla">Qué dice cada programa, tema a tema, con la cita literal y su página.</p>
   {CHAT_ACTIVO && <p class="a-preguntar"><a href="/preguntar">¿Tienes una duda concreta? Pregunta a los programas <span aria-hidden="true">→</span></a></p>}
   {propuestas.length > 0 && (
@@ -87,7 +87,7 @@ const esWeb = (siglas: string) => Boolean((fuenteDe(siglas) as Programa)?.web);
   {propuestas.length === 0 ? (
     <section class="espera">
       <p class="estado">
-        <strong>{publicados.length} de {partidos.length}</strong> formaciones han publicado su programa completo para el 29 de noviembre.
+        <strong>{publicados.length} de {partidos.length}</strong> formaciones publicaron su programa completo para el 29 de noviembre.
       </p>
       <p class="suave">La comparación tema a tema aún no está abierta. Mientras tanto, puedes ver <a href="/votaciones">lo que votaron</a> en la última legislatura.</p>
     </section>
@@ -105,7 +105,7 @@ const esWeb = (siglas: string) => Boolean((fuenteDe(siglas) as Programa)?.web);
         </nav>
         <div class="otros-filtros">
           <label class="elegir-provincia">
-            <span>Se puede votar en</span>
+            <span>Se presentó en</span>
             <span class="desplegable">
               <select data-provincia>
                 <option value="">toda España</option>
@@ -157,7 +157,7 @@ const esWeb = (siglas: string) => Boolean((fuenteDe(siglas) as Programa)?.web);
           </section>
         ))}
       </div>
-      <p class="ninguna suave" data-ninguna hidden>Ninguna de las formaciones elegidas se presenta en esa provincia.</p>
+      <p class="ninguna suave" data-ninguna hidden>Ninguna de las formaciones elegidas se presentó en esa provincia.</p>
     </>
   )}
 
@@ -183,9 +183,9 @@ const esWeb = (siglas: string) => Boolean((fuenteDe(siglas) as Programa)?.web);
     ))}
   </ul>
   <p class="suave nota">
-    Las formaciones con candidaturas proclamadas al Congreso y en cuántas de las 52 circunscripciones se presentan. Se agrupan las variantes
-    territoriales de una misma formación. Aún pueden cambiar por los recursos previstos en la ley. Contamos como programa el documento que la formación
-    ofrece como su programa para estas elecciones, sea cual sea su extensión. Si solo lo publica como página web, lo enlazamos junto a una copia guardada en archive.org. Folletos y documentos de otras elecciones se enlazan junto a su nombre, sin contarlos. «Pendiente» significa que no lo hemos
+    Las formaciones con candidaturas proclamadas al Congreso y en cuántas de las 52 circunscripciones se presentaron. Se agrupan las variantes
+    territoriales de una misma formación. Contamos como programa el documento que la formación
+    ofreció como su programa para estas elecciones, sea cual sea su extensión. Si solo lo publicó como página web, lo enlazamos junto a una copia guardada en archive.org. Folletos y documentos de otras elecciones se enlazan junto a su nombre, sin contarlos. «Pendiente» significa que no lo hemos
     localizado en su web. Si falta algo, avísanos.
   </p>
   <Fuente de={['candidaturas2026', 'candidaturas2026correccion', 'loreg']} calculo detalle="art. 49 de la ley electoral" />
@@ -307,7 +307,7 @@ const esWeb = (siglas: string) => Boolean((fuenteDe(siglas) as Programa)?.web);
         if (!col.hidden) visibles++;
       });
       ninguna.hidden = visibles > 0;
-      nota.textContent = `Formaciones con un documento extenso ya revisado: ${conPrograma} de ${totales[provincia || 'todas']}. Las demás se añadirán cuando lo publiquen.`;
+      nota.textContent = `Formaciones con un documento extenso ya revisado: ${conPrograma} de ${totales[provincia || 'todas']}.`;
       marcarCol();
     };
     // Propuestas del tema elegido en cada tarjeta

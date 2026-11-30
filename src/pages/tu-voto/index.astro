@@ -13,7 +13,7 @@ const maximo = Math.max(...provincias.map((p) => p.escanos2026));
 const n = (x: number) => x.toLocaleString('es-ES', { useGrouping: 'always' } as Intl.NumberFormatOptions);
 ---
 
-<Base title="Diputados por provincia el 29 de noviembre · tuvotocuenta" description="Las 52 circunscripciones de las elecciones generales del 29 de noviembre: cuántos diputados elige cada una, quién se presenta y cuántos votos costó un escaño en 2023.">
+<Base title="Resultado por provincia del 29 de noviembre · tuvotocuenta" description="Las 52 circunscripciones de las elecciones generales del 29 de noviembre: cuántos diputados eligió cada una, quién se presentó, el resultado y cuántos votos costó un escaño en 2023.">
   <h1>Tu voto en<br /><em>tu provincia</em></h1>
   <p class="entradilla">Cada provincia elige a sus diputados, y después el Congreso elige al presidente.</p>
   <Fuente de="constitucion" detalle="art. 99" />
@@ -27,7 +27,7 @@ const n = (x: number) => x.toLocaleString('es-ES', { useGrouping: 'always' } as 
 
   <a class="a-senado" href="/tu-voto/senado">
     <span class="a-senado-titulo">¿Y el Senado? <span class="flecha" aria-hidden="true">→</span></span>
-    <span class="suave">Se vota a personas, en otra papeleta. Cuántos nombres marcar y qué anula el voto.</span>
+    <span class="suave">Se vota a personas, en otra papeleta. Quién se presentó y cómo funciona.</span>
   </a>
 
   <TuProvincia />

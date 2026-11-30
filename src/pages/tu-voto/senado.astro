@@ -29,13 +29,13 @@ const otros = repartos.filter((r) => r.valores !== '3-1').map((r) => ({ ...r, pr
 const porNombre = [...provincias].sort((a, b) => a.slug.localeCompare(b.slug, 'es'));
 ---
 
-<Base title="Cómo se vota al Senado el 29 de noviembre · tuvotocuenta" description="La papeleta del Senado, cuántos nombres puedes marcar en tu provincia o isla, qué anula el voto y quién sale elegido. Con los artículos de la ley electoral.">
+<Base title="Cómo se vota al Senado · tuvotocuenta" description="La papeleta del Senado, cuántos nombres puedes marcar en tu provincia o isla, qué anula el voto y quién sale elegido. Con los artículos de la ley electoral.">
   <a href="/tu-voto" class="volver suave">← Tu voto</a>
   <h1>Cómo se vota<br /><em>al Senado</em></h1>
-  <p class="entradilla">El mismo día, en otra papeleta, eliges senadores. Aquí no se vota a una lista: se vota a personas.</p>
+  <p class="entradilla">El mismo día que al Congreso, en otra papeleta, se eligen senadores. Aquí no se vota a una lista: se vota a personas.</p>
 
   <dl class="cifras-cabecera">
-    <div><dt class="cifra">{elegidos}</dt><dd>senadores se eligen el 29 de noviembre</dd></div>
+    <div><dt class="cifra">{elegidos}</dt><dd>senadores se eligieron el 29 de noviembre</dd></div>
     <div><dt class="cifra">{circs.length}</dt><dd>circunscripciones: provincias, islas, Ceuta y Melilla</dd></div>
     <div><dt class="cifra">{candidatos}</dt><dd>candidatos, sin contar suplentes</dd></div>
   </dl>
@@ -88,7 +88,7 @@ const porNombre = [...provincias].sort((a, b) => a.slug.localeCompare(b.slug, 'e
     </li>
     <li>
       <h2>Y otros senadores que no se votan</h2>
-      <p>Cada comunidad autónoma designa además un senador y otro más por cada millón de habitantes. Los elige su parlamento autonómico, no los votantes el 29 de noviembre.</p>
+      <p>Cada comunidad autónoma designa además un senador y otro más por cada millón de habitantes. Los elige su parlamento autonómico, no los votantes.</p>
       <Fuente de="constitucion" detalle="art. 69.5" />
     </li>
   </ol>

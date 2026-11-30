@@ -55,6 +55,6 @@ await guardar(plantilla('Después de votar,', 'comprueba.', 'Elecciones generale
 for (const p of resultados) {
   const e = escanos2026.find((x) => x.id === p.id);
   const palabra = e.escanos === 1 ? 'diputado' : 'diputados';
-  await guardar(plantilla(p.nombre, `elige ${e.escanos} ${palabra}.`, 'Cómo cuenta tu voto el 29 de noviembre'), `public/og/${slug(p.id, p.nombre)}.png`);
+  await guardar(plantilla(p.nombre, `eligió ${e.escanos} ${palabra}.`, 'Resultado del 29 de noviembre'), `public/og/${slug(p.id, p.nombre)}.png`);
 }
 console.log(`${resultados.length + 1} imágenes → public/og/`);

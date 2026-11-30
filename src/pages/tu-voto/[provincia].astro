@@ -63,7 +63,7 @@ const senado23 = (senado2023.provincias.find((x) => x.id === p.id)?.circunscripc
 });
 ---
 
-<Base imagen={`/og/${p.slug}.png`} title={`${p.nombre} el 29 de noviembre: diputados y candidaturas · tuvotocuenta`} description={`${p.nombre} elige ${p.escanos2026} ${palabra(p.escanos2026)} el 29 de noviembre. Cómo se repartieron en 2023 y cuántos votos cuesta un escaño.`}>
+<Base imagen={`/og/${p.slug}.png`} title={r26 ? `${p.nombre}: resultado del 29 de noviembre · tuvotocuenta` : `${p.nombre} el 29 de noviembre: diputados y candidaturas · tuvotocuenta`} description={r26 ? `${p.nombre} eligió ${p.escanos2026} ${palabra(p.escanos2026)} el 29 de noviembre. El resultado, quién se presentó y la comparación con 2023.` : `${p.nombre} elige ${p.escanos2026} ${palabra(p.escanos2026)} el 29 de noviembre. Cómo se repartieron en 2023 y cuántos votos cuesta un escaño.`}>
   <a href="/tu-voto" class="volver suave">← Todas las provincias</a>
   <h1>{p.nombre}</h1>
   <dl class="cifras-cabecera">
@@ -128,11 +128,11 @@ const senado23 = (senado2023.provincias.find((x) => x.id === p.id)?.circunscripc
 
   {presentadas && (
     <section class="presentadas" id="quien">
-      <h2>Quién se presenta</h2>
+      <h2>{r26 ? 'Quién se presentó' : 'Quién se presenta'}</h2>
       <p class="como-se-vota">
         {p.escanos2026 === 1
           ? 'Se vota la papeleta de una candidatura, sin cambiar nada en ella. El escaño es para el candidato de la más votada.'
-          : 'Se vota la lista entera de una candidatura, sin cambiar nombres ni orden. Los escaños que consiga son para los primeros de su lista.'}
+          : 'Se vota la lista entera de una candidatura, sin cambiar nombres ni orden. Los escaños que consigue son para los primeros de su lista.'}
         <Fuente de="loreg" detalle={p.escanos2026 === 1 ? 'arts. 96.2 y 163.2' : 'arts. 96.2 y 163.1.e'} />
       </p>
       <p class="suave nota-cand">En el orden del BOE. Pulsa una para ver su lista.</p>
@@ -187,7 +187,7 @@ const senado23 = (senado2023.provincias.find((x) => x.id === p.id)?.circunscripc
         );
       })}
       <p class="suave nota-cand">
-        Además de estos, cada parlamento autonómico designa otros senadores; no se votan el 29 de noviembre.
+        Además de estos, cada parlamento autonómico designa otros senadores; no los eligen los votantes.
         <Fuente de="constitucion" detalle="art. 69.5" />
       </p>
       <Fuente de={['candidaturas2026', 'loreg']} detalle="titulares en el orden del BOE; arts. 165 y 166 de la ley electoral" />
