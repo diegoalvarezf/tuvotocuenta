@@ -92,3 +92,32 @@ test('el chat da el resultado del Senado de 2023 con su cita', () => {
   const ibiza = c.consultar({ provincia: 'Formentera', camara: 'senado' }).senado.resultado_2023;
   assert.deepEqual(ibiza.circunscripciones.map((x) => x.isla), ['Eivissa-Formentera']);
 });
+
+test('el resultado del Senado de 2026 cuadra con las candidaturas proclamadas y con el total de Interior', () => {
+  const res = leer('senado-resultados-2026.json');
+  assert.ok(res.fuente.url.startsWith('https://'));
+  assert.equal(typeof res.provisional, 'boolean');
+  assert.ok(res.escrutado > 0 && res.escrutado <= 100);
+  assert.equal(res.provincias.length, 52);
+  let elegidos = 0;
+  for (const p of res.provincias) {
+    const proclamadas = senado.provincias.find((x) => x.id === p.id).circunscripciones;
+    assert.equal(p.circunscripciones.length, proclamadas.length, p.id);
+    for (const [i, c] of p.circunscripciones.entries()) {
+      const b = proclamadas[i];
+      const donde = `${p.id} ${c.isla ?? ''}`;
+      assert.equal(c.isla, b.isla, donde);
+      assert.equal(c.escanos, b.escanos, donde);
+      assert.equal(c.candidatos.length, b.candidaturas.reduce((s, k) => s + k.candidatos.length, 0), donde);
+      // Salen elegidos los más votados, tantos como puestos (art. 166.1.b)
+      const orden = [...c.candidatos].sort((x, y) => y.votos - x.votos);
+      assert.deepEqual(c.candidatos.map((k) => k.votos), orden.map((k) => k.votos), donde);
+      assert.equal(c.candidatos.filter((k) => k.elegido).length, c.escanos, donde);
+      assert.ok(c.candidatos.slice(0, c.escanos).every((k) => k.elegido), donde);
+      assert.ok(c.votantes <= c.censo && c.blanco + c.nulos <= c.votantes, donde);
+      elegidos += c.escanos;
+    }
+  }
+  assert.equal(elegidos, 209);
+  assert.equal(res.total.reduce((s, t) => s + t.senadores, 0), 209);
+});

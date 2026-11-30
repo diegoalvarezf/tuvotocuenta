@@ -82,6 +82,7 @@ Todos los datos salen de fuentes oficiales mediante los scripts de `scripts/`. L
 | Propuestas de un programa | `programa-extraer.mjs`, `propuestas-incorporar.mjs` | Programa oficial |
 | Avances de participación del 29 de noviembre | `participacion-2026.mjs` | Ministerio del Interior (web de resultados provisionales) |
 | Resultados del 29 de noviembre | `avance-2026.mjs`, `resultados-2026.mjs` | Ministerio del Interior (web de resultados provisionales) |
+| Resultado del Senado del 29 de noviembre (votos por candidato) | `senado-avance-2026.mjs` | Ministerio del Interior (web de resultados provisionales) |
 | Icono e imágenes para compartir | `favicon.mjs`, `og.mjs` | La propia web |
 
 Ejemplo, votaciones del Congreso:

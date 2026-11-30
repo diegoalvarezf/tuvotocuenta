@@ -1,0 +1,5781 @@
+{
+ "escrutado": 99.36,
+ "provisional": true,
+ "actualizado": "2026-11-30T04:20:47.011+00:00",
+ "total": [
+  {
+   "siglas": "PP",
+   "senadores": 126
+  },
+  {
+   "siglas": "SDP (PSOE, IU, MS, MM, COMPROMIS, CHA, BATZARRE)",
+   "senadores": 54
+  },
+  {
+   "siglas": "PSOE",
+   "senadores": 14
+  },
+  {
+   "siglas": "ERC-EH BILDU",
+   "senadores": 9
+  },
+  {
+   "siglas": "UPN-PP",
+   "senadores": 2
+  },
+  {
+   "siglas": "PSIB-PSOE-MÉS PER MALLORCA-SUMAR-EUIB",
+   "senadores": 1
+  },
+  {
+   "siglas": "A.H.I.",
+   "senadores": 1
+  },
+  {
+   "siglas": "PSOE-GxF-M.SUMAR",
+   "senadores": 1
+  },
+  {
+   "siglas": "ASG",
+   "senadores": 1
+  }
+ ],
+ "fuente": {
+  "nombre": "Ministerio del Interior, resultados provisionales",
+  "url": "https://resultados.29neleccionesgenerales.es"
+ },
+ "provincias": [
+  {
+   "id": "02",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 300002,
+     "votantes": 244690,
+     "blanco": 5428,
+     "nulos": 5715,
+     "escrutado": 99.56,
+     "candidatos": [
+      {
+       "nombre": "Miriam García Navarro",
+       "siglas": "PP",
+       "votos": 102252,
+       "elegido": true
+      },
+      {
+       "nombre": "Antonio Martínez Gómez",
+       "siglas": "PP",
+       "votos": 100427,
+       "elegido": true
+      },
+      {
+       "nombre": "Pilar Milagros Rojo Noguera",
+       "siglas": "PP",
+       "votos": 97941,
+       "elegido": true
+      },
+      {
+       "nombre": "Isabel Belén Iniesta Egido",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 80668,
+       "elegido": true
+      },
+      {
+       "nombre": "Francisco José Requena Terol",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 79132,
+       "elegido": false
+      },
+      {
+       "nombre": "María Rosario Herrera Gómez",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 78921,
+       "elegido": false
+      },
+      {
+       "nombre": "Román Jesús González Balado",
+       "siglas": "VOX",
+       "votos": 48872,
+       "elegido": false
+      },
+      {
+       "nombre": "Virginia Carrión Peralta",
+       "siglas": "VOX",
+       "votos": 46251,
+       "elegido": false
+      },
+      {
+       "nombre": "Ginés Luis Núñez Martínez",
+       "siglas": "VOX",
+       "votos": 44289,
+       "elegido": false
+      },
+      {
+       "nombre": "Sara García Jiménez",
+       "siglas": "MUNDO+JUSTO",
+       "votos": 2726,
+       "elegido": false
+      },
+      {
+       "nombre": "Luis Ángel Aguilar Montero",
+       "siglas": "PODEMOS",
+       "votos": 2100,
+       "elegido": false
+      },
+      {
+       "nombre": "María de los Llanos Rabadán Navarro",
+       "siglas": "PODEMOS",
+       "votos": 1989,
+       "elegido": false
+      },
+      {
+       "nombre": "Antonio Brell Díaz",
+       "siglas": "PODEMOS",
+       "votos": 1369,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 1303601,
+     "votantes": 1033774,
+     "blanco": 21327,
+     "nulos": 26411,
+     "escrutado": 100,
+     "candidatos": [
+      {
+       "nombre": "Eva Ortiz Vilella",
+       "siglas": "PP",
+       "votos": 469089,
+       "elegido": true
+      },
+      {
+       "nombre": "Agustín Almodóbar Barceló",
+       "siglas": "PP",
+       "votos": 457695,
+       "elegido": true
+      },
+      {
+       "nombre": "María Francisca Sempere Ripoll",
+       "siglas": "PP",
+       "votos": 386751,
+       "elegido": true
+      },
+      {
+       "nombre": "Inmaculada Orozco Ripoll",
+       "siglas": "SDP (PSOE-COMPROMIS-EUPV)",
+       "votos": 375734,
+       "elegido": true
+      },
+      {
+       "nombre": "Francisco Miguel Fenollar Iváñez",
+       "siglas": "SDP (PSOE-COMPROMIS-EUPV)",
+       "votos": 375095,
+       "elegido": false
+      },
+      {
+       "nombre": "Vicent Grimalt Boronat",
+       "siglas": "SDP (PSOE-COMPROMIS-EUPV)",
+       "votos": 363352,
+       "elegido": false
+      },
+      {
+       "nombre": "Aurora Rodil Martínez",
+       "siglas": "VOX",
+       "votos": 235078,
+       "elegido": false
+      },
+      {
+       "nombre": "Miguel Arsen Kerobyan Arshakyan",
+       "siglas": "PCTE",
+       "votos": 15342,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 487826,
+     "votantes": 378677,
+     "blanco": 5361,
+     "nulos": 7737,
+     "escrutado": 100,
+     "candidatos": [
+      {
+       "nombre": "Miguel Ángel Castellón Rubio",
+       "siglas": "PP",
+       "votos": 150646,
+       "elegido": true
+      },
+      {
+       "nombre": "Ana María Martínez Labella",
+       "siglas": "PP",
+       "votos": 148307,
+       "elegido": true
+      },
+      {
+       "nombre": "Juan José Matarí Sáez",
+       "siglas": "PP",
+       "votos": 142404,
+       "elegido": true
+      },
+      {
+       "nombre": "José María Martín Fernández",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 101948,
+       "elegido": true
+      },
+      {
+       "nombre": "María Jesús Amate Ruiz",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 101262,
+       "elegido": false
+      },
+      {
+       "nombre": "Marta Asunción Castro Fuertes",
+       "siglas": "VOX",
+       "votos": 99401,
+       "elegido": false
+      },
+      {
+       "nombre": "Ismael Gil Salmerón",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 98590,
+       "elegido": false
+      },
+      {
+       "nombre": "Carlos Antonio García Sánchez",
+       "siglas": "VOX",
+       "votos": 94000,
+       "elegido": false
+      },
+      {
+       "nombre": "Amadea García Martínez",
+       "siglas": "VOX",
+       "votos": 90719,
+       "elegido": false
+      },
+      {
+       "nombre": "Vanesa Martínez Crisol",
+       "siglas": "ADELANTE ANDALUCÍA",
+       "votos": 14020,
+       "elegido": false
+      },
+      {
+       "nombre": "Luis María Salmerón Hinojosa",
+       "siglas": "ADELANTE ANDALUCÍA",
+       "votos": 11320,
+       "elegido": false
+      },
+      {
+       "nombre": "Carmen María González Jiménez",
+       "siglas": "ADELANTE ANDALUCÍA",
+       "votos": 10860,
+       "elegido": false
+      },
+      {
+       "nombre": "María de los Milagros Torrejón Carabe",
+       "siglas": "PODEMOS",
+       "votos": 2240,
+       "elegido": false
+      },
+      {
+       "nombre": "Carlos Julián Molina López",
+       "siglas": "ESCAÑOS EN BLANCO",
+       "votos": 1923,
+       "elegido": false
+      },
+      {
+       "nombre": "Rosa María Martínez Ortega",
+       "siglas": "PODEMOS",
+       "votos": 1447,
+       "elegido": false
+      },
+      {
+       "nombre": "Fernando Fernández Frontela",
+       "siglas": "PODEMOS",
+       "votos": 1432,
+       "elegido": false
+      },
+      {
+       "nombre": "José Arturo Lay Frías",
+       "siglas": "MUNDO+JUSTO",
+       "votos": 1255,
+       "elegido": false
+      },
+      {
+       "nombre": "Alberto Martínez Jódar",
+       "siglas": "PCTE",
+       "votos": 1123,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "01",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 256982,
+     "votantes": 205021,
+     "blanco": 2732,
+     "nulos": 3948,
+     "escrutado": 100,
+     "candidatos": [
+      {
+       "nombre": "Daniel Senderos Oraá",
+       "siglas": "SDP (PSOE-EZAN IU-MS)",
+       "votos": 63251,
+       "elegido": true
+      },
+      {
+       "nombre": "Paula Somalo García",
+       "siglas": "SDP (PSOE-EZAN IU-MS)",
+       "votos": 62050,
+       "elegido": true
+      },
+      {
+       "nombre": "Adolfo Lander Vera",
+       "siglas": "SDP (PSOE-EZAN IU-MS)",
+       "votos": 59179,
+       "elegido": true
+      },
+      {
+       "nombre": "Josu Estarrona Elizondo",
+       "siglas": "EH BILDU-ERC",
+       "votos": 53816,
+       "elegido": true
+      },
+      {
+       "nombre": "Ainhize Solaun Mendiguren",
+       "siglas": "EH BILDU-ERC",
+       "votos": 51780,
+       "elegido": false
+      },
+      {
+       "nombre": "Manu Martínez Aguirre",
+       "siglas": "EH BILDU-ERC",
+       "votos": 49058,
+       "elegido": false
+      },
+      {
+       "nombre": "Daniel García Ruiz",
+       "siglas": "PP",
+       "votos": 44955,
+       "elegido": false
+      },
+      {
+       "nombre": "Marta Alaña Alonso",
+       "siglas": "PP",
+       "votos": 44120,
+       "elegido": false
+      },
+      {
+       "nombre": "Mikel Rogado García",
+       "siglas": "PP",
+       "votos": 40030,
+       "elegido": false
+      },
+      {
+       "nombre": "Saray Zárate Fernández de Landa",
+       "siglas": "EAJ-PNV",
+       "votos": 30469,
+       "elegido": false
+      },
+      {
+       "nombre": "Angel Marcos Pérez de Arrilucea Pérez de Leceta",
+       "siglas": "EAJ-PNV",
+       "votos": 27958,
+       "elegido": false
+      },
+      {
+       "nombre": "Arantza Yarza Valle",
+       "siglas": "EAJ-PNV",
+       "votos": 27080,
+       "elegido": false
+      },
+      {
+       "nombre": "María Amaya Martínez Grisaleña",
+       "siglas": "VOX",
+       "votos": 9742,
+       "elegido": false
+      },
+      {
+       "nombre": "Juan José Miller Valdez",
+       "siglas": "PODEMOS",
+       "votos": 1888,
+       "elegido": false
+      },
+      {
+       "nombre": "Luis María Ormaetxea Santsiñena",
+       "siglas": "ESCAÑOS EN BLANCO",
+       "votos": 1699,
+       "elegido": false
+      },
+      {
+       "nombre": "Esther San Martín Gil",
+       "siglas": "PODEMOS",
+       "votos": 1643,
+       "elegido": false
+      },
+      {
+       "nombre": "Eva María Carrascal Salgado",
+       "siglas": "ESCAÑOS EN BLANCO",
+       "votos": 1521,
+       "elegido": false
+      },
+      {
+       "nombre": "Ignacio Lijó Sancho",
+       "siglas": "MUNDO+JUSTO",
+       "votos": 1229,
+       "elegido": false
+      },
+      {
+       "nombre": "Txomin-Domingo Valluerca Monje",
+       "siglas": "PODEMOS",
+       "votos": 1118,
+       "elegido": false
+      },
+      {
+       "nombre": "Aimar Rodríguez Soto",
+       "siglas": "PCTE/ELAK",
+       "votos": 945,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "33",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 835406,
+     "votantes": 654907,
+     "blanco": 15267,
+     "nulos": 13337,
+     "escrutado": 99.38,
+     "candidatos": [
+      {
+       "nombre": "María del Pilar Fernández Pardo",
+       "siglas": "PP",
+       "votos": 283907,
+       "elegido": true
+      },
+      {
+       "nombre": "Silverio Argüelles García",
+       "siglas": "PP",
+       "votos": 281646,
+       "elegido": true
+      },
+      {
+       "nombre": "Iván González Espina",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 271914,
+       "elegido": true
+      },
+      {
+       "nombre": "Antona Luengo Sánchez",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 269033,
+       "elegido": true
+      },
+      {
+       "nombre": "Julio Tamés Sordo",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 264052,
+       "elegido": false
+      },
+      {
+       "nombre": "José Manuel Fernández Díaz (Chami)",
+       "siglas": "PP",
+       "votos": 217600,
+       "elegido": false
+      },
+      {
+       "nombre": "Sara Concepción Álvarez Rouco",
+       "siglas": "VOX",
+       "votos": 127548,
+       "elegido": false
+      },
+      {
+       "nombre": "Eva María Fernández González",
+       "siglas": "PODEMOS",
+       "votos": 10467,
+       "elegido": false
+      },
+      {
+       "nombre": "Roberto González García",
+       "siglas": "PODEMOS",
+       "votos": 7342,
+       "elegido": false
+      },
+      {
+       "nombre": "José Iván Fernández Andrade",
+       "siglas": "PCTE",
+       "votos": 7104,
+       "elegido": false
+      },
+      {
+       "nombre": "María Alejandra Tejón Ballesteros",
+       "siglas": "PODEMOS",
+       "votos": 7087,
+       "elegido": false
+      },
+      {
+       "nombre": "Elisa García Gutiérrez",
+       "siglas": "MUNDO+JUSTO",
+       "votos": 5735,
+       "elegido": false
+      },
+      {
+       "nombre": "Ángel Fernández Santos",
+       "siglas": "PUEDE",
+       "votos": 2104,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "05",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 127005,
+     "votantes": 103787,
+     "blanco": 2190,
+     "nulos": 2835,
+     "escrutado": 100,
+     "candidatos": [
+      {
+       "nombre": "Carlos García González",
+       "siglas": "PP",
+       "votos": 46281,
+       "elegido": true
+      },
+      {
+       "nombre": "Alicia García Rodríguez",
+       "siglas": "PP",
+       "votos": 46270,
+       "elegido": true
+      },
+      {
+       "nombre": "María Pilar Rodríguez Aparicio",
+       "siglas": "PP",
+       "votos": 44349,
+       "elegido": true
+      },
+      {
+       "nombre": "Carlos Montesino Garro",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 31687,
+       "elegido": true
+      },
+      {
+       "nombre": "Cristina Pindado López Samaniego",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 30683,
+       "elegido": false
+      },
+      {
+       "nombre": "Juan Carlos Del Bosque Portero",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 29908,
+       "elegido": false
+      },
+      {
+       "nombre": "Clara Isabel Rubio Contreras",
+       "siglas": "VOX",
+       "votos": 19587,
+       "elegido": false
+      },
+      {
+       "nombre": "Carlos Salazar Moreta",
+       "siglas": "VOX",
+       "votos": 17864,
+       "elegido": false
+      },
+      {
+       "nombre": "Bárbara Vallejo Fernández-Cano",
+       "siglas": "VOX",
+       "votos": 17059,
+       "elegido": false
+      },
+      {
+       "nombre": "Amador María Villar Riu",
+       "siglas": "MUNDO+JUSTO",
+       "votos": 1251,
+       "elegido": false
+      },
+      {
+       "nombre": "David Arense Jiménez",
+       "siglas": "PODEMOS",
+       "votos": 970,
+       "elegido": false
+      },
+      {
+       "nombre": "Rebeca Acevedo García",
+       "siglas": "PODEMOS",
+       "votos": 886,
+       "elegido": false
+      },
+      {
+       "nombre": "Javier Jara García",
+       "siglas": "PODEMOS",
+       "votos": 713,
+       "elegido": false
+      },
+      {
+       "nombre": "José María Martín García",
+       "siglas": "P.D.S.J.E.",
+       "votos": 614,
+       "elegido": false
+      },
+      {
+       "nombre": "Virginia Maycas Márquez",
+       "siglas": "P.D.S.J.E.",
+       "votos": 499,
+       "elegido": false
+      },
+      {
+       "nombre": "Luis Miguel Sáenz de la Puente",
+       "siglas": "P.D.S.J.E.",
+       "votos": 360,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "06",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 538978,
+     "votantes": 428971,
+     "blanco": 8998,
+     "nulos": 15628,
+     "escrutado": 99.87,
+     "candidatos": [
+      {
+       "nombre": "Ana Fernández Salguero Elena",
+       "siglas": "PP",
+       "votos": 190212,
+       "elegido": true
+      },
+      {
+       "nombre": "José Antonio Monago Terraza",
+       "siglas": "PP",
+       "votos": 186461,
+       "elegido": true
+      },
+      {
+       "nombre": "Manuel Lavado Barroso",
+       "siglas": "PP",
+       "votos": 163844,
+       "elegido": true
+      },
+      {
+       "nombre": "José Luis Quintana Álvarez",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 159196,
+       "elegido": true
+      },
+      {
+       "nombre": "Sandra Caballero Expósito",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 157715,
+       "elegido": false
+      },
+      {
+       "nombre": "Joaquín Macías Rodríguez",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 154764,
+       "elegido": false
+      },
+      {
+       "nombre": "Andrés Barrera Rangel",
+       "siglas": "VOX",
+       "votos": 76177,
+       "elegido": false
+      },
+      {
+       "nombre": "Gerardo Rubio Muñoz",
+       "siglas": "NEX",
+       "votos": 7189,
+       "elegido": false
+      },
+      {
+       "nombre": "María de los Ángeles Campos Paniagua",
+       "siglas": "NEX",
+       "votos": 6582,
+       "elegido": false
+      },
+      {
+       "nombre": "Jesús Cerrato Porro",
+       "siglas": "NEX",
+       "votos": 5249,
+       "elegido": false
+      },
+      {
+       "nombre": "Rosa Mogollón Calvo",
+       "siglas": "PODEMOS",
+       "votos": 4349,
+       "elegido": false
+      },
+      {
+       "nombre": "Antonio De la Cruz Ruiz Millán",
+       "siglas": "PODEMOS",
+       "votos": 2932,
+       "elegido": false
+      },
+      {
+       "nombre": "Araceli Ortiz Trejo",
+       "siglas": "PODEMOS",
+       "votos": 2894,
+       "elegido": false
+      },
+      {
+       "nombre": "Ángel Fernando Manzano Sánchez",
+       "siglas": "MUNDO+JUSTO",
+       "votos": 2266,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "07",
+   "circunscripciones": [
+    {
+     "isla": "Mallorca",
+     "escanos": 3,
+     "censo": 644842,
+     "votantes": 470967,
+     "blanco": 11256,
+     "nulos": 11552,
+     "escrutado": 99.61,
+     "candidatos": [
+      {
+       "nombre": "Sebastià Sagreras Ballester",
+       "siglas": "PP",
+       "votos": 254408,
+       "elegido": true
+      },
+      {
+       "nombre": "María Belén Bordils Girona",
+       "siglas": "PP",
+       "votos": 242840,
+       "elegido": true
+      },
+      {
+       "nombre": "Catalina Cladera Crespí",
+       "siglas": "PSIB-PSOE-MÉS PER MALLORCA-SUMAR-EUIB",
+       "votos": 181897,
+       "elegido": true
+      },
+      {
+       "nombre": "Francisco José González Paredes",
+       "siglas": "PSIB-PSOE-MÉS PER MALLORCA-SUMAR-EUIB",
+       "votos": 170330,
+       "elegido": false
+      },
+      {
+       "nombre": "Agustín Gálvez Martínez",
+       "siglas": "PCTE",
+       "votos": 8121,
+       "elegido": false
+      }
+     ]
+    },
+    {
+     "isla": "Menorca",
+     "escanos": 1,
+     "censo": 75785,
+     "votantes": 53074,
+     "blanco": 1481,
+     "nulos": 1391,
+     "escrutado": 98.17,
+     "candidatos": [
+      {
+       "nombre": "Ramón Sintes Villalonga",
+       "siglas": "PP",
+       "votos": 25237,
+       "elegido": true
+      },
+      {
+       "nombre": "Joana María Barceló Martí",
+       "siglas": "PSOE-MÉS PER MENORCA-EM-EU-PODEMOS",
+       "votos": 24965,
+       "elegido": false
+      }
+     ]
+    },
+    {
+     "isla": "Eivissa",
+     "escanos": 1,
+     "censo": 100555,
+     "votantes": 67932,
+     "blanco": 1610,
+     "nulos": 2119,
+     "escrutado": 99.3,
+     "candidatos": [
+      {
+       "nombre": "María del Carmen Ferrer Torres",
+       "siglas": "PP",
+       "votos": 37577,
+       "elegido": true
+      },
+      {
+       "nombre": "Juanjo Ferrer Martínez",
+       "siglas": "PSOE-SUMAR-EUIB-ARA EIVISSA-PODEM",
+       "votos": 26626,
+       "elegido": false
+      }
+     ]
+    },
+    {
+     "isla": "Formentera",
+     "escanos": 1,
+     "censo": 7372,
+     "votantes": 4719,
+     "blanco": 82,
+     "nulos": 120,
+     "escrutado": 100,
+     "candidatos": [
+      {
+       "nombre": "Neus Massanet Florit",
+       "siglas": "PSOE-GxF-M.SUMAR",
+       "votos": 2101,
+       "elegido": true
+      },
+      {
+       "nombre": "Vicente Tur Costa",
+       "siglas": "SA UNIÓ",
+       "votos": 2026,
+       "elegido": false
+      },
+      {
+       "nombre": "Lorenzo Córdoba Marí",
+       "siglas": "FV",
+       "votos": 390,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "08",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 4133494,
+     "votantes": 3167461,
+     "blanco": 56972,
+     "nulos": 53904,
+     "escrutado": 98.6,
+     "candidatos": [
+      {
+       "nombre": "Raquel Sánchez Jimenez",
+       "siglas": "PSC",
+       "votos": 1027524,
+       "elegido": true
+      },
+      {
+       "nombre": "Gabriel Colomé Garcia",
+       "siglas": "PSC",
+       "votos": 931850,
+       "elegido": true
+      },
+      {
+       "nombre": "Cristobalina Albéndiz Pérez",
+       "siglas": "PSC",
+       "votos": 894814,
+       "elegido": true
+      },
+      {
+       "nombre": "Francesc-Marc Álvaro i Vidal",
+       "siglas": "ERC-EH BILDU",
+       "votos": 683271,
+       "elegido": true
+      },
+      {
+       "nombre": "Mercedes Vidal Lago",
+       "siglas": "ERC-EH BILDU",
+       "votos": 610392,
+       "elegido": false
+      },
+      {
+       "nombre": "Joaquim (Pim) Camprubí i Cabané",
+       "siglas": "ERC-EH BILDU",
+       "votos": 539478,
+       "elegido": false
+      },
+      {
+       "nombre": "Josep Tutusaus Besante",
+       "siglas": "PP",
+       "votos": 529004,
+       "elegido": false
+      },
+      {
+       "nombre": "Mónica Parés Centeno",
+       "siglas": "PP",
+       "votos": 513295,
+       "elegido": false
+      },
+      {
+       "nombre": "Javier Guasch Torrens",
+       "siglas": "PP",
+       "votos": 488978,
+       "elegido": false
+      },
+      {
+       "nombre": "María Elisa García Fuster",
+       "siglas": "VOX",
+       "votos": 336162,
+       "elegido": false
+      },
+      {
+       "nombre": "Josep Maria Vida de Abadal i Serra",
+       "siglas": "JxCat",
+       "votos": 333089,
+       "elegido": false
+      },
+      {
+       "nombre": "Jorge Mena Gálvez",
+       "siglas": "VOX",
+       "votos": 316894,
+       "elegido": false
+      },
+      {
+       "nombre": "Anna Cols i Aguilar",
+       "siglas": "JxCat",
+       "votos": 309091,
+       "elegido": false
+      },
+      {
+       "nombre": "Laura Alzamora Merino",
+       "siglas": "C-DEM",
+       "votos": 305157,
+       "elegido": false
+      },
+      {
+       "nombre": "María Montserrat Piqueras Ruiz",
+       "siglas": "VOX",
+       "votos": 304467,
+       "elegido": false
+      },
+      {
+       "nombre": "Oriol Izquierdo i Llopis",
+       "siglas": "JxCat",
+       "votos": 282538,
+       "elegido": false
+      },
+      {
+       "nombre": "Miquel Àngel Essomba Gelabert",
+       "siglas": "C-DEM",
+       "votos": 217094,
+       "elegido": false
+      },
+      {
+       "nombre": "Aïda Llauradó Álvarez",
+       "siglas": "C-DEM",
+       "votos": 214775,
+       "elegido": false
+      },
+      {
+       "nombre": "Ferran Peris Serrano",
+       "siglas": "PCTC",
+       "votos": 32479,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "48",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 909357,
+     "votantes": 719344,
+     "blanco": 9381,
+     "nulos": 12286,
+     "escrutado": 99.09,
+     "candidatos": [
+      {
+       "nombre": "Txema Oleaga Zalvidea",
+       "siglas": "SDP (PSOE-EZAN IU-MS)",
+       "votos": 214051,
+       "elegido": true
+      },
+      {
+       "nombre": "Alba Gutierrez Gomez",
+       "siglas": "SDP (PSOE-EZAN IU-MS)",
+       "votos": 209745,
+       "elegido": true
+      },
+      {
+       "nombre": "Juan Carlos (Txitxo) Abascal Candas",
+       "siglas": "SDP (PSOE-EZAN IU-MS)",
+       "votos": 202074,
+       "elegido": true
+      },
+      {
+       "nombre": "Idurre Bideguren Gabantxo",
+       "siglas": "EH BILDU-ERC",
+       "votos": 198701,
+       "elegido": true
+      },
+      {
+       "nombre": "Martin Arrasate Iriarte",
+       "siglas": "EH BILDU-ERC",
+       "votos": 188867,
+       "elegido": false
+      },
+      {
+       "nombre": "Aitziber Ibaibarriaga Etxebarrieta",
+       "siglas": "EH BILDU-ERC",
+       "votos": 185704,
+       "elegido": false
+      },
+      {
+       "nombre": "Nerea Ahedo Ceza",
+       "siglas": "EAJ-PNV",
+       "votos": 164476,
+       "elegido": false
+      },
+      {
+       "nombre": "Kepa Lambarri Camilo",
+       "siglas": "EAJ-PNV",
+       "votos": 156092,
+       "elegido": false
+      },
+      {
+       "nombre": "María Dolores Etxano Varela",
+       "siglas": "EAJ-PNV",
+       "votos": 152925,
+       "elegido": false
+      },
+      {
+       "nombre": "Jon Albisu Seoane",
+       "siglas": "PP",
+       "votos": 111347,
+       "elegido": false
+      },
+      {
+       "nombre": "Paula Garagalza Muñoz",
+       "siglas": "PP",
+       "votos": 109536,
+       "elegido": false
+      },
+      {
+       "nombre": "Luis Peña Barturen",
+       "siglas": "PP",
+       "votos": 100956,
+       "elegido": false
+      },
+      {
+       "nombre": "Ángel Martínez Villastrigo",
+       "siglas": "VOX",
+       "votos": 19840,
+       "elegido": false
+      },
+      {
+       "nombre": "Miguel Fernández Marcos",
+       "siglas": "PODEMOS",
+       "votos": 6285,
+       "elegido": false
+      },
+      {
+       "nombre": "María Teresa Junquera Galende",
+       "siglas": "PODEMOS",
+       "votos": 5283,
+       "elegido": false
+      },
+      {
+       "nombre": "Miguel Angel Carpintero Alfaro",
+       "siglas": "PODEMOS",
+       "votos": 3929,
+       "elegido": false
+      },
+      {
+       "nombre": "Jesús Barcina Burgui",
+       "siglas": "MUNDO+JUSTO",
+       "votos": 3178,
+       "elegido": false
+      },
+      {
+       "nombre": "Judith López Cano",
+       "siglas": "MUNDO+JUSTO",
+       "votos": 2617,
+       "elegido": false
+      },
+      {
+       "nombre": "Oscar Frontaura García",
+       "siglas": "PCTE/ELAK",
+       "votos": 2564,
+       "elegido": false
+      },
+      {
+       "nombre": "Francisco Javier Barcina Elcuaz",
+       "siglas": "MUNDO+JUSTO",
+       "votos": 1857,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "09",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 278221,
+     "votantes": 221400,
+     "blanco": 5791,
+     "nulos": 5475,
+     "escrutado": 99.17,
+     "candidatos": [
+      {
+       "nombre": "Francisco Javier Lacalle Lacalle",
+       "siglas": "PP",
+       "votos": 89485,
+       "elegido": true
+      },
+      {
+       "nombre": "María Sandra Moneo Díez",
+       "siglas": "PP",
+       "votos": 89008,
+       "elegido": true
+      },
+      {
+       "nombre": "Salvador De Foronda Vaquero",
+       "siglas": "PP",
+       "votos": 86519,
+       "elegido": true
+      },
+      {
+       "nombre": "María Aitana Hernando Ruiz",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 79424,
+       "elegido": true
+      },
+      {
+       "nombre": "Carlos Serrano Hermo",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 77342,
+       "elegido": false
+      },
+      {
+       "nombre": "María Concepción Camarero Merino",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 76455,
+       "elegido": false
+      },
+      {
+       "nombre": "Fernando Martínez-Acitores Puig",
+       "siglas": "VOX",
+       "votos": 37585,
+       "elegido": false
+      },
+      {
+       "nombre": "María Teresa Alonso Ortega",
+       "siglas": "VOX",
+       "votos": 34086,
+       "elegido": false
+      },
+      {
+       "nombre": "José Manuel Gutiérrez Martínez",
+       "siglas": "VOX",
+       "votos": 32317,
+       "elegido": false
+      },
+      {
+       "nombre": "Mónica López Blanco",
+       "siglas": "PODEMOS",
+       "votos": 3600,
+       "elegido": false
+      },
+      {
+       "nombre": "German López Castro",
+       "siglas": "MUNDO+JUSTO",
+       "votos": 3003,
+       "elegido": false
+      },
+      {
+       "nombre": "Jaime Saiz de la Peña",
+       "siglas": "PCTE",
+       "votos": 2383,
+       "elegido": false
+      },
+      {
+       "nombre": "Georges Mirko Dimitrijevic Pozo",
+       "siglas": "PODEMOS",
+       "votos": 2065,
+       "elegido": false
+      },
+      {
+       "nombre": "María Ángeles Castrillo Martínez",
+       "siglas": "PODEMOS",
+       "votos": 2054,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 321085,
+     "votantes": 254020,
+     "blanco": 5338,
+     "nulos": 9414,
+     "escrutado": 99.45,
+     "candidatos": [
+      {
+       "nombre": "Fernando Pizarro García",
+       "siglas": "PP",
+       "votos": 110328,
+       "elegido": true
+      },
+      {
+       "nombre": "María Inés Rubio Díaz",
+       "siglas": "PP",
+       "votos": 109040,
+       "elegido": true
+      },
+      {
+       "nombre": "Emilio José Borrega Romero",
+       "siglas": "PP",
+       "votos": 94127,
+       "elegido": true
+      },
+      {
+       "nombre": "Joaquín Cuello Martínez-Pereda",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 94033,
+       "elegido": true
+      },
+      {
+       "nombre": "Inés Mirella Conejero Domínguez",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 93403,
+       "elegido": false
+      },
+      {
+       "nombre": "Antonio Leonardo Calle Izquierdo",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 90849,
+       "elegido": false
+      },
+      {
+       "nombre": "Inés Checa Mallebrera",
+       "siglas": "VOX",
+       "votos": 47333,
+       "elegido": false
+      },
+      {
+       "nombre": "Jesús Montero Melchor",
+       "siglas": "NEX",
+       "votos": 5411,
+       "elegido": false
+      },
+      {
+       "nombre": "Yanira Anguas Moreno",
+       "siglas": "NEX",
+       "votos": 4596,
+       "elegido": false
+      },
+      {
+       "nombre": "Pablo Galán Pacheco",
+       "siglas": "NEX",
+       "votos": 3784,
+       "elegido": false
+      },
+      {
+       "nombre": "Milagros Martínez Morán",
+       "siglas": "PODEMOS",
+       "votos": 3433,
+       "elegido": false
+      },
+      {
+       "nombre": "Arnaldo Ramos Serradilla",
+       "siglas": "PODEMOS",
+       "votos": 2183,
+       "elegido": false
+      },
+      {
+       "nombre": "Petra Vacas Fernández",
+       "siglas": "PODEMOS",
+       "votos": 2165,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 1007124,
+     "votantes": 753654,
+     "blanco": 15953,
+     "nulos": 20925,
+     "escrutado": 99.07,
+     "candidatos": [
+      {
+       "nombre": "Jacinto Muñoz Madrid",
+       "siglas": "PP",
+       "votos": 365633,
+       "elegido": true
+      },
+      {
+       "nombre": "María del Carmen Pérez Becerra",
+       "siglas": "PP",
+       "votos": 362425,
+       "elegido": true
+      },
+      {
+       "nombre": "Enrique José García-Máiquez López",
+       "siglas": "PP",
+       "votos": 353886,
+       "elegido": true
+      },
+      {
+       "nombre": "Juan Carlos Ruiz Boix",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 208133,
+       "elegido": true
+      },
+      {
+       "nombre": "Violeta Márquez Ruiz",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 205403,
+       "elegido": false
+      },
+      {
+       "nombre": "Javier Rodríguez Cabeza",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 196942,
+       "elegido": false
+      },
+      {
+       "nombre": "Soulaima Otilia Vázquez Noune",
+       "siglas": "ADELANTE ANDALUCÍA",
+       "votos": 113783,
+       "elegido": false
+      },
+      {
+       "nombre": "Juan Antonio Ruiz Giraldo",
+       "siglas": "ADELANTE ANDALUCÍA",
+       "votos": 110987,
+       "elegido": false
+      },
+      {
+       "nombre": "Francisca Delgado Ruiz",
+       "siglas": "ADELANTE ANDALUCÍA",
+       "votos": 103817,
+       "elegido": false
+      },
+      {
+       "nombre": "Carlos Bertoa Cano",
+       "siglas": "PACMA",
+       "votos": 11854,
+       "elegido": false
+      },
+      {
+       "nombre": "Ricardo Rodríguez Torti",
+       "siglas": "MUNDO+JUSTO",
+       "votos": 4605,
+       "elegido": false
+      },
+      {
+       "nombre": "Marina Liberato Olmedo",
+       "siglas": "PODEMOS",
+       "votos": 4172,
+       "elegido": false
+      },
+      {
+       "nombre": "Alejandro Úcar Vital",
+       "siglas": "PCTE",
+       "votos": 3478,
+       "elegido": false
+      },
+      {
+       "nombre": "Juan Luis Martínez Muñoz Cruzado",
+       "siglas": "PODEMOS",
+       "votos": 2598,
+       "elegido": false
+      },
+      {
+       "nombre": "Ana Isabel Castedo Ferreiro",
+       "siglas": "PODEMOS",
+       "votos": 2426,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "39",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 473212,
+     "votantes": 379338,
+     "blanco": 8991,
+     "nulos": 9247,
+     "escrutado": 98.71,
+     "candidatos": [
+      {
+       "nombre": "Luis Venancio Martínez Abad",
+       "siglas": "PP",
+       "votos": 156677,
+       "elegido": true
+      },
+      {
+       "nombre": "Gema Igual Ortiz",
+       "siglas": "PP",
+       "votos": 155232,
+       "elegido": true
+      },
+      {
+       "nombre": "María Carmen Bedoya Morton",
+       "siglas": "PP",
+       "votos": 154548,
+       "elegido": true
+      },
+      {
+       "nombre": "Paz Mercedes de la Cuesta Aguado",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 133584,
+       "elegido": true
+      },
+      {
+       "nombre": "Israel Ruiz Salmón",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 131216,
+       "elegido": false
+      },
+      {
+       "nombre": "Paloma Palacio Sánchez",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 129978,
+       "elegido": false
+      },
+      {
+       "nombre": "José Joaquín Bengochea Seco",
+       "siglas": "VOX",
+       "votos": 64604,
+       "elegido": false
+      },
+      {
+       "nombre": "Victoria Eugenia Rodriguez Varela",
+       "siglas": "VOX",
+       "votos": 59738,
+       "elegido": false
+      },
+      {
+       "nombre": "José Luis Palacio Bensusan",
+       "siglas": "VOX",
+       "votos": 57496,
+       "elegido": false
+      },
+      {
+       "nombre": "Mercedes González Reguilón",
+       "siglas": "PODEMOS",
+       "votos": 4680,
+       "elegido": false
+      },
+      {
+       "nombre": "Alfredo Ramos Gómez",
+       "siglas": "PCTE",
+       "votos": 3607,
+       "elegido": false
+      },
+      {
+       "nombre": "Raúl Gómez Varela",
+       "siglas": "PODEMOS",
+       "votos": 3459,
+       "elegido": false
+      },
+      {
+       "nombre": "Elsa María Miguel Gutiérrez",
+       "siglas": "PODEMOS",
+       "votos": 3145,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 435071,
+     "votantes": 350541,
+     "blanco": 8718,
+     "nulos": 9173,
+     "escrutado": 100,
+     "candidatos": [
+      {
+       "nombre": "Alberto Fabra Part",
+       "siglas": "PP",
+       "votos": 182054,
+       "elegido": true
+      },
+      {
+       "nombre": "María Nieves Martínez Tarazona",
+       "siglas": "PP",
+       "votos": 179818,
+       "elegido": true
+      },
+      {
+       "nombre": "Miguel Rovira de la Fuente",
+       "siglas": "PP",
+       "votos": 176696,
+       "elegido": true
+      },
+      {
+       "nombre": "Eva María Redondo Gamero",
+       "siglas": "SDP (PSOE-COMPROMIS-EUPV)",
+       "votos": 140858,
+       "elegido": true
+      },
+      {
+       "nombre": "David Lluch Almenar",
+       "siglas": "SDP (PSOE-COMPROMIS-EUPV)",
+       "votos": 137703,
+       "elegido": false
+      },
+      {
+       "nombre": "Ana Besalduch Besalduch",
+       "siglas": "SDP (PSOE-COMPROMIS-EUPV)",
+       "votos": 136967,
+       "elegido": false
+      },
+      {
+       "nombre": "Pablo Riesco Navajo",
+       "siglas": "PCTE",
+       "votos": 5246,
+       "elegido": false
+      },
+      {
+       "nombre": "Teresa Navarro Traver",
+       "siglas": "FE de las JONS",
+       "votos": 3752,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 385604,
+     "votantes": 309804,
+     "blanco": 6843,
+     "nulos": 8589,
+     "escrutado": 99.28,
+     "candidatos": [
+      {
+       "nombre": "Raúl Dalmacio Valero Mejía",
+       "siglas": "PP",
+       "votos": 130747,
+       "elegido": true
+      },
+      {
+       "nombre": "Rosa María Romero Sánchez",
+       "siglas": "PP",
+       "votos": 129739,
+       "elegido": true
+      },
+      {
+       "nombre": "Leopoldo Jerónimo Sierra Gallardo",
+       "siglas": "PP",
+       "votos": 127526,
+       "elegido": true
+      },
+      {
+       "nombre": "Rosa Melchor Quiralte",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 104171,
+       "elegido": true
+      },
+      {
+       "nombre": "Pedro César Mellado Moreno",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 102347,
+       "elegido": false
+      },
+      {
+       "nombre": "María del Carmen Ballesteros Vélez",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 102057,
+       "elegido": false
+      },
+      {
+       "nombre": "Jesús Felipe Sánchez Crespo Ruiz Del Moral",
+       "siglas": "VOX",
+       "votos": 57506,
+       "elegido": false
+      },
+      {
+       "nombre": "María Elena Villahermosa Molinero",
+       "siglas": "VOX",
+       "votos": 55212,
+       "elegido": false
+      },
+      {
+       "nombre": "Félix Canal Calderón",
+       "siglas": "VOX",
+       "votos": 53661,
+       "elegido": false
+      },
+      {
+       "nombre": "Víctor García Escribano Tajuelo",
+       "siglas": "PODEMOS",
+       "votos": 3096,
+       "elegido": false
+      },
+      {
+       "nombre": "Teresa Lozano Camacho",
+       "siglas": "PODEMOS",
+       "votos": 3007,
+       "elegido": false
+      },
+      {
+       "nombre": "José María Jiménez Mozos",
+       "siglas": "PODEMOS",
+       "votos": 2129,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 627845,
+     "votantes": 492416,
+     "blanco": 9538,
+     "nulos": 14000,
+     "escrutado": 97.48,
+     "candidatos": [
+      {
+       "nombre": "Salvador Fuentes Lopera",
+       "siglas": "PP",
+       "votos": 183346,
+       "elegido": true
+      },
+      {
+       "nombre": "María Dolores Blanco López",
+       "siglas": "PP",
+       "votos": 180491,
+       "elegido": true
+      },
+      {
+       "nombre": "Florentino Santos Porras",
+       "siglas": "PP",
+       "votos": 174007,
+       "elegido": true
+      },
+      {
+       "nombre": "Rafaela Crespín Rubio",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 148316,
+       "elegido": true
+      },
+      {
+       "nombre": "Óscar Urralburu Arza",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 144436,
+       "elegido": false
+      },
+      {
+       "nombre": "Ana María López Losilla",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 144360,
+       "elegido": false
+      },
+      {
+       "nombre": "Miguel Antonio Gómez de la Rosa Aranda",
+       "siglas": "VOX",
+       "votos": 86606,
+       "elegido": false
+      },
+      {
+       "nombre": "Luisa Ángela Plata Requena",
+       "siglas": "VOX",
+       "votos": 80909,
+       "elegido": false
+      },
+      {
+       "nombre": "Salvador Vacas Reyes",
+       "siglas": "VOX",
+       "votos": 77949,
+       "elegido": false
+      },
+      {
+       "nombre": "Juan Moreno Luque",
+       "siglas": "ADELANTE ANDALUCÍA",
+       "votos": 48521,
+       "elegido": false
+      },
+      {
+       "nombre": "Ana Isabel Martín Buendía",
+       "siglas": "ADELANTE ANDALUCÍA",
+       "votos": 45425,
+       "elegido": false
+      },
+      {
+       "nombre": "Juan Antonio Durán García",
+       "siglas": "ADELANTE ANDALUCÍA",
+       "votos": 41234,
+       "elegido": false
+      },
+      {
+       "nombre": "Francisco Manuel (Franky) López Morales",
+       "siglas": "PODEMOS",
+       "votos": 2567,
+       "elegido": false
+      },
+      {
+       "nombre": "Nazareth López Muñoz",
+       "siglas": "PODEMOS",
+       "votos": 2275,
+       "elegido": false
+      },
+      {
+       "nombre": "María del Mar Díaz Polonio",
+       "siglas": "ESCAÑOS EN BLANCO",
+       "votos": 2139,
+       "elegido": false
+      },
+      {
+       "nombre": "Pablo Manuel Fernández Guerrero",
+       "siglas": "PCTE",
+       "votos": 2064,
+       "elegido": false
+      },
+      {
+       "nombre": "Francisco Infante Lisarte",
+       "siglas": "ESCAÑOS EN BLANCO",
+       "votos": 1715,
+       "elegido": false
+      },
+      {
+       "nombre": "María Lourdes Bellido Garrido",
+       "siglas": "ESCAÑOS EN BLANCO",
+       "votos": 1625,
+       "elegido": false
+      },
+      {
+       "nombre": "Santiago Martínez Fernández",
+       "siglas": "PODEMOS",
+       "votos": 1607,
+       "elegido": false
+      },
+      {
+       "nombre": "Miguel Cano Molina",
+       "siglas": "FE de las JONS",
+       "votos": 923,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 928096,
+     "votantes": 726539,
+     "blanco": 15060,
+     "nulos": 14418,
+     "escrutado": 98.96,
+     "candidatos": [
+      {
+       "nombre": "José Manuel Rey Varela",
+       "siglas": "PP",
+       "votos": 301329,
+       "elegido": true
+      },
+      {
+       "nombre": "Marta González Vázquez",
+       "siglas": "PP",
+       "votos": 296416,
+       "elegido": true
+      },
+      {
+       "nombre": "Adrián Pardo López",
+       "siglas": "PP",
+       "votos": 290070,
+       "elegido": true
+      },
+      {
+       "nombre": "Gumersindo Guinarte Cabada",
+       "siglas": "SDP (PSOE-MS)",
+       "votos": 229601,
+       "elegido": true
+      },
+      {
+       "nombre": "Rocío Núñez Rúa",
+       "siglas": "SDP (PSOE-MS)",
+       "votos": 227481,
+       "elegido": false
+      },
+      {
+       "nombre": "Alejandro Antonio García Sousa",
+       "siglas": "SDP (PSOE-MS)",
+       "votos": 215162,
+       "elegido": false
+      },
+      {
+       "nombre": "Bieito Lobeira Domínguez",
+       "siglas": "B.N.G.",
+       "votos": 112730,
+       "elegido": false
+      },
+      {
+       "nombre": "Iria Nande Fernández",
+       "siglas": "B.N.G.",
+       "votos": 105521,
+       "elegido": false
+      },
+      {
+       "nombre": "Mario Figueira Márquez",
+       "siglas": "B.N.G.",
+       "votos": 94475,
+       "elegido": false
+      },
+      {
+       "nombre": "Óscar Rodríguez Pino",
+       "siglas": "VOX",
+       "votos": 56967,
+       "elegido": false
+      },
+      {
+       "nombre": "Melchora Muñoz Fuentes",
+       "siglas": "VOX",
+       "votos": 52010,
+       "elegido": false
+      },
+      {
+       "nombre": "José Francisco Manso Bernárdez",
+       "siglas": "VOX",
+       "votos": 50198,
+       "elegido": false
+      },
+      {
+       "nombre": "Sonia María Fernández Carracedo",
+       "siglas": "PODEMOS",
+       "votos": 6202,
+       "elegido": false
+      },
+      {
+       "nombre": "Mario Jiménez de la Torre",
+       "siglas": "PCTG",
+       "votos": 3672,
+       "elegido": false
+      },
+      {
+       "nombre": "María Inmaculada Rojas Díaz",
+       "siglas": "PODEMOS",
+       "votos": 3076,
+       "elegido": false
+      },
+      {
+       "nombre": "Juan Manuel Gianzo Gutiérrez",
+       "siglas": "PODEMOS",
+       "votos": 3033,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 147731,
+     "votantes": 121183,
+     "blanco": 2628,
+     "nulos": 3332,
+     "escrutado": 100,
+     "candidatos": [
+      {
+       "nombre": "María Jesús Bonilla Domínguez",
+       "siglas": "PP",
+       "votos": 57992,
+       "elegido": true
+      },
+      {
+       "nombre": "Daniel Pérez Osma",
+       "siglas": "PP",
+       "votos": 57658,
+       "elegido": true
+      },
+      {
+       "nombre": "Alejo Joaquín Miranda De Larra Arnaiz",
+       "siglas": "PP",
+       "votos": 47971,
+       "elegido": true
+      },
+      {
+       "nombre": "José López Carrizo",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 42869,
+       "elegido": true
+      },
+      {
+       "nombre": "Lorena Gallego García",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 42325,
+       "elegido": false
+      },
+      {
+       "nombre": "Emilio José Osma Marchante",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 41643,
+       "elegido": false
+      },
+      {
+       "nombre": "Luis Guillermo Ortega Blanco",
+       "siglas": "VOX",
+       "votos": 25068,
+       "elegido": false
+      },
+      {
+       "nombre": "Teresa María Navarro Zamora",
+       "siglas": "PODEMOS",
+       "votos": 1402,
+       "elegido": false
+      },
+      {
+       "nombre": "Juan García Callejas",
+       "siglas": "MUNDO+JUSTO",
+       "votos": 1051,
+       "elegido": false
+      },
+      {
+       "nombre": "Andrés Fernández Ruiz",
+       "siglas": "PODEMOS",
+       "votos": 939,
+       "elegido": false
+      },
+      {
+       "nombre": "María Luisa Ruiz Granero",
+       "siglas": "PODEMOS",
+       "votos": 880,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "20",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 561862,
+     "votantes": 437954,
+     "blanco": 8567,
+     "nulos": 10237,
+     "escrutado": 99.05,
+     "candidatos": [
+      {
+       "nombre": "Sonia Jacinto Garcia",
+       "siglas": "EH BILDU-ERC",
+       "votos": 166690,
+       "elegido": true
+      },
+      {
+       "nombre": "Mario Zubiaga Garate",
+       "siglas": "EH BILDU-ERC",
+       "votos": 161879,
+       "elegido": true
+      },
+      {
+       "nombre": "Olaia Duarte Lopez",
+       "siglas": "EH BILDU-ERC",
+       "votos": 161144,
+       "elegido": true
+      },
+      {
+       "nombre": "Alberto Albistegui Zamacola",
+       "siglas": "SDP (PSOE-EZAN IU-MS)",
+       "votos": 112097,
+       "elegido": true
+      },
+      {
+       "nombre": "Samira Raiss Boufarcha",
+       "siglas": "SDP (PSOE-EZAN IU-MS)",
+       "votos": 109052,
+       "elegido": false
+      },
+      {
+       "nombre": "Iñigo García Villanueva",
+       "siglas": "SDP (PSOE-EZAN IU-MS)",
+       "votos": 106652,
+       "elegido": false
+      },
+      {
+       "nombre": "Luke Uribe-Etxebarria Apalategi",
+       "siglas": "EAJ-PNV",
+       "votos": 93478,
+       "elegido": false
+      },
+      {
+       "nombre": "María Victoria «Bittori» Zabala Fernández",
+       "siglas": "EAJ-PNV",
+       "votos": 90856,
+       "elegido": false
+      },
+      {
+       "nombre": "Xabier Insausti Sarasola",
+       "siglas": "EAJ-PNV",
+       "votos": 89401,
+       "elegido": false
+      },
+      {
+       "nombre": "Andrés Paramio Junquera",
+       "siglas": "VOX",
+       "votos": 37290,
+       "elegido": false
+      },
+      {
+       "nombre": "Alejandra Moreno Miguel",
+       "siglas": "VOX",
+       "votos": 36284,
+       "elegido": false
+      },
+      {
+       "nombre": "Jesús María García-Conde del Castillo",
+       "siglas": "VOX",
+       "votos": 35265,
+       "elegido": false
+      },
+      {
+       "nombre": "Yolanda Martín Marcos",
+       "siglas": "PODEMOS",
+       "votos": 5122,
+       "elegido": false
+      },
+      {
+       "nombre": "Susana Pérez Benito",
+       "siglas": "PACMA",
+       "votos": 4516,
+       "elegido": false
+      },
+      {
+       "nombre": "Adriana Martínez De Lizarduy Ayala",
+       "siglas": "ESCAÑOS EN BLANCO",
+       "votos": 3798,
+       "elegido": false
+      },
+      {
+       "nombre": "Diego Cea Maudo",
+       "siglas": "ESCAÑOS EN BLANCO",
+       "votos": 3089,
+       "elegido": false
+      },
+      {
+       "nombre": "Iñigo Oliberos Bruneton",
+       "siglas": "PODEMOS",
+       "votos": 2999,
+       "elegido": false
+      },
+      {
+       "nombre": "Gloria Miguel González",
+       "siglas": "PODEMOS",
+       "votos": 2747,
+       "elegido": false
+      },
+      {
+       "nombre": "Jakes Iñarra Lasagabaster",
+       "siglas": "ELAK/PCTE",
+       "votos": 1497,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 545056,
+     "votantes": 394927,
+     "blanco": 10273,
+     "nulos": 10668,
+     "escrutado": 99.06,
+     "candidatos": [
+      {
+       "nombre": "Gael Rodríguez Garrido",
+       "siglas": "PSC",
+       "votos": 119707,
+       "elegido": true
+      },
+      {
+       "nombre": "Consol Cantenys Arbolí",
+       "siglas": "PSC",
+       "votos": 113996,
+       "elegido": true
+      },
+      {
+       "nombre": "Moisès Tomàs Alcobé",
+       "siglas": "PSC",
+       "votos": 106912,
+       "elegido": true
+      },
+      {
+       "nombre": "Etna Estrems Fayos",
+       "siglas": "ERC-EH BILDU",
+       "votos": 97726,
+       "elegido": true
+      },
+      {
+       "nombre": "Miquel Reverter Tres",
+       "siglas": "ERC-EH BILDU",
+       "votos": 86299,
+       "elegido": false
+      },
+      {
+       "nombre": "Joan Bagué i Roura",
+       "siglas": "JxCat",
+       "votos": 85516,
+       "elegido": false
+      },
+      {
+       "nombre": "Júlia Barceló i Puig",
+       "siglas": "JxCat",
+       "votos": 81791,
+       "elegido": false
+      },
+      {
+       "nombre": "Roser Carré Gonzàlez",
+       "siglas": "ERC-EH BILDU",
+       "votos": 81100,
+       "elegido": false
+      },
+      {
+       "nombre": "Francisco Javier Domínguez García",
+       "siglas": "VOX",
+       "votos": 76043,
+       "elegido": false
+      },
+      {
+       "nombre": "Pau Taberner i Pibernat",
+       "siglas": "JxCat",
+       "votos": 75239,
+       "elegido": false
+      },
+      {
+       "nombre": "María Carmen Comas Viladot",
+       "siglas": "VOX",
+       "votos": 73131,
+       "elegido": false
+      },
+      {
+       "nombre": "Gerónimo Vargas Henao",
+       "siglas": "VOX",
+       "votos": 70499,
+       "elegido": false
+      },
+      {
+       "nombre": "Bernat Roig Arnau",
+       "siglas": "PCTC",
+       "votos": 7461,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "18",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 728612,
+     "votantes": 581738,
+     "blanco": 8937,
+     "nulos": 14994,
+     "escrutado": 99.75,
+     "candidatos": [
+      {
+       "nombre": "María Eva Martín Pérez",
+       "siglas": "PP",
+       "votos": 258471,
+       "elegido": true
+      },
+      {
+       "nombre": "Carlos Rojas García",
+       "siglas": "PP",
+       "votos": 258025,
+       "elegido": true
+      },
+      {
+       "nombre": "Pablo Hispán Iglesias De Ussel",
+       "siglas": "PP",
+       "votos": 201499,
+       "elegido": true
+      },
+      {
+       "nombre": "Pedro Fernández Peñalver",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 182031,
+       "elegido": true
+      },
+      {
+       "nombre": "María Carmen Pérez Rodríguez",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 179057,
+       "elegido": false
+      },
+      {
+       "nombre": "José Antonio Montilla Martos",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 173778,
+       "elegido": false
+      },
+      {
+       "nombre": "Beatriz Sánchez Agustino",
+       "siglas": "VOX",
+       "votos": 129626,
+       "elegido": false
+      },
+      {
+       "nombre": "Verónica Correa Dominguez",
+       "siglas": "ADELANTE ANDALUCÍA",
+       "votos": 51193,
+       "elegido": false
+      },
+      {
+       "nombre": "Manuel Alejandro García Cepero",
+       "siglas": "ADELANTE ANDALUCÍA",
+       "votos": 43434,
+       "elegido": false
+      },
+      {
+       "nombre": "Lourdes Hidalgo Ramos",
+       "siglas": "ADELANTE ANDALUCÍA",
+       "votos": 41016,
+       "elegido": false
+      },
+      {
+       "nombre": "Carmen Martín Rubiño",
+       "siglas": "PODEMOS",
+       "votos": 4339,
+       "elegido": false
+      },
+      {
+       "nombre": "Luís Antonio Rodríguez Huertas",
+       "siglas": "MUNDO+JUSTO",
+       "votos": 3344,
+       "elegido": false
+      },
+      {
+       "nombre": "Luis Ángel Amores Roldán",
+       "siglas": "PCTE",
+       "votos": 3094,
+       "elegido": false
+      },
+      {
+       "nombre": "Francisco Javier Matías Reche",
+       "siglas": "PODEMOS",
+       "votos": 2618,
+       "elegido": false
+      },
+      {
+       "nombre": "Cristina Del Río Alonso",
+       "siglas": "PODEMOS",
+       "votos": 2602,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "19",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 202542,
+     "votantes": 164523,
+     "blanco": 3362,
+     "nulos": 3247,
+     "escrutado": 98.76,
+     "candidatos": [
+      {
+       "nombre": "Lucas Castillo Rodríguez",
+       "siglas": "PP",
+       "votos": 61971,
+       "elegido": true
+      },
+      {
+       "nombre": "María Patricio Zafra",
+       "siglas": "PP",
+       "votos": 61075,
+       "elegido": true
+      },
+      {
+       "nombre": "Antonio Román Jasanada",
+       "siglas": "PP",
+       "votos": 59759,
+       "elegido": true
+      },
+      {
+       "nombre": "Rafael Esteban Santamaría",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 56296,
+       "elegido": true
+      },
+      {
+       "nombre": "María del Mar González Báez",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 55964,
+       "elegido": false
+      },
+      {
+       "nombre": "Daniel Jiménez Díaz",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 54496,
+       "elegido": false
+      },
+      {
+       "nombre": "Víctor Juan Morejón Vitón",
+       "siglas": "VOX",
+       "votos": 36150,
+       "elegido": false
+      },
+      {
+       "nombre": "Ana Isabel Perucho Prieto",
+       "siglas": "VOX",
+       "votos": 33997,
+       "elegido": false
+      },
+      {
+       "nombre": "Juan Antonio Pérez Borda",
+       "siglas": "VOX",
+       "votos": 32816,
+       "elegido": false
+      },
+      {
+       "nombre": "María Luisa Martínez Gobantes",
+       "siglas": "PODEMOS",
+       "votos": 2433,
+       "elegido": false
+      },
+      {
+       "nombre": "Gregorio Valdepeñas Díaz-Tendero",
+       "siglas": "MUNDO+JUSTO",
+       "votos": 1650,
+       "elegido": false
+      },
+      {
+       "nombre": "Luis Fernando Hernández Escudero",
+       "siglas": "PODEMOS",
+       "votos": 1629,
+       "elegido": false
+      },
+      {
+       "nombre": "Katia Isabel Ruiz Jodra",
+       "siglas": "PODEMOS",
+       "votos": 1594,
+       "elegido": false
+      },
+      {
+       "nombre": "Alejandro Sanz Gregorio",
+       "siglas": "PCTE",
+       "votos": 1356,
+       "elegido": false
+      },
+      {
+       "nombre": "Hermes González González",
+       "siglas": "FE de las JONS",
+       "votos": 822,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "21",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 399670,
+     "votantes": 306752,
+     "blanco": 6020,
+     "nulos": 10132,
+     "escrutado": 99.85,
+     "candidatos": [
+      {
+       "nombre": "Bella Verano Domínguez",
+       "siglas": "PP",
+       "votos": 128899,
+       "elegido": true
+      },
+      {
+       "nombre": "Manuel Alberto Fernández Rodríguez",
+       "siglas": "PP",
+       "votos": 128561,
+       "elegido": true
+      },
+      {
+       "nombre": "Juan Manuel González Camacho",
+       "siglas": "PP",
+       "votos": 105804,
+       "elegido": true
+      },
+      {
+       "nombre": "María Eugenia Limón Bayo",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 97859,
+       "elegido": true
+      },
+      {
+       "nombre": "Pablo Valdera Pérez",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 95065,
+       "elegido": false
+      },
+      {
+       "nombre": "Mónica Rossi Palomar",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 93529,
+       "elegido": false
+      },
+      {
+       "nombre": "Carlos Bermejo Martins",
+       "siglas": "VOX",
+       "votos": 64796,
+       "elegido": false
+      },
+      {
+       "nombre": "Juana María Fernández Mora",
+       "siglas": "ADELANTE ANDALUCÍA",
+       "votos": 28600,
+       "elegido": false
+      },
+      {
+       "nombre": "Rafael José Vélez Aibar",
+       "siglas": "ADELANTE ANDALUCÍA",
+       "votos": 24407,
+       "elegido": false
+      },
+      {
+       "nombre": "Rosa Elizabeth Tortosa Alonso",
+       "siglas": "ADELANTE ANDALUCÍA",
+       "votos": 22735,
+       "elegido": false
+      },
+      {
+       "nombre": "Carmen Borrero Martín",
+       "siglas": "PODEMOS",
+       "votos": 2264,
+       "elegido": false
+      },
+      {
+       "nombre": "José Luis Borrero Martín",
+       "siglas": "PODEMOS",
+       "votos": 1538,
+       "elegido": false
+      },
+      {
+       "nombre": "Esperanza Delgado Villalba",
+       "siglas": "PODEMOS",
+       "votos": 1485,
+       "elegido": false
+      },
+      {
+       "nombre": "Marcos Villalba Ayelo",
+       "siglas": "PCTE",
+       "votos": 1305,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "22",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 166250,
+     "votantes": 130194,
+     "blanco": 3462,
+     "nulos": 3557,
+     "escrutado": 100,
+     "candidatos": [
+      {
+       "nombre": "José Antonio Lagüens Martín",
+       "siglas": "PP",
+       "votos": 56015,
+       "elegido": true
+      },
+      {
+       "nombre": "Melania Mur Sangra",
+       "siglas": "PP",
+       "votos": 55949,
+       "elegido": true
+      },
+      {
+       "nombre": "Tania Solans Raluy",
+       "siglas": "SDP (PSOE-CHA-IU-MS)",
+       "votos": 51187,
+       "elegido": true
+      },
+      {
+       "nombre": "Rubén Cabañas Aranda",
+       "siglas": "SDP (PSOE-CHA-IU-MS)",
+       "votos": 49948,
+       "elegido": true
+      },
+      {
+       "nombre": "Lorena Cajal Escartín",
+       "siglas": "SDP (PSOE-CHA-IU-MS)",
+       "votos": 48978,
+       "elegido": false
+      },
+      {
+       "nombre": "Blanca Mónica Galindo Sanz",
+       "siglas": "PP",
+       "votos": 47496,
+       "elegido": false
+      },
+      {
+       "nombre": "María Lorena García López",
+       "siglas": "VOX",
+       "votos": 22987,
+       "elegido": false
+      },
+      {
+       "nombre": "Ana Delgado Molina",
+       "siglas": "PODEMOS",
+       "votos": 2236,
+       "elegido": false
+      },
+      {
+       "nombre": "Rocio Castillo Molero",
+       "siglas": "PACMA",
+       "votos": 1732,
+       "elegido": false
+      },
+      {
+       "nombre": "Jose Felix Embid Fernández",
+       "siglas": "PODEMOS",
+       "votos": 1350,
+       "elegido": false
+      },
+      {
+       "nombre": "Paola Gentile Etchimendi",
+       "siglas": "PODEMOS",
+       "votos": 1207,
+       "elegido": false
+      },
+      {
+       "nombre": "Manuel Souto Hernández",
+       "siglas": "MUNDO+JUSTO",
+       "votos": 974,
+       "elegido": false
+      },
+      {
+       "nombre": "Juán Atrián Garcés",
+       "siglas": "PCTE",
+       "votos": 963,
+       "elegido": false
+      },
+      {
+       "nombre": "Juan Carlos Isábal Ferrer",
+       "siglas": "FIA",
+       "votos": 905,
+       "elegido": false
+      },
+      {
+       "nombre": "María José Castejón Trigo",
+       "siglas": "FIA",
+       "votos": 641,
+       "elegido": false
+      },
+      {
+       "nombre": "Gonzalo José Lorenzo García",
+       "siglas": "FIA",
+       "votos": 510,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "23",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 500513,
+     "votantes": 404823,
+     "blanco": 6168,
+     "nulos": 10935,
+     "escrutado": 100,
+     "candidatos": [
+      {
+       "nombre": "Juan Diego Requena Ruiz",
+       "siglas": "PP",
+       "votos": 180529,
+       "elegido": true
+      },
+      {
+       "nombre": "Encarnación Bienvenida Castro Cano",
+       "siglas": "PP",
+       "votos": 179058,
+       "elegido": true
+      },
+      {
+       "nombre": "Francisco Javier Márquez Sánchez",
+       "siglas": "PP",
+       "votos": 145147,
+       "elegido": true
+      },
+      {
+       "nombre": "José Latorre Ruiz",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 138624,
+       "elegido": true
+      },
+      {
+       "nombre": "Laura Cerezuela Expósito",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 137300,
+       "elegido": false
+      },
+      {
+       "nombre": "Luis Romero Rubio",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 134100,
+       "elegido": false
+      },
+      {
+       "nombre": "Francisco Ruiz Cortés",
+       "siglas": "VOX",
+       "votos": 84625,
+       "elegido": false
+      },
+      {
+       "nombre": "Alejandro Braulio Cabrera Cabrera",
+       "siglas": "ADELANTE ANDALUCÍA",
+       "votos": 19859,
+       "elegido": false
+      },
+      {
+       "nombre": "Inés María Gila León",
+       "siglas": "ADELANTE ANDALUCÍA",
+       "votos": 18509,
+       "elegido": false
+      },
+      {
+       "nombre": "José Ángel Vega Vico",
+       "siglas": "ADELANTE ANDALUCÍA",
+       "votos": 15366,
+       "elegido": false
+      },
+      {
+       "nombre": "Francisca Sánchez Alba",
+       "siglas": "PACMA",
+       "votos": 3690,
+       "elegido": false
+      },
+      {
+       "nombre": "Ángela Checa Cazalla",
+       "siglas": "PODEMOS",
+       "votos": 2439,
+       "elegido": false
+      },
+      {
+       "nombre": "Jerónimo Muñoz Calzado",
+       "siglas": "PODEMOS",
+       "votos": 1638,
+       "elegido": false
+      },
+      {
+       "nombre": "Raquel Puentes Poyatos",
+       "siglas": "MUNDO+JUSTO",
+       "votos": 1525,
+       "elegido": false
+      },
+      {
+       "nombre": "María Isabel Soriano Puyana",
+       "siglas": "PODEMOS",
+       "votos": 1498,
+       "elegido": false
+      },
+      {
+       "nombre": "Santiago Otero Martínez",
+       "siglas": "PCTE",
+       "votos": 1398,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "24",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 370883,
+     "votantes": 292591,
+     "blanco": 6066,
+     "nulos": 6431,
+     "escrutado": 99.28,
+     "candidatos": [
+      {
+       "nombre": "Silvia Franco González",
+       "siglas": "PP",
+       "votos": 117424,
+       "elegido": true
+      },
+      {
+       "nombre": "Antonio Silván Rodríguez",
+       "siglas": "PP",
+       "votos": 115067,
+       "elegido": true
+      },
+      {
+       "nombre": "María Asunción Mayo Fernández",
+       "siglas": "PP",
+       "votos": 112488,
+       "elegido": true
+      },
+      {
+       "nombre": "Salvador Vidal Varela",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 106906,
+       "elegido": true
+      },
+      {
+       "nombre": "Laura Fernández Bermejo",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 106545,
+       "elegido": false
+      },
+      {
+       "nombre": "Manuel Alfonso González",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 104234,
+       "elegido": false
+      },
+      {
+       "nombre": "Jaime Alonso Gila",
+       "siglas": "VOX",
+       "votos": 46751,
+       "elegido": false
+      },
+      {
+       "nombre": "Laura Gallego Gaspar",
+       "siglas": "VOX",
+       "votos": 43993,
+       "elegido": false
+      },
+      {
+       "nombre": "Raúl Ramos Juan",
+       "siglas": "VOX",
+       "votos": 42379,
+       "elegido": false
+      },
+      {
+       "nombre": "Jesús Fernández Villar",
+       "siglas": "PREPAL",
+       "votos": 6023,
+       "elegido": false
+      },
+      {
+       "nombre": "Catalina Antúnez García",
+       "siglas": "PREPAL",
+       "votos": 4998,
+       "elegido": false
+      },
+      {
+       "nombre": "María Begoña Fernández García",
+       "siglas": "PACMA",
+       "votos": 2726,
+       "elegido": false
+      },
+      {
+       "nombre": "Pedro Gómez García",
+       "siglas": "PCTE",
+       "votos": 2229,
+       "elegido": false
+      },
+      {
+       "nombre": "Rafael Díez Gutiérrez",
+       "siglas": "ESCAÑOS EN BLANCO",
+       "votos": 1714,
+       "elegido": false
+      },
+      {
+       "nombre": "Juan Carlos Ramos Rodríguez",
+       "siglas": "PACMA",
+       "votos": 1643,
+       "elegido": false
+      },
+      {
+       "nombre": "María Esther Chamorro Alonso",
+       "siglas": "ESCAÑOS EN BLANCO",
+       "votos": 1440,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "25",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 304391,
+     "votantes": 218490,
+     "blanco": 4789,
+     "nulos": 5323,
+     "escrutado": 98.86,
+     "candidatos": [
+      {
+       "nombre": "Jan Pomés López",
+       "siglas": "PSC",
+       "votos": 62630,
+       "elegido": true
+      },
+      {
+       "nombre": "Pasión Gador Romero García",
+       "siglas": "PSC",
+       "votos": 58848,
+       "elegido": true
+      },
+      {
+       "nombre": "Carlos Trinidad Ortega",
+       "siglas": "PSC",
+       "votos": 57244,
+       "elegido": true
+      },
+      {
+       "nombre": "Sílvia Martínez i Fuentes",
+       "siglas": "ERC-EH BILDU",
+       "votos": 56095,
+       "elegido": true
+      },
+      {
+       "nombre": "Pol Oliva i Solé",
+       "siglas": "ERC-EH BILDU",
+       "votos": 51346,
+       "elegido": false
+      },
+      {
+       "nombre": "Judith Gisbert i Ester",
+       "siglas": "ERC-EH BILDU",
+       "votos": 48880,
+       "elegido": false
+      },
+      {
+       "nombre": "Rosa Maria Melines i Rius",
+       "siglas": "JxCat",
+       "votos": 38993,
+       "elegido": false
+      },
+      {
+       "nombre": "José Ramón Guiu Estopá",
+       "siglas": "PP",
+       "votos": 38309,
+       "elegido": false
+      },
+      {
+       "nombre": "Ana Cava Muñoz",
+       "siglas": "PP",
+       "votos": 36874,
+       "elegido": false
+      },
+      {
+       "nombre": "Emili Gilabert i Roca",
+       "siglas": "JxCat",
+       "votos": 35326,
+       "elegido": false
+      },
+      {
+       "nombre": "Miguel Angel Balao Garcia",
+       "siglas": "PP",
+       "votos": 35273,
+       "elegido": false
+      },
+      {
+       "nombre": "Judit Guim i Tarruella",
+       "siglas": "JxCat",
+       "votos": 34434,
+       "elegido": false
+      },
+      {
+       "nombre": "Isabel Mas Picatoste",
+       "siglas": "VOX",
+       "votos": 17370,
+       "elegido": false
+      },
+      {
+       "nombre": "Antonio Blas Martí Martín",
+       "siglas": "VOX",
+       "votos": 15903,
+       "elegido": false
+      },
+      {
+       "nombre": "Paula García Castellanos",
+       "siglas": "VOX",
+       "votos": 14999,
+       "elegido": false
+      },
+      {
+       "nombre": "Guillem Sans Garrote",
+       "siglas": "PCTC",
+       "votos": 2853,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "27",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 264094,
+     "votantes": 206113,
+     "blanco": 4571,
+     "nulos": 6292,
+     "escrutado": 99.66,
+     "candidatos": [
+      {
+       "nombre": "José Manuel Barreiro Fernández",
+       "siglas": "PP",
+       "votos": 101774,
+       "elegido": true
+      },
+      {
+       "nombre": "Dolores Castro Ochoa",
+       "siglas": "PP",
+       "votos": 100472,
+       "elegido": true
+      },
+      {
+       "nombre": "Juan Carlos Serrano López",
+       "siglas": "PP",
+       "votos": 99084,
+       "elegido": true
+      },
+      {
+       "nombre": "César Alejandro Mogo Zaro",
+       "siglas": "SDP (PSOE-MS)",
+       "votos": 64249,
+       "elegido": true
+      },
+      {
+       "nombre": "Paula González Fernández",
+       "siglas": "SDP (PSOE-MS)",
+       "votos": 63274,
+       "elegido": false
+      },
+      {
+       "nombre": "Roberto Castro González",
+       "siglas": "SDP (PSOE-MS)",
+       "votos": 60304,
+       "elegido": false
+      },
+      {
+       "nombre": "Brenda González Fernández",
+       "siglas": "BNG",
+       "votos": 21871,
+       "elegido": false
+      },
+      {
+       "nombre": "David Ángel Villares Sánchez",
+       "siglas": "BNG",
+       "votos": 18545,
+       "elegido": false
+      },
+      {
+       "nombre": "Candela López Piñeiro",
+       "siglas": "BNG",
+       "votos": 17792,
+       "elegido": false
+      },
+      {
+       "nombre": "Manuel Menéndez Mato",
+       "siglas": "VOX",
+       "votos": 8616,
+       "elegido": false
+      },
+      {
+       "nombre": "María Jesús Sánchez Suárez",
+       "siglas": "VOX",
+       "votos": 7437,
+       "elegido": false
+      },
+      {
+       "nombre": "José Miguel González Lemos",
+       "siglas": "VOX",
+       "votos": 6936,
+       "elegido": false
+      },
+      {
+       "nombre": "Fernando Otero Bello",
+       "siglas": "PODEMOS",
+       "votos": 1178,
+       "elegido": false
+      },
+      {
+       "nombre": "María Isabel Vázquez Pérez",
+       "siglas": "PODEMOS",
+       "votos": 894,
+       "elegido": false
+      },
+      {
+       "nombre": "Arturo Pérez Gutiérrez",
+       "siglas": "PODEMOS",
+       "votos": 582,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "28",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 5036911,
+     "votantes": 4170437,
+     "blanco": 81508,
+     "nulos": 59682,
+     "escrutado": 99.95,
+     "candidatos": [
+      {
+       "nombre": "Pedro Rollán Ojeda",
+       "siglas": "PP",
+       "votos": 1738413,
+       "elegido": true
+      },
+      {
+       "nombre": "María Inmaculada Sanz Otero",
+       "siglas": "PP",
+       "votos": 1719627,
+       "elegido": true
+      },
+      {
+       "nombre": "Carlos García Adanero",
+       "siglas": "PP",
+       "votos": 1662760,
+       "elegido": true
+      },
+      {
+       "nombre": "Antonio Hernando Vera",
+       "siglas": "SDP (PSOE-MM-IU-MS)",
+       "votos": 1513282,
+       "elegido": true
+      },
+      {
+       "nombre": "María Acín Carrera",
+       "siglas": "SDP (PSOE-MM-IU-MS)",
+       "votos": 1510176,
+       "elegido": false
+      },
+      {
+       "nombre": "José Luis García Sánchez",
+       "siglas": "SDP (PSOE-MM-IU-MS)",
+       "votos": 1469043,
+       "elegido": false
+      },
+      {
+       "nombre": "Ana María Cuartero Lorenzo",
+       "siglas": "VOX",
+       "votos": 671404,
+       "elegido": false
+      },
+      {
+       "nombre": "Iñigo Henríquez de Luna Losada",
+       "siglas": "VOX",
+       "votos": 621053,
+       "elegido": false
+      },
+      {
+       "nombre": "Ana María Velasco Vidal-Abarca",
+       "siglas": "VOX",
+       "votos": 597427,
+       "elegido": false
+      },
+      {
+       "nombre": "Francisco Freytez Pérez",
+       "siglas": "PODEMOS",
+       "votos": 65899,
+       "elegido": false
+      },
+      {
+       "nombre": "María Laura Martín Chiappe",
+       "siglas": "PODEMOS",
+       "votos": 65102,
+       "elegido": false
+      },
+      {
+       "nombre": "Alfonso Manuel García Díaz",
+       "siglas": "PODEMOS",
+       "votos": 46486,
+       "elegido": false
+      },
+      {
+       "nombre": "Jorge Serrano Paradinas",
+       "siglas": "MUNDO+JUSTO",
+       "votos": 27244,
+       "elegido": false
+      },
+      {
+       "nombre": "José Luis González Vega",
+       "siglas": "PCTE",
+       "votos": 25935,
+       "elegido": false
+      },
+      {
+       "nombre": "Bárbara Rubio Gribble",
+       "siglas": "MUNDO+JUSTO",
+       "votos": 23875,
+       "elegido": false
+      },
+      {
+       "nombre": "Gloria López López",
+       "siglas": "PH",
+       "votos": 20855,
+       "elegido": false
+      },
+      {
+       "nombre": "Alicia Gómez Cuéllar",
+       "siglas": "IE",
+       "votos": 18794,
+       "elegido": false
+      },
+      {
+       "nombre": "Enrique Blázquez Muñoz",
+       "siglas": "MUNDO+JUSTO",
+       "votos": 15022,
+       "elegido": false
+      },
+      {
+       "nombre": "Jorge Garrido San Román",
+       "siglas": "FE de las JONS",
+       "votos": 12861,
+       "elegido": false
+      },
+      {
+       "nombre": "Tamara Rosa Bueno Doral",
+       "siglas": "PH",
+       "votos": 11297,
+       "elegido": false
+      },
+      {
+       "nombre": "Pedro Pablo Martín Hernández",
+       "siglas": "PH",
+       "votos": 10820,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "29",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 1218848,
+     "votantes": 936334,
+     "blanco": 15221,
+     "nulos": 22158,
+     "escrutado": 99.45,
+     "candidatos": [
+      {
+       "nombre": "José Francisco Salado Escaño",
+       "siglas": "PP",
+       "votos": 341447,
+       "elegido": true
+      },
+      {
+       "nombre": "Margarita del Carmen del Cid Muñoz",
+       "siglas": "PP",
+       "votos": 332289,
+       "elegido": true
+      },
+      {
+       "nombre": "Mario Cortés Carballo",
+       "siglas": "PP",
+       "votos": 317179,
+       "elegido": true
+      },
+      {
+       "nombre": "Francisco Javier García León",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 245031,
+       "elegido": true
+      },
+      {
+       "nombre": "Rosario Luque Torrejón",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 241066,
+       "elegido": false
+      },
+      {
+       "nombre": "Antonio Sánchez Fernández",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 233276,
+       "elegido": false
+      },
+      {
+       "nombre": "Antonio Alfonso Alcázar Díaz",
+       "siglas": "VOX",
+       "votos": 205561,
+       "elegido": false
+      },
+      {
+       "nombre": "Gemma María Palomo Ferrer",
+       "siglas": "VOX",
+       "votos": 192262,
+       "elegido": false
+      },
+      {
+       "nombre": "Ricardo José García García",
+       "siglas": "VOX",
+       "votos": 183233,
+       "elegido": false
+      },
+      {
+       "nombre": "Sergio Flores Borrego",
+       "siglas": "ADELANTE ANDALUCÍA",
+       "votos": 100334,
+       "elegido": false
+      },
+      {
+       "nombre": "Verónica Carrillo Díaz",
+       "siglas": "ADELANTE ANDALUCÍA",
+       "votos": 93559,
+       "elegido": false
+      },
+      {
+       "nombre": "Óscar Ávila Gómez",
+       "siglas": "ADELANTE ANDALUCÍA",
+       "votos": 82517,
+       "elegido": false
+      },
+      {
+       "nombre": "María José Torres Mayorga",
+       "siglas": "PACMA",
+       "votos": 11659,
+       "elegido": false
+      },
+      {
+       "nombre": "Alejandra Borrás González",
+       "siglas": "29",
+       "votos": 7863,
+       "elegido": false
+      },
+      {
+       "nombre": "Francisco Javier De laTorre Velasco",
+       "siglas": "PACMA",
+       "votos": 7753,
+       "elegido": false
+      },
+      {
+       "nombre": "Estefanía Rosado Velázquez",
+       "siglas": "PACMA",
+       "votos": 7415,
+       "elegido": false
+      },
+      {
+       "nombre": "Carmen Rosa Navajas Moreno",
+       "siglas": "PODEMOS",
+       "votos": 5362,
+       "elegido": false
+      },
+      {
+       "nombre": "Sergio Aranda Ruiz-Matas",
+       "siglas": "PCTE",
+       "votos": 3365,
+       "elegido": false
+      },
+      {
+       "nombre": "María Carmen Serrán González",
+       "siglas": "PODEMOS",
+       "votos": 3089,
+       "elegido": false
+      },
+      {
+       "nombre": "José García Olmo",
+       "siglas": "PODEMOS",
+       "votos": 3031,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "30",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 1099647,
+     "votantes": 879838,
+     "blanco": 13842,
+     "nulos": 18357,
+     "escrutado": 99.79,
+     "candidatos": [
+      {
+       "nombre": "Francisco Martín Bernabé Pérez",
+       "siglas": "PP",
+       "votos": 357967,
+       "elegido": true
+      },
+      {
+       "nombre": "María Hernández Benítez",
+       "siglas": "PP",
+       "votos": 353448,
+       "elegido": true
+      },
+      {
+       "nombre": "Antonio Luengo Zapata",
+       "siglas": "PP",
+       "votos": 343339,
+       "elegido": true
+      },
+      {
+       "nombre": "Irene Jódar Pérez",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 251247,
+       "elegido": true
+      },
+      {
+       "nombre": "Antonio Moreno Gil",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 242343,
+       "elegido": false
+      },
+      {
+       "nombre": "Asunción Molina Bautista",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 240065,
+       "elegido": false
+      },
+      {
+       "nombre": "José Manuel Pancorbo de la Torre",
+       "siglas": "VOX",
+       "votos": 221960,
+       "elegido": false
+      },
+      {
+       "nombre": "María Carmen Menduiña García",
+       "siglas": "VOX",
+       "votos": 212339,
+       "elegido": false
+      },
+      {
+       "nombre": "José Mariano Orenes Bastida",
+       "siglas": "VOX",
+       "votos": 205225,
+       "elegido": false
+      },
+      {
+       "nombre": "María Dolores Larrosa Segovia",
+       "siglas": "PODEMOS",
+       "votos": 11887,
+       "elegido": false
+      },
+      {
+       "nombre": "Gonzalo Navarro Martínez",
+       "siglas": "ESCAÑOS EN BLANCO",
+       "votos": 8517,
+       "elegido": false
+      },
+      {
+       "nombre": "José Manuel Sevilla Lizón",
+       "siglas": "PODEMOS",
+       "votos": 7729,
+       "elegido": false
+      },
+      {
+       "nombre": "Josefa Serrano Sánchez",
+       "siglas": "ESCAÑOS EN BLANCO",
+       "votos": 7503,
+       "elegido": false
+      },
+      {
+       "nombre": "José Luis García Díaz",
+       "siglas": "3e",
+       "votos": 5662,
+       "elegido": false
+      },
+      {
+       "nombre": "Estrella Cánovas Rubio",
+       "siglas": "3e",
+       "votos": 4937,
+       "elegido": false
+      },
+      {
+       "nombre": "José Luis Márquez Fernández",
+       "siglas": "3e",
+       "votos": 3604,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "31",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 500312,
+     "votantes": 395171,
+     "blanco": 8200,
+     "nulos": 8011,
+     "escrutado": 99.15,
+     "candidatos": [
+      {
+       "nombre": "Ane María Sánchez Jiménez",
+       "siglas": "SDP (PSOE-IUN NEB-MS-BATZARRE)",
+       "votos": 142550,
+       "elegido": true
+      },
+      {
+       "nombre": "José Javier Esparza Abaurrea",
+       "siglas": "UPN-PP",
+       "votos": 136858,
+       "elegido": true
+      },
+      {
+       "nombre": "María Isabel García Malo",
+       "siglas": "UPN-PP",
+       "votos": 136016,
+       "elegido": true
+      },
+      {
+       "nombre": "Antonio Ángel Moleón Segura",
+       "siglas": "SDP (PSOE-IUN NEB-MS-BATZARRE)",
+       "votos": 134785,
+       "elegido": true
+      },
+      {
+       "nombre": "Jesús María Rodríguez Gómez",
+       "siglas": "SDP (PSOE-IUN NEB-MS-BATZARRE)",
+       "votos": 126927,
+       "elegido": false
+      },
+      {
+       "nombre": "Miguel Aguirre Yanguas",
+       "siglas": "UPN-PP",
+       "votos": 124635,
+       "elegido": false
+      },
+      {
+       "nombre": "Florencio Aoiz Monreal",
+       "siglas": "EH BILDU-ERC",
+       "votos": 87270,
+       "elegido": false
+      },
+      {
+       "nombre": "Paula García García",
+       "siglas": "EH BILDU-ERC",
+       "votos": 68431,
+       "elegido": false
+      },
+      {
+       "nombre": "Angel Martín Unzue Ayanz",
+       "siglas": "EH BILDU-ERC",
+       "votos": 60757,
+       "elegido": false
+      },
+      {
+       "nombre": "Estíbaliz Moreno Irigoyen",
+       "siglas": "VOX",
+       "votos": 26566,
+       "elegido": false
+      },
+      {
+       "nombre": "María Teresa Espinosa Sáenz",
+       "siglas": "GBAI",
+       "votos": 11571,
+       "elegido": false
+      },
+      {
+       "nombre": "Raúl Ayala Martínez",
+       "siglas": "GBAI",
+       "votos": 8213,
+       "elegido": false
+      },
+      {
+       "nombre": "Ana Carmen Luján Martínez",
+       "siglas": "GBAI",
+       "votos": 7572,
+       "elegido": false
+      },
+      {
+       "nombre": "Eva Calleja Novales",
+       "siglas": "PODEMOS",
+       "votos": 6353,
+       "elegido": false
+      },
+      {
+       "nombre": "María Arantzazu Munárriz Rodríguez",
+       "siglas": "MUNDO+JUSTO",
+       "votos": 4048,
+       "elegido": false
+      },
+      {
+       "nombre": "Fernando González Martín",
+       "siglas": "PODEMOS",
+       "votos": 3377,
+       "elegido": false
+      },
+      {
+       "nombre": "María Graciela López Camarán",
+       "siglas": "PODEMOS",
+       "votos": 3112,
+       "elegido": false
+      },
+      {
+       "nombre": "Ibon Landaluce Marquinez",
+       "siglas": "PCTE",
+       "votos": 2840,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "32",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 249107,
+     "votantes": 190378,
+     "blanco": 3916,
+     "nulos": 5514,
+     "escrutado": 98.91,
+     "candidatos": [
+      {
+       "nombre": "Miguel Ángel Santalices Vieira",
+       "siglas": "PP",
+       "votos": 95132,
+       "elegido": true
+      },
+      {
+       "nombre": "Rosa María Sánchez Gándara",
+       "siglas": "PP",
+       "votos": 93724,
+       "elegido": true
+      },
+      {
+       "nombre": "José Antonio Cerdeira Pérez",
+       "siglas": "PP",
+       "votos": 92100,
+       "elegido": true
+      },
+      {
+       "nombre": "María Fernández Ojea",
+       "siglas": "SDP (PSOE-MS)",
+       "votos": 57902,
+       "elegido": true
+      },
+      {
+       "nombre": "Millán Brea Castro",
+       "siglas": "SDP (PSOE-MS)",
+       "votos": 55539,
+       "elegido": false
+      },
+      {
+       "nombre": "Lorena Guerra Vigo",
+       "siglas": "SDP (PSOE-MS)",
+       "votos": 53568,
+       "elegido": false
+      },
+      {
+       "nombre": "Bernardo Varela López",
+       "siglas": "BNG",
+       "votos": 21437,
+       "elegido": false
+      },
+      {
+       "nombre": "Melanie Arias Puccio",
+       "siglas": "BNG",
+       "votos": 18499,
+       "elegido": false
+      },
+      {
+       "nombre": "Francisco Nogueiras Marra",
+       "siglas": "BNG",
+       "votos": 16013,
+       "elegido": false
+      },
+      {
+       "nombre": "Enrique Rudolf Quiros Hoppe",
+       "siglas": "VOX",
+       "votos": 8505,
+       "elegido": false
+      },
+      {
+       "nombre": "Mara Marques Canedo",
+       "siglas": "VOX",
+       "votos": 7364,
+       "elegido": false
+      },
+      {
+       "nombre": "Julio Rodríguez Garrido",
+       "siglas": "VOX",
+       "votos": 6889,
+       "elegido": false
+      },
+      {
+       "nombre": "Avelino Carballo Álvarez",
+       "siglas": "PODEMOS",
+       "votos": 1053,
+       "elegido": false
+      },
+      {
+       "nombre": "Carmen Adela Armesto Fernández «CARMELA»",
+       "siglas": "MUNDO+JUSTO",
+       "votos": 959,
+       "elegido": false
+      },
+      {
+       "nombre": "Miguel Martínez Martínez",
+       "siglas": "PCTG",
+       "votos": 749,
+       "elegido": false
+      },
+      {
+       "nombre": "María Jesusa Álvarez Canitrot",
+       "siglas": "PODEMOS",
+       "votos": 704,
+       "elegido": false
+      },
+      {
+       "nombre": "Luis Gómez Piña",
+       "siglas": "PODEMOS",
+       "votos": 488,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "34",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 128716,
+     "votantes": 103980,
+     "blanco": 2831,
+     "nulos": 3001,
+     "escrutado": 100,
+     "candidatos": [
+      {
+       "nombre": "Roberto Martín Casado",
+       "siglas": "PP",
+       "votos": 44724,
+       "elegido": true
+      },
+      {
+       "nombre": "Cristina Sandino Vallejo",
+       "siglas": "PP",
+       "votos": 43789,
+       "elegido": true
+      },
+      {
+       "nombre": "Jorge Domingo Martínez Antolín",
+       "siglas": "PP",
+       "votos": 42752,
+       "elegido": true
+      },
+      {
+       "nombre": "Rosa María Aldea Gómez",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 35617,
+       "elegido": true
+      },
+      {
+       "nombre": "Eduardo Velázquez Martín",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 34996,
+       "elegido": false
+      },
+      {
+       "nombre": "Belinda Mencía Solla",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 34524,
+       "elegido": false
+      },
+      {
+       "nombre": "Jorge Castrillejo Arnaiz",
+       "siglas": "VOX",
+       "votos": 16749,
+       "elegido": false
+      },
+      {
+       "nombre": "Zaida de la Fuente Sancho",
+       "siglas": "VOX",
+       "votos": 15596,
+       "elegido": false
+      },
+      {
+       "nombre": "Juan Antonio García García",
+       "siglas": "VOX",
+       "votos": 14935,
+       "elegido": false
+      },
+      {
+       "nombre": "Alba Alonso Pérez",
+       "siglas": "PODEMOS",
+       "votos": 1028,
+       "elegido": false
+      },
+      {
+       "nombre": "María Inés Aceves Ballesteros",
+       "siglas": "ESCAÑOS EN BLANCO",
+       "votos": 907,
+       "elegido": false
+      },
+      {
+       "nombre": "Cristina Gutiérrez Aguirre",
+       "siglas": "MUNDO+JUSTO",
+       "votos": 871,
+       "elegido": false
+      },
+      {
+       "nombre": "Alberto Riol de Prado",
+       "siglas": "PODEMOS",
+       "votos": 746,
+       "elegido": false
+      },
+      {
+       "nombre": "Ana Isabel Pérez Mena",
+       "siglas": "PODEMOS",
+       "votos": 689,
+       "elegido": false
+      },
+      {
+       "nombre": "Óscar Sánchez Rico",
+       "siglas": "FE de las JONS",
+       "votos": 309,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "35",
+   "circunscripciones": [
+    {
+     "isla": "Fuerteventura",
+     "escanos": 1,
+     "censo": 75228,
+     "votantes": 51370,
+     "blanco": 689,
+     "nulos": 2309,
+     "escrutado": 98.6,
+     "candidatos": [
+      {
+       "nombre": "María Esther Hernández Marrero",
+       "siglas": "PP",
+       "votos": 23141,
+       "elegido": true
+      },
+      {
+       "nombre": "Paloma Hernández Cerezo",
+       "siglas": "PSOE",
+       "votos": 13800,
+       "elegido": false
+      },
+      {
+       "nombre": "Nuria Cabrera Méndez",
+       "siglas": "CCa-1ºCAN",
+       "votos": 7828,
+       "elegido": false
+      },
+      {
+       "nombre": "Rubén Reyes Gutiérrez",
+       "siglas": "NC-BC, PODEMOS, IU, SUMAR",
+       "votos": 3603,
+       "elegido": false
+      }
+     ]
+    },
+    {
+     "isla": "Gran Canaria",
+     "escanos": 3,
+     "censo": 689991,
+     "votantes": 507768,
+     "blanco": 6386,
+     "nulos": 12936,
+     "escrutado": 98.98,
+     "candidatos": [
+      {
+       "nombre": "Carlos Alberto Sánchez Ojeda",
+       "siglas": "PP",
+       "votos": 226240,
+       "elegido": true
+      },
+      {
+       "nombre": "Alba Moreno Santa",
+       "siglas": "PP",
+       "votos": 218323,
+       "elegido": true
+      },
+      {
+       "nombre": "Juan Jesús Facundo Suárez",
+       "siglas": "PSOE",
+       "votos": 147452,
+       "elegido": true
+      },
+      {
+       "nombre": "Marta Jorgina Saavedra Domenech",
+       "siglas": "PSOE",
+       "votos": 144242,
+       "elegido": false
+      },
+      {
+       "nombre": "Elisabet Santana Rosales",
+       "siglas": "1ºCAN-CCa",
+       "votos": 62474,
+       "elegido": false
+      },
+      {
+       "nombre": "Samuel Henríquez Quintana",
+       "siglas": "1ºCAN-CCa",
+       "votos": 56996,
+       "elegido": false
+      },
+      {
+       "nombre": "Ana Gloria Sánchez Ruano",
+       "siglas": "NC-BC, PODEMOS, IU, SUMAR",
+       "votos": 41544,
+       "elegido": false
+      },
+      {
+       "nombre": "Iván Santana López",
+       "siglas": "NC-BC, PODEMOS, IU, SUMAR",
+       "votos": 34673,
+       "elegido": false
+      },
+      {
+       "nombre": "María Carmen Santana Benítez",
+       "siglas": "PACMA",
+       "votos": 6621,
+       "elegido": false
+      },
+      {
+       "nombre": "Rubén Jiménez Ruiz",
+       "siglas": "ESCAÑOS EN BLANCO",
+       "votos": 2480,
+       "elegido": false
+      },
+      {
+       "nombre": "Javier Delgado Pérez",
+       "siglas": "PCPC",
+       "votos": 2143,
+       "elegido": false
+      },
+      {
+       "nombre": "Javier Vázquez De La Torre Salinas",
+       "siglas": "MUNDO+JUSTO",
+       "votos": 1297,
+       "elegido": false
+      },
+      {
+       "nombre": "Dora Alejandrina Benítez Rodríguez",
+       "siglas": "MUNDO+JUSTO",
+       "votos": 995,
+       "elegido": false
+      }
+     ]
+    },
+    {
+     "isla": "Lanzarote",
+     "escanos": 1,
+     "censo": 107710,
+     "votantes": 73655,
+     "blanco": 1157,
+     "nulos": 2595,
+     "escrutado": 98.48,
+     "candidatos": [
+      {
+       "nombre": "José Francisco Hernández García",
+       "siglas": "PP",
+       "votos": 31429,
+       "elegido": true
+      },
+      {
+       "nombre": "Francisco Manuel Fajardo Palarea",
+       "siglas": "PSOE",
+       "votos": 23264,
+       "elegido": false
+      },
+      {
+       "nombre": "Daisy Villalba Perdomo",
+       "siglas": "CCa-1ºCAN",
+       "votos": 9068,
+       "elegido": false
+      },
+      {
+       "nombre": "Fernando María Jiménez García",
+       "siglas": "NC-BC, PODEMOS, IU, SUMAR",
+       "votos": 6142,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "36",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 776207,
+     "votantes": 614853,
+     "blanco": 11072,
+     "nulos": 17053,
+     "escrutado": 99.42,
+     "candidatos": [
+      {
+       "nombre": "Nidia María Arévalo Gómez",
+       "siglas": "PP",
+       "votos": 246000,
+       "elegido": true
+      },
+      {
+       "nombre": "José Crespo Iglesias",
+       "siglas": "PP",
+       "votos": 242972,
+       "elegido": true
+      },
+      {
+       "nombre": "Mónica Domínguez Estévez",
+       "siglas": "PP",
+       "votos": 229046,
+       "elegido": true
+      },
+      {
+       "nombre": "María del Carmen «Carmela» Silva Rego",
+       "siglas": "PSOE-MS",
+       "votos": 216661,
+       "elegido": true
+      },
+      {
+       "nombre": "Paulo Carlos López López",
+       "siglas": "PSOE-MS",
+       "votos": 206037,
+       "elegido": false
+      },
+      {
+       "nombre": "María Olga Alonso Suárez",
+       "siglas": "PSOE-MS",
+       "votos": 200884,
+       "elegido": false
+      },
+      {
+       "nombre": "Kevin González Santiago",
+       "siglas": "BNG",
+       "votos": 92716,
+       "elegido": false
+      },
+      {
+       "nombre": "Marta Gómez Martín",
+       "siglas": "BNG",
+       "votos": 87818,
+       "elegido": false
+      },
+      {
+       "nombre": "Duarte Correa Piñeiro",
+       "siglas": "BNG",
+       "votos": 76174,
+       "elegido": false
+      },
+      {
+       "nombre": "José Manuel Torres Corredoira",
+       "siglas": "VOX",
+       "votos": 49380,
+       "elegido": false
+      },
+      {
+       "nombre": "María del Carmen Camiña Vázquez",
+       "siglas": "PODEMOS",
+       "votos": 5789,
+       "elegido": false
+      },
+      {
+       "nombre": "Susana Díaz Palacios",
+       "siglas": "ESCAÑOS EN BLANCO",
+       "votos": 4129,
+       "elegido": false
+      },
+      {
+       "nombre": "Pablo Corral Rolán",
+       "siglas": "PCTG",
+       "votos": 3322,
+       "elegido": false
+      },
+      {
+       "nombre": "María Uxía Rodríguez Crespo",
+       "siglas": "PODEMOS",
+       "votos": 3204,
+       "elegido": false
+      },
+      {
+       "nombre": "José Luis Patiño Acuña",
+       "siglas": "PODEMOS",
+       "votos": 2996,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "26",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 238501,
+     "votantes": 193408,
+     "blanco": 4139,
+     "nulos": 4263,
+     "escrutado": 98.88,
+     "candidatos": [
+      {
+       "nombre": "Javier Merino Martínez",
+       "siglas": "PP",
+       "votos": 79176,
+       "elegido": true
+      },
+      {
+       "nombre": "María del Mar San Martín Ibarra",
+       "siglas": "PP",
+       "votos": 78404,
+       "elegido": true
+      },
+      {
+       "nombre": "Carlos Yécora Roca",
+       "siglas": "PP",
+       "votos": 76098,
+       "elegido": true
+      },
+      {
+       "nombre": "Concepción Andreu Rodríguez",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 71334,
+       "elegido": true
+      },
+      {
+       "nombre": "Diego Mendiola García",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 70234,
+       "elegido": false
+      },
+      {
+       "nombre": "Lidia Ascacibar Rodríguez",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 69735,
+       "elegido": false
+      },
+      {
+       "nombre": "Luis Emilio Mayoral Corcuera",
+       "siglas": "VOX",
+       "votos": 30952,
+       "elegido": false
+      },
+      {
+       "nombre": "Jésica Fernández Villoslada",
+       "siglas": "VOX",
+       "votos": 28856,
+       "elegido": false
+      },
+      {
+       "nombre": "Eduardo Garrido Marzo",
+       "siglas": "VOX",
+       "votos": 27744,
+       "elegido": false
+      },
+      {
+       "nombre": "Juan Miguel Calvo García",
+       "siglas": "PODEMOS",
+       "votos": 2061,
+       "elegido": false
+      },
+      {
+       "nombre": "María del Carmen Andrés Domínguez",
+       "siglas": "ESCAÑOS EN BLANCO PARA DEJAR ESCAÑOS VACIOS",
+       "votos": 1917,
+       "elegido": false
+      },
+      {
+       "nombre": "Mónica Solana Abad",
+       "siglas": "PODEMOS",
+       "votos": 1831,
+       "elegido": false
+      },
+      {
+       "nombre": "Manuel Sánchez Aguarón",
+       "siglas": "ESCAÑOS EN BLANCO PARA DEJAR ESCAÑOS VACIOS",
+       "votos": 1578,
+       "elegido": false
+      },
+      {
+       "nombre": "Alejandro García Cáncer",
+       "siglas": "PCTE",
+       "votos": 1519,
+       "elegido": false
+      },
+      {
+       "nombre": "Encarnación Villalba Ale",
+       "siglas": "ESCAÑOS EN BLANCO PARA DEJAR ESCAÑOS VACIOS",
+       "votos": 1474,
+       "elegido": false
+      },
+      {
+       "nombre": "Victorino Pablo Pascual",
+       "siglas": "PODEMOS",
+       "votos": 1144,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "37",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 268151,
+     "votantes": 214143,
+     "blanco": 5358,
+     "nulos": 5305,
+     "escrutado": 98.97,
+     "candidatos": [
+      {
+       "nombre": "Bienvenido de Arriba Sánchez",
+       "siglas": "PP",
+       "votos": 100324,
+       "elegido": true
+      },
+      {
+       "nombre": "Marta Labrador Gutiérrez",
+       "siglas": "PP",
+       "votos": 99837,
+       "elegido": true
+      },
+      {
+       "nombre": "Pedro Samuel Martín García",
+       "siglas": "PP",
+       "votos": 97534,
+       "elegido": true
+      },
+      {
+       "nombre": "Carlos Fernández Chanca",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 64141,
+       "elegido": true
+      },
+      {
+       "nombre": "Yolanda Sánchez Villarón",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 63526,
+       "elegido": false
+      },
+      {
+       "nombre": "Sergio Maqueda Hernández",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 61954,
+       "elegido": false
+      },
+      {
+       "nombre": "Purificación Pozo García",
+       "siglas": "VOX",
+       "votos": 35971,
+       "elegido": false
+      },
+      {
+       "nombre": "Carlos Polo Prieto",
+       "siglas": "VOX",
+       "votos": 33494,
+       "elegido": false
+      },
+      {
+       "nombre": "Raquel Izquierdo Martín",
+       "siglas": "VOX",
+       "votos": 32503,
+       "elegido": false
+      },
+      {
+       "nombre": "María del Carmen Díez Sierra",
+       "siglas": "PODEMOS",
+       "votos": 2179,
+       "elegido": false
+      },
+      {
+       "nombre": "Juan Manuel Andrés López",
+       "siglas": "PREPAL",
+       "votos": 1918,
+       "elegido": false
+      },
+      {
+       "nombre": "María de las Mercedes Fernández León",
+       "siglas": "PREPAL",
+       "votos": 1589,
+       "elegido": false
+      },
+      {
+       "nombre": "Genaro Luis García López",
+       "siglas": "PODEMOS",
+       "votos": 1315,
+       "elegido": false
+      },
+      {
+       "nombre": "María del Sol Muñoz Martín",
+       "siglas": "PODEMOS",
+       "votos": 1313,
+       "elegido": false
+      },
+      {
+       "nombre": "José Fernández Reguera",
+       "siglas": "PCTE",
+       "votos": 1303,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "38",
+   "circunscripciones": [
+    {
+     "isla": "Tenerife",
+     "escanos": 3,
+     "censo": 710428,
+     "votantes": 521818,
+     "blanco": 7740,
+     "nulos": 13509,
+     "escrutado": 99.25,
+     "candidatos": [
+      {
+       "nombre": "María Inés Vera Goya",
+       "siglas": "PP",
+       "votos": 239103,
+       "elegido": true
+      },
+      {
+       "nombre": "Francisco José García Paramio",
+       "siglas": "PP",
+       "votos": 231716,
+       "elegido": true
+      },
+      {
+       "nombre": "Pedro Martín Domínguez",
+       "siglas": "PSOE",
+       "votos": 152090,
+       "elegido": true
+      },
+      {
+       "nombre": "Alicia Álvarez González",
+       "siglas": "PSOE",
+       "votos": 147312,
+       "elegido": false
+      },
+      {
+       "nombre": "Juan Alfonso Cabello Mesa",
+       "siglas": "CCa-1ºCAN",
+       "votos": 70008,
+       "elegido": false
+      },
+      {
+       "nombre": "Patricia León Pérez",
+       "siglas": "CCa-1ºCAN",
+       "votos": 66502,
+       "elegido": false
+      },
+      {
+       "nombre": "Andrea Mónica Martín Tacoronte",
+       "siglas": "NC-BC, PODEMOS, IU, SUMAR",
+       "votos": 38800,
+       "elegido": false
+      },
+      {
+       "nombre": "Ángel Manuel Rivera Ruz",
+       "siglas": "NC-BC, PODEMOS, IU, SUMAR",
+       "votos": 30647,
+       "elegido": false
+      }
+     ]
+    },
+    {
+     "isla": "La Palma",
+     "escanos": 1,
+     "censo": 66151,
+     "votantes": 48198,
+     "blanco": 562,
+     "nulos": 1364,
+     "escrutado": 98.34,
+     "candidatos": [
+      {
+       "nombre": "Jacob Qadri Hijazo",
+       "siglas": "PP",
+       "votos": 19220,
+       "elegido": true
+      },
+      {
+       "nombre": "Kilian Sánchez San Juan",
+       "siglas": "PSOE",
+       "votos": 14244,
+       "elegido": false
+      },
+      {
+       "nombre": "Miriam Perestelo Rodríguez",
+       "siglas": "CCa-1ºCAN",
+       "votos": 10664,
+       "elegido": false
+      },
+      {
+       "nombre": "Miguel Ángel Pulido Rodríguez",
+       "siglas": "NC-BC, PODEMOS, IU, SUMAR",
+       "votos": 1669,
+       "elegido": false
+      },
+      {
+       "nombre": "Fernando Jesús Martín Acosta",
+       "siglas": "PACMA",
+       "votos": 475,
+       "elegido": false
+      }
+     ]
+    },
+    {
+     "isla": "La Gomera",
+     "escanos": 1,
+     "censo": 16548,
+     "votantes": 11467,
+     "blanco": 97,
+     "nulos": 406,
+     "escrutado": 96.76,
+     "candidatos": [
+      {
+       "nombre": "Yaiza Castilla Herrera",
+       "siglas": "ASG",
+       "votos": 5195,
+       "elegido": true
+      },
+      {
+       "nombre": "Héctor Armando Bencomo Bayoll",
+       "siglas": "PP",
+       "votos": 2494,
+       "elegido": false
+      },
+      {
+       "nombre": "Juan Luis Navarro Mesa",
+       "siglas": "PSOE",
+       "votos": 2092,
+       "elegido": false
+      },
+      {
+       "nombre": "Alejandro García Vera",
+       "siglas": "IxLG",
+       "votos": 895,
+       "elegido": false
+      },
+      {
+       "nombre": "Víctor Tomás Chinea Mendoza",
+       "siglas": "CCa-1ºCAN",
+       "votos": 288,
+       "elegido": false
+      }
+     ]
+    },
+    {
+     "isla": "El Hierro",
+     "escanos": 1,
+     "censo": 8857,
+     "votantes": 6525,
+     "blanco": 110,
+     "nulos": 171,
+     "escrutado": 100,
+     "candidatos": [
+      {
+       "nombre": "Aniceto Javier Armas González",
+       "siglas": "A.H.I.",
+       "votos": 2508,
+       "elegido": true
+      },
+      {
+       "nombre": "Inés Del Hierro Lías",
+       "siglas": "PP",
+       "votos": 1881,
+       "elegido": false
+      },
+      {
+       "nombre": "Alpidio Armas González",
+       "siglas": "PSOE",
+       "votos": 1414,
+       "elegido": false
+      },
+      {
+       "nombre": "Tinaxara Padrón Reyes",
+       "siglas": "NC-BC, PODEMOS, IU, SUMAR",
+       "votos": 265,
+       "elegido": false
+      },
+      {
+       "nombre": "Emilio Víctor Hernández Montero",
+       "siglas": "ASAMBLEA HERREÑA",
+       "votos": 176,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "40",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 117273,
+     "votantes": 96617,
+     "blanco": 2349,
+     "nulos": 2677,
+     "escrutado": 100,
+     "candidatos": [
+      {
+       "nombre": "Juan José Sanz Vitorio",
+       "siglas": "PP",
+       "votos": 42536,
+       "elegido": true
+      },
+      {
+       "nombre": "María Ángeles García Herrero",
+       "siglas": "PP",
+       "votos": 42033,
+       "elegido": true
+      },
+      {
+       "nombre": "José María Bravo Gozalo",
+       "siglas": "PP",
+       "votos": 40907,
+       "elegido": true
+      },
+      {
+       "nombre": "María del Lirio Martín García",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 31756,
+       "elegido": true
+      },
+      {
+       "nombre": "Alberto López Villa",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 31043,
+       "elegido": false
+      },
+      {
+       "nombre": "Alba Barrio Martín",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 30615,
+       "elegido": false
+      },
+      {
+       "nombre": "Patricia Bernabé Municio",
+       "siglas": "VOX",
+       "votos": 16810,
+       "elegido": false
+      },
+      {
+       "nombre": "Pedro María Varela de Sagarra",
+       "siglas": "VOX",
+       "votos": 15300,
+       "elegido": false
+      },
+      {
+       "nombre": "Esther Núñez Martínez",
+       "siglas": "VOX",
+       "votos": 14940,
+       "elegido": false
+      },
+      {
+       "nombre": "Rafael Alonso Ponce",
+       "siglas": "PODEMOS",
+       "votos": 1187,
+       "elegido": false
+      },
+      {
+       "nombre": "Leonor Delgado Sánchez",
+       "siglas": "MUNDO+JUSTO",
+       "votos": 1066,
+       "elegido": false
+      },
+      {
+       "nombre": "Maria del Carmen Polo López",
+       "siglas": "PODEMOS",
+       "votos": 998,
+       "elegido": false
+      },
+      {
+       "nombre": "Mariano Rojas Magallanes",
+       "siglas": "PODEMOS",
+       "votos": 748,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "41",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 1563265,
+     "votantes": 1251723,
+     "blanco": 21907,
+     "nulos": 32019,
+     "escrutado": 99.32,
+     "candidatos": [
+      {
+       "nombre": "Juan Manuel Ávila Gutiérrez",
+       "siglas": "PP",
+       "votos": 502842,
+       "elegido": true
+      },
+      {
+       "nombre": "María Teresa Astolfi González-Mogena",
+       "siglas": "PP",
+       "votos": 493185,
+       "elegido": true
+      },
+      {
+       "nombre": "Rosario Andújar Torrejón",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 402559,
+       "elegido": true
+      },
+      {
+       "nombre": "Antonio Gutiérrez Limones",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 389535,
+       "elegido": true
+      },
+      {
+       "nombre": "Eva Patricia Bueno Campanario",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 381891,
+       "elegido": false
+      },
+      {
+       "nombre": "Antonio Miguel Enamorado Aguilar",
+       "siglas": "PP",
+       "votos": 380480,
+       "elegido": false
+      },
+      {
+       "nombre": "Luis Valseca Tejerina",
+       "siglas": "VOX",
+       "votos": 234914,
+       "elegido": false
+      },
+      {
+       "nombre": "Francisca Maqueda Fernández",
+       "siglas": "ADELANTE ANDALUCÍA",
+       "votos": 173256,
+       "elegido": false
+      },
+      {
+       "nombre": "Juan Manuel Luna Fuentes",
+       "siglas": "ADELANTE ANDALUCÍA",
+       "votos": 156595,
+       "elegido": false
+      },
+      {
+       "nombre": "María Teresa Pablo Torres",
+       "siglas": "ADELANTE ANDALUCÍA",
+       "votos": 147604,
+       "elegido": false
+      },
+      {
+       "nombre": "Jaime Martínez Sánchez-Suárez",
+       "siglas": "PACMA",
+       "votos": 11854,
+       "elegido": false
+      },
+      {
+       "nombre": "María Elena Romero Sánchez",
+       "siglas": "PACMA",
+       "votos": 9864,
+       "elegido": false
+      },
+      {
+       "nombre": "Laura Gil Cantos",
+       "siglas": "PODEMOS",
+       "votos": 9275,
+       "elegido": false
+      },
+      {
+       "nombre": "Fernando Jesús Martín Pozo",
+       "siglas": "PACMA",
+       "votos": 6799,
+       "elegido": false
+      },
+      {
+       "nombre": "Antonio Durán Montero",
+       "siglas": "PODEMOS",
+       "votos": 6465,
+       "elegido": false
+      },
+      {
+       "nombre": "María Purificación Huertas Fuentes",
+       "siglas": "PODEMOS",
+       "votos": 5818,
+       "elegido": false
+      },
+      {
+       "nombre": "Miguel Fuentes Martínez",
+       "siglas": "PCTE",
+       "votos": 4038,
+       "elegido": false
+      },
+      {
+       "nombre": "Bienvenu Povele Kiladi",
+       "siglas": "MUNDO+JUSTO",
+       "votos": 3250,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "42",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 68012,
+     "votantes": 53784,
+     "blanco": 1026,
+     "nulos": 1126,
+     "escrutado": 99.59,
+     "candidatos": [
+      {
+       "nombre": "Benito Serrano Mata",
+       "siglas": "PP",
+       "votos": 24179,
+       "elegido": true
+      },
+      {
+       "nombre": "María Yolanda de Gregorio Pachón",
+       "siglas": "PP",
+       "votos": 23828,
+       "elegido": true
+      },
+      {
+       "nombre": "Javier Jiménez Santamaría",
+       "siglas": "PP",
+       "votos": 22812,
+       "elegido": true
+      },
+      {
+       "nombre": "Ana Alegre Martínez",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 16462,
+       "elegido": true
+      },
+      {
+       "nombre": "Manuel Madrid Castro",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 15970,
+       "elegido": false
+      },
+      {
+       "nombre": "Gemma Hernández Ramos",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 15664,
+       "elegido": false
+      },
+      {
+       "nombre": "David Romera Sevillano",
+       "siglas": "SY",
+       "votos": 6743,
+       "elegido": false
+      },
+      {
+       "nombre": "María Concepción Álvarez Sacristán",
+       "siglas": "SY",
+       "votos": 5769,
+       "elegido": false
+      },
+      {
+       "nombre": "Fernando del Amo Gallego",
+       "siglas": "SY",
+       "votos": 5200,
+       "elegido": false
+      },
+      {
+       "nombre": "María Sara López Pérez",
+       "siglas": "VOX",
+       "votos": 5197,
+       "elegido": false
+      },
+      {
+       "nombre": "Alberto Enrique Peñuelas Felipe",
+       "siglas": "VOX",
+       "votos": 4300,
+       "elegido": false
+      },
+      {
+       "nombre": "Esther María García García",
+       "siglas": "VOX",
+       "votos": 3842,
+       "elegido": false
+      },
+      {
+       "nombre": "Mario Calonge Calvo",
+       "siglas": "PODEMOS",
+       "votos": 475,
+       "elegido": false
+      },
+      {
+       "nombre": "María José Marco Llorente",
+       "siglas": "PODEMOS",
+       "votos": 310,
+       "elegido": false
+      },
+      {
+       "nombre": "Luis Lasfuentes García",
+       "siglas": "ESCAÑOS EN BLANCO",
+       "votos": 225,
+       "elegido": false
+      },
+      {
+       "nombre": "Jose Luis San Juan García",
+       "siglas": "PODEMOS",
+       "votos": 218,
+       "elegido": false
+      },
+      {
+       "nombre": "Gloria De la Parra Amorena",
+       "siglas": "ESCAÑOS EN BLANCO",
+       "votos": 165,
+       "elegido": false
+      },
+      {
+       "nombre": "Álvaro Galera Arias",
+       "siglas": "MUNDO+JUSTO",
+       "votos": 122,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "43",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 599537,
+     "votantes": 439486,
+     "blanco": 12393,
+     "nulos": 12088,
+     "escrutado": 98.77,
+     "candidatos": [
+      {
+       "nombre": "Manel de la Vega Carrera",
+       "siglas": "PSC",
+       "votos": 139535,
+       "elegido": true
+      },
+      {
+       "nombre": "Montse García Biosca",
+       "siglas": "PSC",
+       "votos": 135372,
+       "elegido": true
+      },
+      {
+       "nombre": "Xavier Lorenzo Torres",
+       "siglas": "PSC",
+       "votos": 126916,
+       "elegido": true
+      },
+      {
+       "nombre": "Noemí Llauradó Sans",
+       "siglas": "ERC-EH BILDU",
+       "votos": 111866,
+       "elegido": true
+      },
+      {
+       "nombre": "Ana Belén Rodríguez Ros",
+       "siglas": "VOX",
+       "votos": 110897,
+       "elegido": false
+      },
+      {
+       "nombre": "Francisco Javier Vaquero Rodríguez",
+       "siglas": "VOX",
+       "votos": 108669,
+       "elegido": false
+      },
+      {
+       "nombre": "María Dolores Zamora Carmona",
+       "siglas": "VOX",
+       "votos": 105856,
+       "elegido": false
+      },
+      {
+       "nombre": "Xavier Faura Sanmartín",
+       "siglas": "ERC-EH BILDU",
+       "votos": 99160,
+       "elegido": false
+      },
+      {
+       "nombre": "Montserrat Ventura Jané",
+       "siglas": "ERC-EH BILDU",
+       "votos": 94542,
+       "elegido": false
+      },
+      {
+       "nombre": "Josep Andreu i Domingo",
+       "siglas": "JxCat",
+       "votos": 51659,
+       "elegido": false
+      },
+      {
+       "nombre": "Montserrat Vellvé i Foix",
+       "siglas": "JxCat",
+       "votos": 47589,
+       "elegido": false
+      },
+      {
+       "nombre": "Felip Monclús i Arasa",
+       "siglas": "JxCat",
+       "votos": 43903,
+       "elegido": false
+      },
+      {
+       "nombre": "Albert Camarasa Escubedo",
+       "siglas": "PCTC",
+       "votos": 5755,
+       "elegido": false
+      },
+      {
+       "nombre": "María del Carmen Barros Ruiz",
+       "siglas": "MUNDO+JUSTO",
+       "votos": 4720,
+       "elegido": false
+      },
+      {
+       "nombre": "Demelsa Bartual Soria",
+       "siglas": "CNV",
+       "votos": 1525,
+       "elegido": false
+      },
+      {
+       "nombre": "Manuel Andrés Marín García",
+       "siglas": "CNV",
+       "votos": 1054,
+       "elegido": false
+      },
+      {
+       "nombre": "Mercè Alicia Sans Sáez",
+       "siglas": "CNV",
+       "votos": 1025,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "44",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 100356,
+     "votantes": 81034,
+     "blanco": 1564,
+     "nulos": 1629,
+     "escrutado": 100,
+     "candidatos": [
+      {
+       "nombre": "Emma Buj Sánchez",
+       "siglas": "PP",
+       "votos": 29981,
+       "elegido": true
+      },
+      {
+       "nombre": "Carlos Boné Amela",
+       "siglas": "PP",
+       "votos": 28988,
+       "elegido": true
+      },
+      {
+       "nombre": "Celia Durbán Solaz",
+       "siglas": "PP",
+       "votos": 27911,
+       "elegido": true
+      },
+      {
+       "nombre": "María José Villalba Chavarría",
+       "siglas": "SDP (PSOE-CHA-IU-MS)",
+       "votos": 25013,
+       "elegido": true
+      },
+      {
+       "nombre": "Ricardo Moreno Romero",
+       "siglas": "SDP (PSOE-CHA-IU-MS)",
+       "votos": 24419,
+       "elegido": false
+      },
+      {
+       "nombre": "Silvia Inés Gimeno Gascón",
+       "siglas": "SDP (PSOE-CHA-IU-MS)",
+       "votos": 24048,
+       "elegido": false
+      },
+      {
+       "nombre": "Bárbara Alastuey Rivas",
+       "siglas": "VOX",
+       "votos": 14496,
+       "elegido": false
+      },
+      {
+       "nombre": "Joaquín Buj Sánchez",
+       "siglas": "VOX",
+       "votos": 13418,
+       "elegido": false
+      },
+      {
+       "nombre": "Verónica Luz Herrero",
+       "siglas": "VOX",
+       "votos": 12664,
+       "elegido": false
+      },
+      {
+       "nombre": "Raúl Blasco Aznar",
+       "siglas": "TERUEL EXISTE",
+       "votos": 9118,
+       "elegido": false
+      },
+      {
+       "nombre": "Beatriz Martín Larred",
+       "siglas": "TERUEL EXISTE",
+       "votos": 8329,
+       "elegido": false
+      },
+      {
+       "nombre": "Daniel Sancho Vargas",
+       "siglas": "TERUEL EXISTE",
+       "votos": 7496,
+       "elegido": false
+      },
+      {
+       "nombre": "Esmeralda Royo Cerezuela",
+       "siglas": "PODEMOS",
+       "votos": 714,
+       "elegido": false
+      },
+      {
+       "nombre": "Jesús Eduardo Tizón Vázquez",
+       "siglas": "PODEMOS",
+       "votos": 491,
+       "elegido": false
+      },
+      {
+       "nombre": "Irma Prado Portela",
+       "siglas": "PODEMOS",
+       "votos": 465,
+       "elegido": false
+      },
+      {
+       "nombre": "Sergio Cases Arnas",
+       "siglas": "PCTE",
+       "votos": 417,
+       "elegido": false
+      },
+      {
+       "nombre": "José Anselmo Fernández Miguel",
+       "siglas": "FE de las JONS",
+       "votos": 262,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "45",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 553875,
+     "votantes": 443857,
+     "blanco": 8289,
+     "nulos": 11268,
+     "escrutado": 98.78,
+     "candidatos": [
+      {
+       "nombre": "Agustín Conde Bajén",
+       "siglas": "PP",
+       "votos": 169349,
+       "elegido": true
+      },
+      {
+       "nombre": "María Pilar Alía Aguado",
+       "siglas": "PP",
+       "votos": 167765,
+       "elegido": true
+      },
+      {
+       "nombre": "Vicente Tirado Ochoa",
+       "siglas": "PP",
+       "votos": 162532,
+       "elegido": true
+      },
+      {
+       "nombre": "José Manuel Tofiño Pérez",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 145912,
+       "elegido": true
+      },
+      {
+       "nombre": "María Isabel Álvarez Domínguez",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 144544,
+       "elegido": false
+      },
+      {
+       "nombre": "Ignacio Hernández Rodríguez",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 142136,
+       "elegido": false
+      },
+      {
+       "nombre": "Fernando Sánchez Izquierdo Hurtado",
+       "siglas": "VOX",
+       "votos": 103842,
+       "elegido": false
+      },
+      {
+       "nombre": "Laura Félix Sánchez-Vallejo",
+       "siglas": "VOX",
+       "votos": 99081,
+       "elegido": false
+      },
+      {
+       "nombre": "Jesús Gutiérrez Fernández",
+       "siglas": "VOX",
+       "votos": 95738,
+       "elegido": false
+      },
+      {
+       "nombre": "María Ángeles Zarzoso Ajado",
+       "siglas": "PODEMOS",
+       "votos": 5166,
+       "elegido": false
+      },
+      {
+       "nombre": "María del Carmen Gómez Gómez",
+       "siglas": "PODEMOS",
+       "votos": 3607,
+       "elegido": false
+      },
+      {
+       "nombre": "Juan Muñoz Gutiérrez",
+       "siglas": "PODEMOS",
+       "votos": 3549,
+       "elegido": false
+      },
+      {
+       "nombre": "Carlos Pantoja Fente",
+       "siglas": "PCTE",
+       "votos": 2661,
+       "elegido": false
+      },
+      {
+       "nombre": "Sonia Catalina Roa Jiménez",
+       "siglas": "PCTE",
+       "votos": 2359,
+       "elegido": false
+      },
+      {
+       "nombre": "Javier Gómez-Pintado Gálvez",
+       "siglas": "PCTE",
+       "votos": 1848,
+       "elegido": false
+      },
+      {
+       "nombre": "Javier Luis Horas Puente",
+       "siglas": "FE de las JONS",
+       "votos": 1790,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "46",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 1984404,
+     "votantes": 1615980,
+     "blanco": 35860,
+     "nulos": 32377,
+     "escrutado": 99.59,
+     "candidatos": [
+      {
+       "nombre": "Susana Camarero Benítez",
+       "siglas": "PP",
+       "votos": 826737,
+       "elegido": true
+      },
+      {
+       "nombre": "José Luís Aguirre Larrauri",
+       "siglas": "PP",
+       "votos": 809770,
+       "elegido": true
+      },
+      {
+       "nombre": "Rut Sánchez Férriz",
+       "siglas": "PP",
+       "votos": 800041,
+       "elegido": true
+      },
+      {
+       "nombre": "Juan Antonio Sagredo Marco",
+       "siglas": "SDP (PSOE-COMPROMIS-EUPV)",
+       "votos": 664166,
+       "elegido": true
+      },
+      {
+       "nombre": "Isaura Navarro Casillas",
+       "siglas": "SDP (PSOE-COMPROMIS-EUPV)",
+       "votos": 656154,
+       "elegido": false
+      },
+      {
+       "nombre": "Jordi Mayor Vallet",
+       "siglas": "SDP (PSOE-COMPROMIS-EUPV)",
+       "votos": 642944,
+       "elegido": false
+      },
+      {
+       "nombre": "José Bonet Navarro",
+       "siglas": "AGENDA VALENCIANA",
+       "votos": 21094,
+       "elegido": false
+      },
+      {
+       "nombre": "Andrés Núñez Esparcia",
+       "siglas": "PCTE",
+       "votos": 17257,
+       "elegido": false
+      },
+      {
+       "nombre": "Luis de Mazarredo Aznar",
+       "siglas": "MUNDO+JUSTO",
+       "votos": 16801,
+       "elegido": false
+      },
+      {
+       "nombre": "Marta Pérez de los Cobos Cassinello",
+       "siglas": "MUNDO+JUSTO",
+       "votos": 16513,
+       "elegido": false
+      },
+      {
+       "nombre": "Rafael Llaneli Santos-olmo",
+       "siglas": "FE de las JONS",
+       "votos": 12471,
+       "elegido": false
+      },
+      {
+       "nombre": "Fernando Lerma Besó",
+       "siglas": "MUNDO+JUSTO",
+       "votos": 9921,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "47",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 422421,
+     "votantes": 348783,
+     "blanco": 7334,
+     "nulos": 6472,
+     "escrutado": 99.62,
+     "candidatos": [
+      {
+       "nombre": "María Mercedes Cantalapiedra Álvarez",
+       "siglas": "PP",
+       "votos": 150318,
+       "elegido": true
+      },
+      {
+       "nombre": "Jesús Julio Carnero García",
+       "siglas": "PP",
+       "votos": 150081,
+       "elegido": true
+      },
+      {
+       "nombre": "José Ángel Alonso Pérez",
+       "siglas": "PP",
+       "votos": 146952,
+       "elegido": true
+      },
+      {
+       "nombre": "Sara Maria Galván Lobato",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 119220,
+       "elegido": true
+      },
+      {
+       "nombre": "Francisco Javier de la Rosa Gutiérrez",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 116908,
+       "elegido": false
+      },
+      {
+       "nombre": "Yolanda Rosa Lanza Alaez",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 116164,
+       "elegido": false
+      },
+      {
+       "nombre": "Luis Alberto Matarranz Herreras",
+       "siglas": "VOX",
+       "votos": 57738,
+       "elegido": false
+      },
+      {
+       "nombre": "Aroa Valdés Hernández",
+       "siglas": "VOX",
+       "votos": 52714,
+       "elegido": false
+      },
+      {
+       "nombre": "Miguel Ángel Sainz Juez",
+       "siglas": "VOX",
+       "votos": 50294,
+       "elegido": false
+      },
+      {
+       "nombre": "Iván Serrano Pérez",
+       "siglas": "PACMA",
+       "votos": 3210,
+       "elegido": false
+      },
+      {
+       "nombre": "Juan Antonio Heras García",
+       "siglas": "PODEMOS",
+       "votos": 2849,
+       "elegido": false
+      },
+      {
+       "nombre": "María Belén Manjarres Hernández",
+       "siglas": "PODEMOS",
+       "votos": 2761,
+       "elegido": false
+      },
+      {
+       "nombre": "Santiago Manuel Martínez Redondo",
+       "siglas": "ESCAÑOS EN BLANCO",
+       "votos": 2505,
+       "elegido": false
+      },
+      {
+       "nombre": "Ana María Redondo Alvaredo",
+       "siglas": "ESCAÑOS EN BLANCO",
+       "votos": 2181,
+       "elegido": false
+      },
+      {
+       "nombre": "José Manuel Campos Carrion",
+       "siglas": "PODEMOS",
+       "votos": 1920,
+       "elegido": false
+      },
+      {
+       "nombre": "Roberto Gutiérrez Ampudia",
+       "siglas": "MUNDO+JUSTO",
+       "votos": 1748,
+       "elegido": false
+      },
+      {
+       "nombre": "Álvaro de Prada González",
+       "siglas": "PCTE",
+       "votos": 1483,
+       "elegido": false
+      },
+      {
+       "nombre": "José Ignacio Moratinos Delgado –el Empecinado–",
+       "siglas": "PANCAL-URCI",
+       "votos": 1321,
+       "elegido": false
+      },
+      {
+       "nombre": "María Pilar Cubero Valdes",
+       "siglas": "PANCAL-URCI",
+       "votos": 1017,
+       "elegido": false
+      },
+      {
+       "nombre": "Juan Antonio Peral Disdier",
+       "siglas": "FE de las JONS",
+       "votos": 980,
+       "elegido": false
+      },
+      {
+       "nombre": "Tomas Francisco Arconada Villar",
+       "siglas": "PANCAL-URCI",
+       "votos": 744,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "49",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 138143,
+     "votantes": 107833,
+     "blanco": 2717,
+     "nulos": 2887,
+     "escrutado": 99.55,
+     "candidatos": [
+      {
+       "nombre": "José María Barrios Tejero",
+       "siglas": "PP",
+       "votos": 47427,
+       "elegido": true
+      },
+      {
+       "nombre": "Elvira Velasco Morillo",
+       "siglas": "PP",
+       "votos": 47081,
+       "elegido": true
+      },
+      {
+       "nombre": "Óscar Ramajo Prada",
+       "siglas": "PP",
+       "votos": 45883,
+       "elegido": true
+      },
+      {
+       "nombre": "José Fernández Blanco",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 34910,
+       "elegido": true
+      },
+      {
+       "nombre": "María Inmaculada Lucas Baraja",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 34368,
+       "elegido": false
+      },
+      {
+       "nombre": "Ángel Calleja Gómez",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 33791,
+       "elegido": false
+      },
+      {
+       "nombre": "Eugenio Blanco Ugidos",
+       "siglas": "VOX",
+       "votos": 18189,
+       "elegido": false
+      },
+      {
+       "nombre": "María Victoria Fradejas Calleja",
+       "siglas": "VOX",
+       "votos": 17019,
+       "elegido": false
+      },
+      {
+       "nombre": "Juan Bartual Magro",
+       "siglas": "VOX",
+       "votos": 16367,
+       "elegido": false
+      },
+      {
+       "nombre": "Teresita Loreto Álvarez Pérez",
+       "siglas": "PREPAL",
+       "votos": 1741,
+       "elegido": false
+      },
+      {
+       "nombre": "José Cayetano Rodríguez De Castro",
+       "siglas": "PREPAL",
+       "votos": 1267,
+       "elegido": false
+      },
+      {
+       "nombre": "María Carmen Cuesta Benavides",
+       "siglas": "PODEMOS",
+       "votos": 1121,
+       "elegido": false
+      },
+      {
+       "nombre": "Antonio Narváez De Las Heras",
+       "siglas": "PODEMOS",
+       "votos": 738,
+       "elegido": false
+      },
+      {
+       "nombre": "María Soraya García Serna",
+       "siglas": "PODEMOS",
+       "votos": 715,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "50",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 4,
+     "censo": 729973,
+     "votantes": 587875,
+     "blanco": 13365,
+     "nulos": 10341,
+     "escrutado": 100,
+     "candidatos": [
+      {
+       "nombre": "María Elena Bondía Pinós",
+       "siglas": "PP",
+       "votos": 269974,
+       "elegido": true
+      },
+      {
+       "nombre": "Luis María Beamonte Mesa",
+       "siglas": "PP",
+       "votos": 269129,
+       "elegido": true
+      },
+      {
+       "nombre": "Miguel Dalmau Blanco",
+       "siglas": "SDP (PSOE-CHA-IU-MS)",
+       "votos": 224866,
+       "elegido": true
+      },
+      {
+       "nombre": "Ruth Pina Jiménez",
+       "siglas": "SDP (PSOE-CHA-IU-MS)",
+       "votos": 223615,
+       "elegido": true
+      },
+      {
+       "nombre": "Ramón Duce Maestro",
+       "siglas": "SDP (PSOE-CHA-IU-MS)",
+       "votos": 217031,
+       "elegido": false
+      },
+      {
+       "nombre": "José Manuel Aranda Lassa",
+       "siglas": "PP",
+       "votos": 215669,
+       "elegido": false
+      },
+      {
+       "nombre": "Germán Sanz Bordonaba",
+       "siglas": "VOX",
+       "votos": 121917,
+       "elegido": false
+      },
+      {
+       "nombre": "Andrés Pardo Granero",
+       "siglas": "PODEMOS",
+       "votos": 5164,
+       "elegido": false
+      },
+      {
+       "nombre": "María Luisa Garós Cirés",
+       "siglas": "PODEMOS",
+       "votos": 4565,
+       "elegido": false
+      },
+      {
+       "nombre": "Isabel Puyoles Hernández",
+       "siglas": "MUNDO+JUSTO",
+       "votos": 4507,
+       "elegido": false
+      },
+      {
+       "nombre": "Florencio Hidalgo García",
+       "siglas": "F.I.A.",
+       "votos": 3973,
+       "elegido": false
+      },
+      {
+       "nombre": "Miguel Tello Bernad",
+       "siglas": "PCTE",
+       "votos": 3948,
+       "elegido": false
+      },
+      {
+       "nombre": "Ana María Pérez Sánchez",
+       "siglas": "F.I.A.",
+       "votos": 3400,
+       "elegido": false
+      },
+      {
+       "nombre": "Carlos Álvarez Vega",
+       "siglas": "PODEMOS",
+       "votos": 3042,
+       "elegido": false
+      },
+      {
+       "nombre": "Fernando Benjamín Ruiz Sebastián",
+       "siglas": "F.I.A.",
+       "votos": 2338,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "51",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 2,
+     "censo": 62253,
+     "votantes": 46049,
+     "blanco": 731,
+     "nulos": 1100,
+     "escrutado": 100,
+     "candidatos": [
+      {
+       "nombre": "Cristina Díaz Moreno",
+       "siglas": "PP",
+       "votos": 20372,
+       "elegido": true
+      },
+      {
+       "nombre": "Abdelhakim Abdeselam Al-lal",
+       "siglas": "PP",
+       "votos": 19205,
+       "elegido": true
+      },
+      {
+       "nombre": "Abdel lah Abdel lah Mustafa",
+       "siglas": "SENADO DE PROGRESO",
+       "votos": 15653,
+       "elegido": false
+      },
+      {
+       "nombre": "Nesrin Haddad Ahmed",
+       "siglas": "SENADO DE PROGRESO",
+       "votos": 14983,
+       "elegido": false
+      },
+      {
+       "nombre": "Francisco José Ruiz Enríquez",
+       "siglas": "VOX",
+       "votos": 7644,
+       "elegido": false
+      },
+      {
+       "nombre": "Ana García León",
+       "siglas": "VOX",
+       "votos": 6981,
+       "elegido": false
+      },
+      {
+       "nombre": "Mariam Ahmed El asri",
+       "siglas": "PAZ,CASA Y TRABAJO",
+       "votos": 709,
+       "elegido": false
+      },
+      {
+       "nombre": "Jaume Piñol Salvatierra",
+       "siglas": "PAZ,CASA Y TRABAJO",
+       "votos": 580,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "52",
+   "circunscripciones": [
+    {
+     "isla": null,
+     "escanos": 2,
+     "censo": 57120,
+     "votantes": 39159,
+     "blanco": 555,
+     "nulos": 905,
+     "escrutado": 97.07,
+     "candidatos": [
+      {
+       "nombre": "Lucía Rubio Cruz",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 18786,
+       "elegido": true
+      },
+      {
+       "nombre": "Manuel García Alonso",
+       "siglas": "SDP (PSOE-IU-MS)",
+       "votos": 18254,
+       "elegido": true
+      },
+      {
+       "nombre": "Fernando Adolfo Gutiérrez Díaz de Otazu",
+       "siglas": "PP",
+       "votos": 15397,
+       "elegido": false
+      },
+      {
+       "nombre": "Isabel María Moreno Mohamed",
+       "siglas": "PP",
+       "votos": 14624,
+       "elegido": false
+      },
+      {
+       "nombre": "Sendy Nanwani Ramchand Ghanshandas",
+       "siglas": "VOX",
+       "votos": 3300,
+       "elegido": false
+      },
+      {
+       "nombre": "Emilio Buendía Pérez",
+       "siglas": "VOX",
+       "votos": 3122,
+       "elegido": false
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

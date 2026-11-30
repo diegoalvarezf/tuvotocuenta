@@ -2,6 +2,7 @@
 import candidaturas2026 from '../../data/candidaturas-2026.json';
 import senado2026 from '../../data/senado-2026.json';
 import senado2023 from '../../data/senado-2023.json';
+import senadoRes2026 from '../../data/senado-resultados-2026.json';
 import Base from '../../layouts/Base.astro';
 import Escanos from '../../components/Escanos.astro';
 import Fuente from '../../components/Fuente.astro';
@@ -57,12 +58,29 @@ const senado = senado2026.provincias.find((x) => x.id === p.id)?.circunscripcion
 const senadores = (k: number) => (k === 1 ? 'un senador' : `${k} senadores`);
 const nombres = (k: number) => (k === 1 ? 'un nombre' : `hasta ${k} nombres`);
 // Senado 2023: elegidos, reparto por candidatura y diferencia entre el último elegido y el primero que se quedó fuera
-const senado23 = (senado2023.provincias.find((x) => x.id === p.id)?.circunscripciones ?? []).map((c) => {
+type CircSenado = { isla: string | null; escanos: number; candidatos: { nombre: string; siglas: string; votos: number; elegido: boolean }[] };
+const resumir = (circs: CircSenado[]) => circs.map((c) => {
   const elegidos = c.candidatos.filter((x) => x.elegido);
   const fuera = c.candidatos.filter((x) => !x.elegido);
   const reparto = [...elegidos.reduce((m, x) => m.set(x.siglas, (m.get(x.siglas) ?? 0) + 1), new Map<string, number>())];
   return { ...c, elegidos, siguientes: fuera.slice(0, 2), resto: fuera.slice(2), reparto, margen: fuera.length ? elegidos.at(-1)!.votos - fuera[0].votos : null };
 });
+const senado23 = resumir(senado2023.provincias.find((x) => x.id === p.id)?.circunscripciones ?? []);
+// Senado 2026: resultado del 29 de noviembre, si ya está cargado, con el porcentaje escrutado de la provincia o de sus islas
+const circs26 = senadoRes2026.provincias.find((x) => x.id === p.id)?.circunscripciones ?? [];
+const escrutados26 = circs26.map((c) => c.escrutado);
+const fmtPct = (x: number) => x.toLocaleString('es-ES');
+const estadoSenado26 = !senadoRes2026.provisional
+  ? 'Resultado definitivo'
+  : escrutados26.length === 0
+    ? ''
+    : Math.min(...escrutados26) === Math.max(...escrutados26)
+      ? `Provisional · escrutado el ${fmtPct(escrutados26[0])} %`
+      : `Provisional · escrutado entre el ${fmtPct(Math.min(...escrutados26))} % y el ${fmtPct(Math.max(...escrutados26))} %, según la isla`;
+const bloquesSenado = [
+  { anio: 2026, id: 'senado-2026', titulo: 'Resultado del 29 de noviembre', estado: estadoSenado26, circs: resumir(circs26) },
+  { anio: 2023, id: 'senado-2023', titulo: 'Así votó en 2023', estado: '', circs: senado23 },
+].filter((b) => b.circs.length > 0);
 ---
 
 <Base imagen={`/og/${p.slug}.png`} title={r26 ? `${p.nombre}: resultado del 29 de noviembre · tuvotocuenta` : `${p.nombre} el 29 de noviembre: diputados y candidaturas · tuvotocuenta`} description={r26 ? `${p.nombre} eligió ${p.escanos2026} ${palabra(p.escanos2026)} el 29 de noviembre. El resultado, quién se presentó y la comparación con 2023.` : `${p.nombre} elige ${p.escanos2026} ${palabra(p.escanos2026)} el 29 de noviembre. Cómo se repartieron en 2023 y cuántos votos cuesta un escaño.`}>
@@ -70,7 +88,7 @@ const senado23 = (senado2023.provincias.find((x) => x.id === p.id)?.circunscripc
   <h1>{p.nombre}</h1>
   <dl class="cifras-cabecera">
     <div><dt class="cifra">{p.escanos2026}</dt><dd>{palabra(p.escanos2026)} {r26 ? 'elegidos' : 'elige'} el 29 de noviembre{diferencia !== 0 && `, ${Math.abs(diferencia)} ${diferencia > 0 ? 'más' : 'menos'} que en 2023`}</dd></div>
-    {presentadas && <div><dt class="cifra">{presentadas.candidaturas.length}</dt><dd>candidaturas se presentan</dd></div>}
+    {presentadas && <div><dt class="cifra">{presentadas.candidaturas.length}</dt><dd>{r26 ? 'candidaturas se presentaron' : 'candidaturas se presentan'}</dd></div>}
     <div><dt class="cifra">{n(Math.round(p.votosValidos / p.escanos2023))}</dt><dd>votos costó un escaño en 2023</dd></div>
   </dl>
   <Fuente de={presentadas ? ['convocatoria2026', 'candidaturas2026', 'resultados2023'] : ['convocatoria2026', 'resultados2023']} calculo />
@@ -84,7 +102,7 @@ const senado23 = (senado2023.provincias.find((x) => x.id === p.id)?.circunscripc
   <div class="acciones" data-provincia-actual data-slug={p.slug} data-nombre={p.nombre}>
     <nav class="saltos" aria-label="Ir a una sección">
       {r26 && <a href="#resultado">Resultado</a>}
-      {presentadas && <a href="#quien">Quién se presenta</a>}
+      {presentadas && <a href="#quien">{r26 ? 'Quién se presentó' : 'Quién se presenta'}</a>}
       {senado.length > 0 && <a href="#senado">Senado</a>}
       <a href="#reparto-2023">2023</a>
       <a href="#simular">Simular</a>
@@ -194,10 +212,11 @@ const senado23 = (senado2023.provincias.find((x) => x.id === p.id)?.circunscripc
       </p>
       <Fuente de={['candidaturas2026', 'loreg']} detalle="titulares en el orden del BOE; arts. 165 y 166 de la ley electoral" />
 
-      {senado23.length > 0 && (
-        <div class="senado-2023" id="senado-2023">
-          <h3 class="h-2023">Así votó en 2023</h3>
-          {senado23.map((c) => {
+      {bloquesSenado.map((b) => (
+        <div class="senado-2023" id={b.id}>
+          <h3 class="h-2023">{b.titulo}</h3>
+          {b.estado && <p class="estado suave">{b.estado}</p>}
+          {b.circs.map((c) => {
             const bloque = (
             <>
               <p class="reparto-2023">
@@ -239,9 +258,11 @@ const senado23 = (senado2023.provincias.find((x) => x.id === p.id)?.circunscripc
               <div class="circ-2023">{bloque}</div>
             );
           })}
-          <Fuente de="resultadosSenado2023" calculo />
+          {b.anio === 2026
+            ? <span class="fuente-26">Fuente: <a href={senadoRes2026.fuente.url} target="_blank" rel="noopener">{senadoRes2026.fuente.nombre}</a></span>
+            : <Fuente de="resultadosSenado2023" calculo />}
         </div>
-      )}
+      ))}
     </section>
   )}
 
