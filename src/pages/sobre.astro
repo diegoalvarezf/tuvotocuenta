@@ -62,7 +62,18 @@ const REPO = 'https://github.com/diegoalvarezf/tuvotocuenta';
   </p>
 
   <h2>Correcciones</h2>
-  <p class="suave">Todavía no hay ninguna corrección publicada.</p>
+  <ul class="correcciones">
+    <li>
+      <p>
+        <strong><time datetime="2026-11-30">30 de noviembre de 2026</time>. Candidaturas al Senado en La Rioja y Tarragona.</strong>
+        Desde el 25 de noviembre no habíamos aplicado al Senado la corrección de errores que el BOE publicó el 7 de noviembre. En
+        <a href="/tu-voto/la-rioja#senado">La Rioja</a> figuraba como candidata del PCTE Lucía Antoñanzas Gil, que es suplente; el
+        candidato es Alejandro García Cáncer. En <a href="/tu-voto/tarragona#senado">Tarragona</a>, Vox y el PCTC aparecían con el
+        orden intercambiado. Lo detectamos al comparar las candidaturas con el resultado del Ministerio del Interior.
+      </p>
+      <Fuente de="candidaturas2026correccion" />
+    </li>
+  </ul>
 
 </Base>
 
@@ -73,4 +84,8 @@ const REPO = 'https://github.com/diegoalvarezf/tuvotocuenta';
   .lista li { margin-bottom: 10px; }
   .etapas { padding-left: 20px; margin: 0; }
   .etapas li { margin-bottom: 12px; }
+  .correcciones { list-style: none; padding: 0; margin: 0; }
+  .correcciones li { padding: 14px 0; border-top: 1px solid var(--linea); }
+  .correcciones p { margin: 0 0 6px; }
+  .correcciones strong { font-weight: 600; }
 </style>
