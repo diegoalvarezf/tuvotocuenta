@@ -50,7 +50,7 @@ async function guardar(arbol, ruta) {
 }
 
 mkdirSync('public/og', { recursive: true });
-await guardar(plantilla('Antes de votar,', 'compara.', 'Elecciones generales · 29 de noviembre'), 'public/og/general.png');
+await guardar(plantilla('Después de votar,', 'comprueba.', 'Elecciones generales · 29 de noviembre'), 'public/og/general.png');
 
 for (const p of resultados) {
   const e = escanos2026.find((x) => x.id === p.id);
