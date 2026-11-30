@@ -1,184 +1,191 @@
 {
-  "escrutado": 99.09,
+  "escrutado": 99.99,
   "provisional": true,
-  "actualizado": "2026-11-29T23:00:37.356Z",
+  "actualizado": "2026-11-30T08:48:41.935Z",
   "fuente": {
     "nombre": "Ministerio del Interior, resultados provisionales",
     "url": "https://resultados.29neleccionesgenerales.es"
   },
   "total": {
-    "censo": 35958456,
-    "votantes": 28344345,
-    "blanco": 356671,
-    "nulos": 300505,
-    "votosValidos": 28043840,
+    "censo": 35958965,
+    "votantes": 28593848,
+    "blanco": 359232,
+    "nulos": 303309,
+    "votosValidos": 28290539,
     "candidaturas": [
       {
         "siglas": "PP",
         "nombre": "PARTIDO POPULAR",
         "grupo": "7",
-        "votos": 9126222,
+        "votos": 9203551,
         "escanos": 132
       },
       {
         "siglas": "PSOE",
         "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
         "grupo": "1",
-        "votos": 8096531,
+        "votos": 8168941,
         "escanos": 116
       },
       {
         "siglas": "VOX",
         "nombre": "VOX",
         "grupo": "6",
-        "votos": 4511325,
+        "votos": 4555225,
         "escanos": 52
       },
       {
         "siglas": "ERC",
         "nombre": "ESQUERRA REPUBLICANA DE CATALUNYA",
         "grupo": "43",
-        "votos": 843957,
+        "votos": 849520,
         "escanos": 11
       },
       {
         "siglas": "FA",
         "nombre": "FRENTE AMPLIO",
         "grupo": "13",
-        "votos": 1426707,
+        "votos": 1434767,
         "escanos": 10
       },
       {
         "siglas": "EH BILDU",
         "nombre": "EUSKAL HERRIA BILDU",
         "grupo": "133",
-        "votos": 513837,
+        "votos": 514281,
         "escanos": 7
       },
       {
         "siglas": "JxCat",
         "nombre": "JUNTS PER CATALUNYA",
         "grupo": "42",
-        "votos": 426872,
+        "votos": 428895,
         "escanos": 5
       },
       {
         "siglas": "ADELANTE ANDALUCÍA",
         "nombre": "ADELANTE ANDALUCÍA",
         "grupo": "4",
-        "votos": 535998,
+        "votos": 541427,
         "escanos": 4
       },
       {
         "siglas": "COMPROMIS-EUPV-PODEM-ERPV",
         "nombre": "COMPROMÍS: FRONT VALENCIÀ",
         "grupo": "77",
-        "votos": 393861,
+        "votos": 395727,
         "escanos": 3
       },
       {
         "siglas": "BNG",
         "nombre": "BLOQUE NACIONALISTA GALEGO",
         "grupo": "109",
-        "votos": 284733,
+        "votos": 287072,
         "escanos": 3
       },
       {
         "siglas": "EAJ-PNV",
         "nombre": "EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO",
         "grupo": "70",
-        "votos": 256972,
+        "votos": 257067,
         "escanos": 3
       },
       {
         "siglas": "CCa-1ºCAN",
         "nombre": "COALICIÓN CANARIA-MUNICIPALISTAS PRIMERO CANARIAS",
         "grupo": "28",
-        "votos": 119774,
+        "votos": 129066,
         "escanos": 2
       },
       {
         "siglas": "UPN-PP",
         "nombre": "UNIÓN DEL PUEBLO NAVARRO EN COALICIÓN CON EL PARTIDO POPULAR",
         "grupo": "67",
-        "votos": 117882,
+        "votos": 118540,
         "escanos": 2
       },
       {
         "siglas": "SALF",
         "nombre": "SE ACABÓ LA FIESTA",
         "grupo": "3",
-        "votos": 457148,
+        "votos": 462618,
         "escanos": 0
       },
       {
         "siglas": "PODEMOS",
         "nombre": "PODEMOS",
         "grupo": "12",
-        "votos": 91444,
+        "votos": 91891,
         "escanos": 0
       },
       {
         "siglas": "FO",
         "nombre": "FRENTE OBRERO",
         "grupo": "2",
-        "votos": 88929,
+        "votos": 89676,
         "escanos": 0
       },
       {
         "siglas": "PACMA",
         "nombre": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
         "grupo": "5",
-        "votos": 82872,
+        "votos": 83764,
         "escanos": 0
       },
       {
         "siglas": "NC-BC, PODEMOS, IU, SUMAR",
         "nombre": "UNIDAD DEL PUEBLO CANARIO UPC",
         "grupo": "30",
-        "votos": 72023,
+        "votos": 77357,
         "escanos": 0
       },
       {
         "siglas": "ALHORA",
         "nombre": "ALHORA",
         "grupo": "48",
-        "votos": 53877,
+        "votos": 54128,
         "escanos": 0
       },
       {
         "siglas": "D21",
         "nombre": "DEMOCRACIA PARA EL SIGLO 21",
         "grupo": "47",
-        "votos": 52913,
+        "votos": 53262,
         "escanos": 0
       },
       {
         "siglas": "PCTE",
         "nombre": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA",
         "grupo": "11",
-        "votos": 31508,
+        "votos": 31586,
         "escanos": 0
       },
       {
         "siglas": "MUNDO+JUSTO",
         "nombre": "POR UN MUNDO MAS JUSTO",
         "grupo": "9",
-        "votos": 21278,
+        "votos": 21420,
         "escanos": 0
       },
       {
         "siglas": "ESCAÑOS EN BLANCO",
         "nombre": "ESCAÑOS EN BLANCO PARA DEJAR ESCAÑOS VACÍOS",
         "grupo": "10",
-        "votos": 14148,
+        "votos": 14097,
         "escanos": 0
       },
       {
         "siglas": "FE de las JONS",
         "nombre": "FALANGE ESPAÑOLA DE LAS JONS",
         "grupo": "102",
-        "votos": 7821,
+        "votos": 7853,
+        "escanos": 0
+      },
+      {
+        "siglas": "D.R.G",
+        "nombre": "PARTIDO DRAGO CANARIAS",
+        "grupo": "27",
+        "votos": 7298,
         "escanos": 0
       },
       {
@@ -189,31 +196,24 @@
         "escanos": 0
       },
       {
-        "siglas": "D.R.G",
-        "nombre": "PARTIDO DRAGO CANARIAS",
-        "grupo": "27",
-        "votos": 6715,
-        "escanos": 0
-      },
-      {
         "siglas": "IE",
         "nombre": "IUSTITIA EUROPA",
         "grupo": "61",
-        "votos": 6654,
+        "votos": 6686,
         "escanos": 0
       },
       {
         "siglas": "GBAI",
         "nombre": "GEROA BAI",
         "grupo": "66",
-        "votos": 6083,
+        "votos": 6090,
         "escanos": 0
       },
       {
         "siglas": "NEX",
         "nombre": "NUEVO EXTREMEÑISMO - ADELANTE EXTREMADURA",
         "grupo": "51",
-        "votos": 4641,
+        "votos": 4646,
         "escanos": 0
       },
       {
@@ -227,56 +227,56 @@
         "siglas": "PREPAL",
         "nombre": "PARTIDO REGIONALISTA DEL PAIS LEONES",
         "grupo": "38",
-        "votos": 3072,
+        "votos": 3102,
         "escanos": 0
       },
       {
         "siglas": "VLC",
         "nombre": "VALENCIA UNIDA",
         "grupo": "78",
-        "votos": 2935,
+        "votos": 2953,
         "escanos": 0
       },
       {
         "siglas": "PARTIDO AUTÓNOMOS",
         "nombre": "PARTIDO AUTÓNOMOS",
         "grupo": "34",
-        "votos": 2608,
+        "votos": 2655,
         "escanos": 0
       },
       {
         "siglas": "PH",
         "nombre": "PARTIDO HUMANISTA",
         "grupo": "60",
-        "votos": 2293,
+        "votos": 2307,
         "escanos": 0
       },
       {
         "siglas": "AGENDA VALENCIANA",
         "nombre": "AGENDA VALENCIANA",
         "grupo": "81",
-        "votos": 2204,
+        "votos": 2214,
         "escanos": 0
       },
       {
         "siglas": "LIB",
         "nombre": "LIBERACIÓN CANARIA",
         "grupo": "26",
-        "votos": 1854,
+        "votos": 2045,
         "escanos": 0
       },
       {
         "siglas": "3e",
         "nombre": "TERCERA EDAD EN ACCIÓN",
         "grupo": "75",
-        "votos": 1633,
+        "votos": 1648,
         "escanos": 0
       },
       {
         "siglas": "29",
         "nombre": "ALTERNATIVA MALAGUEÑA",
         "grupo": "17",
-        "votos": 1493,
+        "votos": 1501,
         "escanos": 0
       },
       {
@@ -290,49 +290,49 @@
         "siglas": "PCPC",
         "nombre": "PARTIDO COMUNISTA DEL PUEBLO CANARIO",
         "grupo": "32",
-        "votos": 903,
+        "votos": 963,
         "escanos": 0
       },
       {
         "siglas": "P. ALANTRE",
         "nombre": "PROYECTO ALANTRE",
         "grupo": "37",
-        "votos": 722,
+        "votos": 728,
         "escanos": 0
       },
       {
         "siglas": "RRB",
         "nombre": "RENACER RENAIXER",
         "grupo": "80",
-        "votos": 631,
+        "votos": 634,
         "escanos": 0
       },
       {
         "siglas": "PANCAL-URCI",
         "nombre": "PARTIDO NACIONALISTA DE CASTILLA Y LEÓN - UNION REFORMISTA CIUDADANA",
         "grupo": "40",
-        "votos": 495,
+        "votos": 497,
         "escanos": 0
       },
       {
         "siglas": "EGUZKILORE",
         "nombre": "EGUZKILORE",
         "grupo": "65",
-        "votos": 411,
+        "votos": 412,
         "escanos": 0
       },
       {
         "siglas": "PUEDE",
         "nombre": "PARTIDO UNIONISTA ESTADO DE ESPAÑA",
         "grupo": "22",
-        "votos": 333,
+        "votos": 338,
         "escanos": 0
       },
       {
         "siglas": "CNV",
         "nombre": "CONVERGENTS",
         "grupo": "50",
-        "votos": 254,
+        "votos": 256,
         "escanos": 0
       },
       {
@@ -357,72 +357,72 @@
       "nombre": "A Coruña",
       "escanos": 8,
       "censo": 928107,
-      "votantes": 734499,
-      "blanco": 9695,
-      "nulos": 6958,
-      "votosValidos": 727541,
+      "votantes": 740016,
+      "blanco": 9758,
+      "nulos": 7007,
+      "votosValidos": 733009,
       "candidaturas": [
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
           "grupo": "7",
-          "votos": 302601,
+          "votos": 304829,
           "escanos": 4
         },
         {
           "siglas": "PSdeG-PSOE",
           "nombre": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
           "grupo": "1",
-          "votos": 199964,
+          "votos": 201429,
           "escanos": 2
         },
         {
           "siglas": "B.N.G.",
           "nombre": "BLOQUE NACIONALISTA GALEGO",
           "grupo": "109",
-          "votos": 134254,
+          "votos": 135365,
           "escanos": 2
         },
         {
           "siglas": "VOX",
           "nombre": "VOX",
           "grupo": "6",
-          "votos": 59340,
+          "votos": 59774,
           "escanos": 0
         },
         {
           "siglas": "FRENTE AMPLIO-FRONTE AMPLA",
           "nombre": "FRENTE AMPLIO-FRONTE AMPLA",
           "grupo": "13",
-          "votos": 12394,
+          "votos": 12507,
           "escanos": 0
         },
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
           "grupo": "3",
-          "votos": 5715,
+          "votos": 5735,
           "escanos": 0
         },
         {
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
           "grupo": "12",
-          "votos": 1636,
+          "votos": 1651,
           "escanos": 0
         },
         {
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
           "grupo": "2",
-          "votos": 1439,
+          "votos": 1451,
           "escanos": 0
         },
         {
           "siglas": "PCTG",
           "nombre": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
           "grupo": "11",
-          "votos": 503,
+          "votos": 510,
           "escanos": 0
         }
       ]
@@ -432,72 +432,72 @@
       "nombre": "Alacant/Alicante",
       "escanos": 12,
       "censo": 1303600,
-      "votantes": 1035745,
-      "blanco": 12489,
-      "nulos": 11381,
-      "votosValidos": 1024364,
+      "votantes": 1037170,
+      "blanco": 12501,
+      "nulos": 11396,
+      "votosValidos": 1025774,
       "candidaturas": [
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
           "grupo": "7",
-          "votos": 372306,
+          "votos": 372744,
           "escanos": 5
         },
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
           "grupo": "1",
-          "votos": 283366,
+          "votos": 283722,
           "escanos": 3
         },
         {
           "siglas": "VOX",
           "nombre": "VOX",
           "grupo": "6",
-          "votos": 215204,
+          "votos": 215610,
           "escanos": 3
         },
         {
           "siglas": "COMPROMIS-EUPV-PODEM-ERPV",
           "nombre": "COMPROMÍS: FRONT VALENCIÀ",
           "grupo": "77",
-          "votos": 101483,
+          "votos": 101615,
           "escanos": 1
         },
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
           "grupo": "3",
-          "votos": 23371,
+          "votos": 23405,
           "escanos": 0
         },
         {
           "siglas": "PACMA",
           "nombre": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
           "grupo": "5",
-          "votos": 6769,
+          "votos": 6782,
           "escanos": 0
         },
         {
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
           "grupo": "2",
-          "votos": 6119,
+          "votos": 6133,
           "escanos": 0
         },
         {
           "siglas": "PCTE",
           "nombre": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA",
           "grupo": "11",
-          "votos": 1723,
+          "votos": 1726,
           "escanos": 0
         },
         {
           "siglas": "PARTIDO AUTÓNOMOS",
           "nombre": "PARTIDO AUTÓNOMOS",
           "grupo": "34",
-          "votos": 1534,
+          "votos": 1536,
           "escanos": 0
         }
       ]
@@ -582,87 +582,87 @@
       "id": "04",
       "nombre": "Almería",
       "escanos": 6,
-      "censo": 487816,
-      "votantes": 377169,
-      "blanco": 3137,
-      "nulos": 2770,
-      "votosValidos": 374399,
+      "censo": 487818,
+      "votantes": 379787,
+      "blanco": 3158,
+      "nulos": 2795,
+      "votosValidos": 376992,
       "candidaturas": [
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
           "grupo": "7",
-          "votos": 146153,
+          "votos": 146997,
           "escanos": 2
         },
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
           "grupo": "1",
-          "votos": 103015,
+          "votos": 103836,
           "escanos": 2
         },
         {
           "siglas": "VOX",
           "nombre": "VOX",
           "grupo": "6",
-          "votos": 97610,
+          "votos": 98326,
           "escanos": 2
         },
         {
           "siglas": "ADELANTE ANDALUCÍA",
           "nombre": "ADELANTE ANDALUCÍA",
           "grupo": "4",
-          "votos": 7961,
+          "votos": 8007,
           "escanos": 0
         },
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
           "grupo": "3",
-          "votos": 7842,
+          "votos": 7914,
           "escanos": 0
         },
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
           "grupo": "13",
-          "votos": 5086,
+          "votos": 5128,
           "escanos": 0
         },
         {
           "siglas": "PACMA",
           "nombre": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
           "grupo": "5",
-          "votos": 1103,
-          "escanos": 0
-        },
-        {
-          "siglas": "ESCAÑOS EN BLANCO",
-          "nombre": "ESCAÑOS EN BLANCO PARA DEJAR ESCAÑOS VACÍOS",
-          "grupo": "10",
-          "votos": 736,
+          "votos": 1111,
           "escanos": 0
         },
         {
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
           "grupo": "12",
-          "votos": 736,
+          "votos": 747,
+          "escanos": 0
+        },
+        {
+          "siglas": "ESCAÑOS EN BLANCO",
+          "nombre": "ESCAÑOS EN BLANCO PARA DEJAR ESCAÑOS VACÍOS",
+          "grupo": "10",
+          "votos": 744,
           "escanos": 0
         },
         {
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
           "grupo": "2",
-          "votos": 527,
+          "votos": 529,
           "escanos": 0
         },
         {
           "siglas": "MUNDO+JUSTO",
           "nombre": "POR UN MUNDO MAS JUSTO",
           "grupo": "9",
-          "votos": 260,
+          "votos": 262,
           "escanos": 0,
           "siglas2023": "PUM+J"
         },
@@ -680,23 +680,23 @@
       "nombre": "Araba/Álava",
       "escanos": 4,
       "censo": 256972,
-      "votantes": 204959,
-      "blanco": 1775,
-      "nulos": 1673,
-      "votosValidos": 203286,
+      "votantes": 205528,
+      "blanco": 1777,
+      "nulos": 1676,
+      "votosValidos": 203852,
       "candidaturas": [
         {
           "siglas": "PSE-EE (PSOE)",
           "nombre": "PARTIDO SOCIALISTA DE EUSKADI-EUSKADIKO EZKERRA (PSOE)",
           "grupo": "1",
-          "votos": 59856,
+          "votos": 59970,
           "escanos": 2
         },
         {
           "siglas": "EH BILDU",
           "nombre": "EUSKAL HERRIA BILDU",
           "grupo": "133",
-          "votos": 53925,
+          "votos": 54179,
           "escanos": 1,
           "siglas2023": "EH Bildu"
         },
@@ -704,42 +704,42 @@
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
           "grupo": "7",
-          "votos": 40682,
+          "votos": 40739,
           "escanos": 1
         },
         {
           "siglas": "EAJ-PNV",
           "nombre": "EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO",
           "grupo": "70",
-          "votos": 26631,
+          "votos": 26726,
           "escanos": 0
         },
         {
           "siglas": "VOX",
           "nombre": "VOX",
           "grupo": "6",
-          "votos": 10602,
+          "votos": 10632,
           "escanos": 0
         },
         {
           "siglas": "FRENTE AMPLIO-FRONTE ZABALA",
           "nombre": "FRENTE AMPLIO-FRONTE ZABALA",
           "grupo": "13",
-          "votos": 5053,
+          "votos": 5062,
           "escanos": 0
         },
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
           "grupo": "3",
-          "votos": 1482,
+          "votos": 1484,
           "escanos": 0
         },
         {
           "siglas": "ESCAÑOS EN BLANCO",
           "nombre": "ESCAÑOS EN BLANCO PARA DEJAR ESCAÑOS VACÍOS",
           "grupo": "10",
-          "votos": 809,
+          "votos": 810,
           "escanos": 0
         },
         {
@@ -753,14 +753,14 @@
           "siglas": "PACMA",
           "nombre": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
           "grupo": "5",
-          "votos": 657,
+          "votos": 658,
           "escanos": 0
         },
         {
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
           "grupo": "2",
-          "votos": 523,
+          "votos": 524,
           "escanos": 0
         },
         {
@@ -791,80 +791,80 @@
       "id": "33",
       "nombre": "Asturias",
       "escanos": 7,
-      "censo": 835415,
-      "votantes": 656032,
-      "blanco": 10804,
-      "nulos": 7026,
-      "votosValidos": 649006,
+      "censo": 835417,
+      "votantes": 659247,
+      "blanco": 10844,
+      "nulos": 7066,
+      "votosValidos": 652181,
       "candidaturas": [
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
           "grupo": "7",
-          "votos": 219858,
+          "votos": 220870,
           "escanos": 3
         },
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
           "grupo": "1",
-          "votos": 213757,
+          "votos": 214851,
           "escanos": 3
         },
         {
           "siglas": "VOX",
           "nombre": "VOX",
           "grupo": "6",
-          "votos": 115278,
+          "votos": 115804,
           "escanos": 1
         },
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIU POR ASTURIES",
           "grupo": "13",
-          "votos": 71080,
+          "votos": 71496,
           "escanos": 0
         },
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
           "grupo": "3",
-          "votos": 6182,
+          "votos": 6208,
           "escanos": 0
         },
         {
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
           "grupo": "12",
-          "votos": 3915,
+          "votos": 3931,
           "escanos": 0
         },
         {
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
           "grupo": "2",
-          "votos": 2633,
+          "votos": 2647,
           "escanos": 0
         },
         {
           "siglas": "PACMA",
           "nombre": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
           "grupo": "5",
-          "votos": 2619,
+          "votos": 2630,
           "escanos": 0
         },
         {
           "siglas": "PCTE",
           "nombre": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA",
           "grupo": "11",
-          "votos": 1409,
+          "votos": 1417,
           "escanos": 0
         },
         {
           "siglas": "MUNDO+JUSTO",
           "nombre": "POR UN MUNDO MAS JUSTO",
           "grupo": "9",
-          "votos": 1138,
+          "votos": 1145,
           "escanos": 0,
           "siglas2023": "PUM+J"
         },
@@ -872,7 +872,7 @@
           "siglas": "PUEDE",
           "nombre": "PARTIDO UNIONISTA ESTADO DE ESPAÑA",
           "grupo": "22",
-          "votos": 333,
+          "votos": 338,
           "escanos": 0
         }
       ]
@@ -965,72 +965,72 @@
       "nombre": "Badajoz",
       "escanos": 5,
       "censo": 538978,
-      "votantes": 429050,
-      "blanco": 5887,
-      "nulos": 8084,
-      "votosValidos": 420966,
+      "votantes": 430052,
+      "blanco": 5894,
+      "nulos": 8109,
+      "votosValidos": 421943,
       "candidaturas": [
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
           "grupo": "7",
-          "votos": 164379,
+          "votos": 164729,
           "escanos": 2
         },
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
           "grupo": "1",
-          "votos": 158458,
+          "votos": 158903,
           "escanos": 2
         },
         {
           "siglas": "VOX",
           "nombre": "VOX",
           "grupo": "6",
-          "votos": 70721,
+          "votos": 70863,
           "escanos": 1
         },
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
           "grupo": "13",
-          "votos": 9460,
+          "votos": 9473,
           "escanos": 0
         },
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
           "grupo": "3",
-          "votos": 6152,
+          "votos": 6159,
           "escanos": 0
         },
         {
           "siglas": "NEX",
           "nombre": "NUEVO EXTREMEÑISMO - ADELANTE EXTREMADURA",
           "grupo": "51",
-          "votos": 2631,
+          "votos": 2636,
           "escanos": 0
         },
         {
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
           "grupo": "12",
-          "votos": 1665,
+          "votos": 1671,
           "escanos": 0
         },
         {
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
           "grupo": "2",
-          "votos": 871,
+          "votos": 872,
           "escanos": 0
         },
         {
           "siglas": "MUNDO+JUSTO",
           "nombre": "POR UN MUNDO MAS JUSTO",
           "grupo": "9",
-          "votos": 742,
+          "votos": 743,
           "escanos": 0,
           "siglas2023": "PUM+J"
         }
@@ -1040,52 +1040,52 @@
       "id": "08",
       "nombre": "Barcelona",
       "escanos": 32,
-      "censo": 4133309,
-      "votantes": 3213219,
-      "blanco": 38883,
-      "nulos": 27031,
-      "votosValidos": 3186188,
+      "censo": 4133310,
+      "votantes": 3234356,
+      "blanco": 39085,
+      "nulos": 27209,
+      "votosValidos": 3207147,
       "candidaturas": [
         {
           "siglas": "PSC",
           "nombre": "PARTIT DELS SOCIALISTES DE CATALUNYA (PSC-PSOE)",
           "grupo": "1",
-          "votos": 945047,
+          "votos": 951757,
           "escanos": 10
         },
         {
           "siglas": "ERC",
           "nombre": "ESQUERRA REPUBLICANA DE CATALUNYA",
           "grupo": "43",
-          "votos": 617024,
+          "votos": 621012,
           "escanos": 7
         },
         {
           "siglas": "PP",
           "nombre": "PARTIT POPULAR / PARTIDO POPULAR",
           "grupo": "7",
-          "votos": 547158,
+          "votos": 550894,
           "escanos": 6
         },
         {
           "siglas": "VOX",
           "nombre": "VOX",
           "grupo": "6",
-          "votos": 325443,
+          "votos": 328180,
           "escanos": 3
         },
         {
           "siglas": "COMUNS-FRONT AMPLI",
           "nombre": "COMUNS-FRONT AMPLI",
           "grupo": "13",
-          "votos": 311015,
+          "votos": 312642,
           "escanos": 3
         },
         {
           "siglas": "JxCat",
           "nombre": "JUNTS PER CATALUNYA",
           "grupo": "42",
-          "votos": 281113,
+          "votos": 282308,
           "escanos": 3,
           "siglas2023": "JxCAT - JUNTS"
         },
@@ -1093,35 +1093,35 @@
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
           "grupo": "3",
-          "votos": 52954,
+          "votos": 53423,
           "escanos": 0
         },
         {
           "siglas": "ALHORA",
           "nombre": "ALHORA",
           "grupo": "48",
-          "votos": 40823,
+          "votos": 40980,
           "escanos": 0
         },
         {
           "siglas": "D21",
           "nombre": "DEMOCRACIA PARA EL SIGLO 21",
           "grupo": "47",
-          "votos": 11299,
+          "votos": 11384,
           "escanos": 0
         },
         {
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
           "grupo": "2",
-          "votos": 10757,
+          "votos": 10839,
           "escanos": 0
         },
         {
           "siglas": "PCTC",
           "nombre": "PARTIT COMUNISTA DELS TREBALLADORS DE CATALUNYA",
           "grupo": "11",
-          "votos": 4672,
+          "votos": 4643,
           "escanos": 0
         }
       ]
@@ -1221,58 +1221,58 @@
       "nombre": "Burgos",
       "escanos": 4,
       "censo": 278688,
-      "votantes": 222899,
-      "blanco": 4143,
-      "nulos": 2903,
-      "votosValidos": 219996,
+      "votantes": 223891,
+      "blanco": 4155,
+      "nulos": 2930,
+      "votosValidos": 220961,
       "candidaturas": [
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
           "grupo": "7",
-          "votos": 88453,
+          "votos": 88831,
           "escanos": 2
         },
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
           "grupo": "1",
-          "votos": 77009,
+          "votos": 77382,
           "escanos": 2
         },
         {
           "siglas": "VOX",
           "nombre": "VOX",
           "grupo": "6",
-          "votos": 37676,
+          "votos": 37819,
           "escanos": 0
         },
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
           "grupo": "13",
-          "votos": 6561,
+          "votos": 6593,
           "escanos": 0
         },
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
           "grupo": "3",
-          "votos": 2771,
+          "votos": 2781,
           "escanos": 0
         },
         {
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
           "grupo": "2",
-          "votos": 991,
+          "votos": 992,
           "escanos": 0
         },
         {
           "siglas": "MUNDO+JUSTO",
           "nombre": "POR UN MUNDO MAS JUSTO",
           "grupo": "9",
-          "votos": 959,
+          "votos": 965,
           "escanos": 0,
           "siglas2023": "PUM+J"
         },
@@ -1280,14 +1280,14 @@
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
           "grupo": "12",
-          "votos": 941,
+          "votos": 945,
           "escanos": 0
         },
         {
           "siglas": "PCTE",
           "nombre": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA",
           "grupo": "11",
-          "votos": 492,
+          "votos": 498,
           "escanos": 0
         }
       ]
@@ -1297,10 +1297,10 @@
       "nombre": "Cáceres",
       "escanos": 4,
       "censo": 321086,
-      "votantes": 255840,
-      "blanco": 3321,
-      "nulos": 4578,
-      "votosValidos": 251262,
+      "votantes": 255837,
+      "blanco": 3320,
+      "nulos": 4576,
+      "votosValidos": 251261,
       "candidaturas": [
         {
           "siglas": "PSOE",
@@ -1371,80 +1371,80 @@
       "id": "11",
       "nombre": "Cádiz",
       "escanos": 8,
-      "censo": 1007118,
-      "votantes": 751203,
-      "blanco": 8773,
-      "nulos": 6946,
-      "votosValidos": 744257,
+      "censo": 1007119,
+      "votantes": 763646,
+      "blanco": 8902,
+      "nulos": 7042,
+      "votosValidos": 756604,
       "candidaturas": [
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
           "grupo": "7",
-          "votos": 237791,
+          "votos": 241889,
           "escanos": 3
         },
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
           "grupo": "1",
-          "votos": 192063,
+          "votos": 195205,
           "escanos": 2
         },
         {
           "siglas": "VOX",
           "nombre": "VOX",
           "grupo": "6",
-          "votos": 147362,
+          "votos": 149781,
           "escanos": 2
         },
         {
           "siglas": "ADELANTE ANDALUCÍA",
           "nombre": "ADELANTE ANDALUCÍA",
           "grupo": "4",
-          "votos": 115360,
+          "votos": 117288,
           "escanos": 1
         },
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
           "grupo": "3",
-          "votos": 20937,
+          "votos": 21244,
           "escanos": 0
         },
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO ANDALUZ",
           "grupo": "13",
-          "votos": 14600,
+          "votos": 14768,
           "escanos": 0
         },
         {
           "siglas": "PACMA",
           "nombre": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
           "grupo": "5",
-          "votos": 3147,
+          "votos": 3218,
           "escanos": 0
         },
         {
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
           "grupo": "12",
-          "votos": 1570,
+          "votos": 1594,
           "escanos": 0
         },
         {
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
           "grupo": "2",
-          "votos": 1302,
+          "votos": 1337,
           "escanos": 0
         },
         {
           "siglas": "MUNDO+JUSTO",
           "nombre": "POR UN MUNDO MAS JUSTO",
           "grupo": "9",
-          "votos": 782,
+          "votos": 799,
           "escanos": 0,
           "siglas2023": "PUM+J"
         },
@@ -1452,7 +1452,7 @@
           "siglas": "PCTE",
           "nombre": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA",
           "grupo": "11",
-          "votos": 570,
+          "votos": 579,
           "escanos": 0
         }
       ]
@@ -1461,52 +1461,52 @@
       "id": "39",
       "nombre": "Cantabria",
       "escanos": 5,
-      "censo": 473213,
-      "votantes": 382833,
-      "blanco": 6274,
-      "nulos": 5660,
-      "votosValidos": 377173,
+      "censo": 473214,
+      "votantes": 384233,
+      "blanco": 6295,
+      "nulos": 5679,
+      "votosValidos": 378554,
       "candidaturas": [
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
           "grupo": "7",
-          "votos": 163515,
+          "votos": 164195,
           "escanos": 2
         },
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
           "grupo": "1",
-          "votos": 130910,
+          "votos": 131289,
           "escanos": 2
         },
         {
           "siglas": "VOX",
           "nombre": "VOX",
           "grupo": "6",
-          "votos": 62533,
+          "votos": 62788,
           "escanos": 1
         },
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
           "grupo": "13",
-          "votos": 9583,
+          "votos": 9612,
           "escanos": 0
         },
         {
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
           "grupo": "12",
-          "votos": 1746,
+          "votos": 1754,
           "escanos": 0
         },
         {
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
           "grupo": "2",
-          "votos": 1729,
+          "votos": 1738,
           "escanos": 0
         },
         {
@@ -1605,51 +1605,51 @@
       "nombre": "Ceuta",
       "escanos": 1,
       "censo": 62253,
-      "votantes": 44536,
-      "blanco": 456,
-      "nulos": 380,
-      "votosValidos": 44156,
+      "votantes": 46088,
+      "blanco": 467,
+      "nulos": 387,
+      "votosValidos": 45701,
       "candidaturas": [
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
           "grupo": "7",
-          "votos": 19720,
+          "votos": 20407,
           "escanos": 1
         },
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
           "grupo": "1",
-          "votos": 16556,
+          "votos": 17221,
           "escanos": 0
         },
         {
           "siglas": "VOX",
           "nombre": "VOX",
           "grupo": "6",
-          "votos": 6757,
+          "votos": 6921,
           "escanos": 0
         },
         {
           "siglas": "SALF",
           "nombre": "SE ACABO LA FIESTA",
           "grupo": "3",
-          "votos": 292,
+          "votos": 301,
           "escanos": 0
         },
         {
           "siglas": "PAZ,CASA Y TRABAJO",
           "nombre": "PODEMOS",
           "grupo": "12",
-          "votos": 214,
+          "votos": 220,
           "escanos": 0
         },
         {
           "siglas": "FRENTE OBRERO",
           "nombre": "FRENTE OBRERO",
           "grupo": "2",
-          "votos": 161,
+          "votos": 164,
           "escanos": 0,
           "siglas2023": "FO"
         }
@@ -1661,9 +1661,9 @@
       "escanos": 5,
       "censo": 385603,
       "votantes": 312385,
-      "blanco": 5313,
-      "nulos": 5426,
-      "votosValidos": 306959,
+      "blanco": 5309,
+      "nulos": 5430,
+      "votosValidos": 306955,
       "candidaturas": [
         {
           "siglas": "PP",
@@ -1714,93 +1714,93 @@
       "nombre": "Córdoba",
       "escanos": 6,
       "censo": 627856,
-      "votantes": 504932,
-      "blanco": 5728,
-      "nulos": 6670,
-      "votosValidos": 498262,
+      "votantes": 506230,
+      "blanco": 5738,
+      "nulos": 6681,
+      "votosValidos": 499549,
       "candidaturas": [
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
           "grupo": "7",
-          "votos": 183236,
+          "votos": 183775,
           "escanos": 3
         },
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
           "grupo": "1",
-          "votos": 138611,
+          "votos": 138949,
           "escanos": 2
         },
         {
           "siglas": "VOX",
           "nombre": "VOX",
           "grupo": "6",
-          "votos": 89048,
+          "votos": 89237,
           "escanos": 1
         },
         {
           "siglas": "ADELANTE ANDALUCÍA",
           "nombre": "ADELANTE ANDALUCÍA",
           "grupo": "4",
-          "votos": 48603,
+          "votos": 48715,
           "escanos": 0
         },
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO ANDALUZ",
           "grupo": "13",
-          "votos": 17148,
+          "votos": 17172,
           "escanos": 0
         },
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
           "grupo": "3",
-          "votos": 10348,
+          "votos": 10362,
           "escanos": 0
         },
         {
           "siglas": "PACMA",
           "nombre": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
           "grupo": "5",
-          "votos": 1464,
+          "votos": 1467,
           "escanos": 0
         },
         {
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
           "grupo": "12",
-          "votos": 1176,
+          "votos": 1179,
           "escanos": 0
         },
         {
           "siglas": "ESCAÑOS EN BLANCO",
           "nombre": "ESCAÑOS EN BLANCO PARA DEJAR ESCAÑOS VACÍOS",
           "grupo": "10",
-          "votos": 983,
+          "votos": 986,
           "escanos": 0
         },
         {
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
           "grupo": "2",
-          "votos": 889,
+          "votos": 937,
           "escanos": 0
         },
         {
           "siglas": "PCTE",
           "nombre": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA",
           "grupo": "11",
-          "votos": 676,
+          "votos": 678,
           "escanos": 0
         },
         {
           "siglas": "FE de las JONS",
           "nombre": "FALANGE ESPAÑOLA DE LAS JONS",
           "grupo": "102",
-          "votos": 352,
+          "votos": 354,
           "escanos": 0
         }
       ]
@@ -1810,72 +1810,72 @@
       "nombre": "Cuenca",
       "escanos": 3,
       "censo": 147729,
-      "votantes": 120045,
-      "blanco": 1854,
-      "nulos": 1773,
-      "votosValidos": 118272,
+      "votantes": 121483,
+      "blanco": 1869,
+      "nulos": 1798,
+      "votosValidos": 119685,
       "candidaturas": [
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
           "grupo": "7",
-          "votos": 46733,
+          "votos": 47174,
           "escanos": 1
         },
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
           "grupo": "1",
-          "votos": 41303,
+          "votos": 41932,
           "escanos": 1
         },
         {
           "siglas": "VOX",
           "nombre": "VOX",
           "grupo": "6",
-          "votos": 23649,
+          "votos": 23917,
           "escanos": 1
         },
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
           "grupo": "13",
-          "votos": 2155,
+          "votos": 2187,
           "escanos": 0
         },
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
           "grupo": "3",
-          "votos": 1319,
+          "votos": 1333,
           "escanos": 0
         },
         {
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
           "grupo": "12",
-          "votos": 406,
+          "votos": 408,
           "escanos": 0
         },
         {
           "siglas": "PACMA",
           "nombre": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
           "grupo": "5",
-          "votos": 357,
+          "votos": 364,
           "escanos": 0
         },
         {
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
           "grupo": "2",
-          "votos": 243,
+          "votos": 244,
           "escanos": 0
         },
         {
           "siglas": "MUNDO+JUSTO",
           "nombre": "POR UN MUNDO MAS JUSTO",
           "grupo": "9",
-          "votos": 160,
+          "votos": 163,
           "escanos": 0,
           "siglas2023": "PUM+J"
         },
@@ -1883,7 +1883,7 @@
           "siglas": "PCTE",
           "nombre": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA",
           "grupo": "11",
-          "votos": 93,
+          "votos": 94,
           "escanos": 0
         }
       ]
@@ -1984,30 +1984,30 @@
       "nombre": "Girona",
       "escanos": 6,
       "censo": 545079,
-      "votantes": 402629,
-      "blanco": 4880,
-      "nulos": 5262,
-      "votosValidos": 397367,
+      "votantes": 403535,
+      "blanco": 4894,
+      "nulos": 5274,
+      "votosValidos": 398261,
       "candidaturas": [
         {
           "siglas": "PSC",
           "nombre": "PARTIT DELS SOCIALISTES DE CATALUNYA (PSC-PSOE)",
           "grupo": "1",
-          "votos": 112809,
+          "votos": 113122,
           "escanos": 2
         },
         {
           "siglas": "ERC",
           "nombre": "ESQUERRA REPUBLICANA DE CATALUNYA",
           "grupo": "43",
-          "votos": 81182,
+          "votos": 81338,
           "escanos": 1
         },
         {
           "siglas": "JxCat",
           "nombre": "JUNTS PER CATALUNYA",
           "grupo": "42",
-          "votos": 70779,
+          "votos": 70905,
           "escanos": 1,
           "siglas2023": "JxCAT - JUNTS"
         },
@@ -2015,49 +2015,49 @@
           "siglas": "PP",
           "nombre": "PARTIT POPULAR / PARTIDO POPULAR",
           "grupo": "7",
-          "votos": 49756,
+          "votos": 49878,
           "escanos": 1
         },
         {
           "siglas": "VOX",
           "nombre": "VOX",
           "grupo": "6",
-          "votos": 48999,
+          "votos": 49119,
           "escanos": 1
         },
         {
           "siglas": "COMUNS-FRONT AMPLI",
           "nombre": "COMUNS-FRONT AMPLI",
           "grupo": "13",
-          "votos": 16753,
+          "votos": 16773,
           "escanos": 0
         },
         {
           "siglas": "ALHORA",
           "nombre": "ALHORA",
           "grupo": "48",
-          "votos": 6946,
+          "votos": 6959,
           "escanos": 0
         },
         {
           "siglas": "PACMA",
           "nombre": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
           "grupo": "5",
-          "votos": 3380,
+          "votos": 3377,
           "escanos": 0
         },
         {
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
           "grupo": "2",
-          "votos": 1239,
+          "votos": 1243,
           "escanos": 0
         },
         {
           "siglas": "PCTC",
           "nombre": "PARTIT COMUNISTA DELS TREBALLADORS DE CATALUNYA",
           "grupo": "11",
-          "votos": 644,
+          "votos": 653,
           "escanos": 0
         }
       ]
@@ -2067,79 +2067,79 @@
       "nombre": "Granada",
       "escanos": 7,
       "censo": 728604,
-      "votantes": 581525,
-      "blanco": 5954,
-      "nulos": 6121,
-      "votosValidos": 575404,
+      "votantes": 584509,
+      "blanco": 5975,
+      "nulos": 6162,
+      "votosValidos": 578347,
       "candidaturas": [
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
           "grupo": "7",
-          "votos": 200534,
+          "votos": 201709,
           "escanos": 3
         },
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
           "grupo": "1",
-          "votos": 171968,
+          "votos": 172788,
           "escanos": 2
         },
         {
           "siglas": "VOX",
           "nombre": "VOX",
           "grupo": "6",
-          "votos": 120670,
+          "votos": 121281,
           "escanos": 2
         },
         {
           "siglas": "ADELANTE ANDALUCÍA",
           "nombre": "ADELANTE ANDALUCÍA",
           "grupo": "4",
-          "votos": 45870,
+          "votos": 46051,
           "escanos": 0
         },
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO ANDALUZ",
           "grupo": "13",
-          "votos": 13285,
+          "votos": 13363,
           "escanos": 0
         },
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
           "grupo": "3",
-          "votos": 11479,
+          "votos": 11504,
           "escanos": 0
         },
         {
           "siglas": "PACMA",
           "nombre": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
           "grupo": "5",
-          "votos": 1795,
+          "votos": 1802,
           "escanos": 0
         },
         {
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
           "grupo": "12",
-          "votos": 1645,
+          "votos": 1653,
           "escanos": 0
         },
         {
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
           "grupo": "2",
-          "votos": 962,
+          "votos": 966,
           "escanos": 0
         },
         {
           "siglas": "MUNDO+JUSTO",
           "nombre": "POR UN MUNDO MAS JUSTO",
           "grupo": "9",
-          "votos": 662,
+          "votos": 668,
           "escanos": 0,
           "siglas2023": "PUM+J"
         },
@@ -2147,7 +2147,7 @@
           "siglas": "PCTE",
           "nombre": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA",
           "grupo": "11",
-          "votos": 580,
+          "votos": 587,
           "escanos": 0
         }
       ]
@@ -2157,51 +2157,51 @@
       "nombre": "Guadalajara",
       "escanos": 3,
       "censo": 202542,
-      "votantes": 166332,
-      "blanco": 2628,
-      "nulos": 2387,
-      "votosValidos": 163945,
+      "votantes": 166775,
+      "blanco": 2627,
+      "nulos": 2400,
+      "votosValidos": 164375,
       "candidaturas": [
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
           "grupo": "7",
-          "votos": 59162,
+          "votos": 59291,
           "escanos": 1
         },
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
           "grupo": "1",
-          "votos": 52648,
+          "votos": 52797,
           "escanos": 1
         },
         {
           "siglas": "VOX",
           "nombre": "VOX",
           "grupo": "6",
-          "votos": 37281,
+          "votos": 37405,
           "escanos": 1
         },
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
           "grupo": "13",
-          "votos": 6004,
+          "votos": 6020,
           "escanos": 0
         },
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
           "grupo": "3",
-          "votos": 3713,
+          "votos": 3721,
           "escanos": 0
         },
         {
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
           "grupo": "12",
-          "votos": 841,
+          "votos": 846,
           "escanos": 0
         },
         {
@@ -2215,7 +2215,7 @@
           "siglas": "MUNDO+JUSTO",
           "nombre": "POR UN MUNDO MAS JUSTO",
           "grupo": "9",
-          "votos": 524,
+          "votos": 525,
           "escanos": 0,
           "siglas2023": "PUM+J"
         },
@@ -2223,7 +2223,7 @@
           "siglas": "PCTE",
           "nombre": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA",
           "grupo": "11",
-          "votos": 289,
+          "votos": 288,
           "escanos": 0
         },
         {
@@ -2239,80 +2239,80 @@
       "id": "21",
       "nombre": "Huelva",
       "escanos": 5,
-      "censo": 399666,
-      "votantes": 305979,
-      "blanco": 3686,
-      "nulos": 4443,
-      "votosValidos": 301536,
+      "censo": 399667,
+      "votantes": 308350,
+      "blanco": 3709,
+      "nulos": 4477,
+      "votosValidos": 303873,
       "candidaturas": [
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
           "grupo": "7",
-          "votos": 102494,
+          "votos": 103287,
           "escanos": 2
         },
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA DE HUELVA",
           "grupo": "1",
-          "votos": 96864,
+          "votos": 97525,
           "escanos": 2
         },
         {
           "siglas": "VOX",
           "nombre": "VOX",
           "grupo": "6",
-          "votos": 61397,
+          "votos": 61988,
           "escanos": 1
         },
         {
           "siglas": "ADELANTE ANDALUCÍA",
           "nombre": "ADELANTE ANDALUCÍA",
           "grupo": "4",
-          "votos": 21817,
+          "votos": 21972,
           "escanos": 0
         },
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
           "grupo": "3",
-          "votos": 7564,
+          "votos": 7620,
           "escanos": 0
         },
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO ANDALUZ",
           "grupo": "13",
-          "votos": 5142,
+          "votos": 5188,
           "escanos": 0
         },
         {
           "siglas": "PACMA",
           "nombre": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
           "grupo": "5",
-          "votos": 1097,
+          "votos": 1102,
           "escanos": 0
         },
         {
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
           "grupo": "12",
-          "votos": 768,
+          "votos": 771,
           "escanos": 0
         },
         {
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
           "grupo": "2",
-          "votos": 476,
+          "votos": 477,
           "escanos": 0
         },
         {
           "siglas": "PCTE",
           "nombre": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA",
           "grupo": "11",
-          "votos": 231,
+          "votos": 234,
           "escanos": 0
         }
       ]
@@ -2322,44 +2322,44 @@
       "nombre": "Huesca",
       "escanos": 3,
       "censo": 166250,
-      "votantes": 130347,
-      "blanco": 2295,
-      "nulos": 1529,
-      "votosValidos": 128818,
+      "votantes": 130803,
+      "blanco": 2308,
+      "nulos": 1533,
+      "votosValidos": 129270,
       "candidaturas": [
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
           "grupo": "7",
-          "votos": 48875,
+          "votos": 49058,
           "escanos": 2
         },
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
           "grupo": "1",
-          "votos": 44197,
+          "votos": 44357,
           "escanos": 1
         },
         {
           "siglas": "VOX",
           "nombre": "VOX",
           "grupo": "6",
-          "votos": 21865,
+          "votos": 21930,
           "escanos": 0
         },
         {
           "siglas": "CHA-IU-MS-FRENTE AMPLIO",
           "nombre": "CHUNTA ARAGONESISTA-FRENTE AMPLIO ARAGÓN",
           "grupo": "13",
-          "votos": 7818,
+          "votos": 7844,
           "escanos": 0
         },
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
           "grupo": "3",
-          "votos": 1681,
+          "votos": 1684,
           "escanos": 0
         },
         {
@@ -2373,7 +2373,7 @@
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
           "grupo": "2",
-          "votos": 508,
+          "votos": 509,
           "escanos": 0
         },
         {
@@ -2403,7 +2403,7 @@
           "siglas": "PCTE",
           "nombre": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA",
           "grupo": "11",
-          "votos": 167,
+          "votos": 168,
           "escanos": 0
         }
       ]
@@ -2413,58 +2413,58 @@
       "nombre": "Illes Balears",
       "escanos": 8,
       "censo": 828558,
-      "votantes": 599129,
-      "blanco": 9137,
-      "nulos": 6652,
-      "votosValidos": 592477,
+      "votantes": 602136,
+      "blanco": 9181,
+      "nulos": 6680,
+      "votosValidos": 595456,
       "candidaturas": [
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
           "grupo": "7",
-          "votos": 204816,
+          "votos": 205728,
           "escanos": 3
         },
         {
           "siglas": "PSIB-PSOE",
           "nombre": "PARTIDO SOCIALISTA DE LAS ISLAS BALEARES",
           "grupo": "1",
-          "votos": 162519,
+          "votos": 163370,
           "escanos": 2
         },
         {
           "siglas": "VOX",
           "nombre": "VOX",
           "grupo": "6",
-          "votos": 120016,
+          "votos": 120627,
           "escanos": 2
         },
         {
           "siglas": "ARAMÉS-EU-MS",
           "nombre": "ARAMÉS-FRONT AMPLI",
           "grupo": "13",
-          "votos": 75695,
+          "votos": 76139,
           "escanos": 1
         },
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
           "grupo": "3",
-          "votos": 15975,
+          "votos": 16065,
           "escanos": 0
         },
         {
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
           "grupo": "2",
-          "votos": 3010,
+          "votos": 3030,
           "escanos": 0
         },
         {
           "siglas": "PCTE",
           "nombre": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA",
           "grupo": "11",
-          "votos": 1309,
+          "votos": 1316,
           "escanos": 0
         }
       ]
@@ -2474,58 +2474,58 @@
       "nombre": "Jaén",
       "escanos": 5,
       "censo": 500514,
-      "votantes": 403406,
-      "blanco": 4236,
-      "nulos": 5344,
-      "votosValidos": 398062,
+      "votantes": 405654,
+      "blanco": 4251,
+      "nulos": 5379,
+      "votosValidos": 400275,
       "candidaturas": [
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
           "grupo": "7",
-          "votos": 144945,
+          "votos": 145634,
           "escanos": 2
         },
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
           "grupo": "1",
-          "votos": 135985,
+          "votos": 136908,
           "escanos": 2
         },
         {
           "siglas": "VOX",
           "nombre": "VOX",
           "grupo": "6",
-          "votos": 79812,
+          "votos": 80313,
           "escanos": 1
         },
         {
           "siglas": "ADELANTE ANDALUCÍA",
           "nombre": "ADELANTE ANDALUCÍA",
           "grupo": "4",
-          "votos": 14761,
+          "votos": 14798,
           "escanos": 0
         },
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
           "grupo": "13",
-          "votos": 7987,
+          "votos": 8009,
           "escanos": 0
         },
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
           "grupo": "3",
-          "votos": 6408,
+          "votos": 6429,
           "escanos": 0
         },
         {
           "siglas": "PACMA",
           "nombre": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
           "grupo": "5",
-          "votos": 1325,
+          "votos": 1329,
           "escanos": 0
         },
         {
@@ -2539,7 +2539,7 @@
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
           "grupo": "2",
-          "votos": 622,
+          "votos": 623,
           "escanos": 0
         },
         {
@@ -2645,101 +2645,101 @@
       "id": "35",
       "nombre": "Las Palmas",
       "escanos": 8,
-      "censo": 872938,
-      "votantes": 603540,
-      "blanco": 4698,
-      "nulos": 6166,
-      "votosValidos": 597374,
+      "censo": 873421,
+      "votantes": 640958,
+      "blanco": 4980,
+      "nulos": 6670,
+      "votosValidos": 634288,
       "candidaturas": [
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
           "grupo": "1",
-          "votos": 172327,
+          "votos": 183235,
           "escanos": 3
         },
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
           "grupo": "7",
-          "votos": 168324,
+          "votos": 178195,
           "escanos": 2
         },
         {
           "siglas": "VOX",
           "nombre": "VOX",
           "grupo": "6",
-          "votos": 113647,
+          "votos": 121091,
           "escanos": 2
         },
         {
           "siglas": "1.ºCAN-CCa",
           "nombre": "MUNICIPALISTAS PRIMERO CANARIAS-COALICIÓN CANARIA",
           "grupo": "28",
-          "votos": 65733,
+          "votos": 69624,
           "escanos": 1
         },
         {
           "siglas": "NC-BC, PODEMOS, IU, SUMAR",
           "nombre": "UNIDAD DEL PUEBLO CANARIO UPC",
           "grupo": "30",
-          "votos": 44726,
+          "votos": 47309,
           "escanos": 0
         },
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
           "grupo": "3",
-          "votos": 16915,
+          "votos": 18102,
           "escanos": 0
         },
         {
           "siglas": "PACMA",
           "nombre": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
           "grupo": "5",
-          "votos": 2703,
+          "votos": 2885,
           "escanos": 0
         },
         {
           "siglas": "D.R.G",
           "nombre": "PARTIDO DRAGO CANARIAS",
           "grupo": "27",
-          "votos": 2462,
+          "votos": 2636,
           "escanos": 0
         },
         {
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
           "grupo": "2",
-          "votos": 1730,
+          "votos": 1836,
           "escanos": 0
         },
         {
           "siglas": "ESCAÑOS EN BLANCO",
           "nombre": "ESCAÑOS EN BLANCO PARA DEJAR ESCAÑOS VACÍOS",
           "grupo": "10",
-          "votos": 1104,
+          "votos": 1168,
           "escanos": 0
         },
         {
           "siglas": "LIB",
           "nombre": "LIBERACIÓN CANARIA",
           "grupo": "26",
-          "votos": 1032,
+          "votos": 1132,
           "escanos": 0
         },
         {
           "siglas": "PCPC",
           "nombre": "PARTIDO COMUNISTA DEL PUEBLO CANARIO",
           "grupo": "32",
-          "votos": 903,
+          "votos": 963,
           "escanos": 0
         },
         {
           "siglas": "MUNDO+JUSTO",
           "nombre": "POR UN MUNDO MÁS JUSTO",
           "grupo": "9",
-          "votos": 640,
+          "votos": 675,
           "escanos": 0,
           "siglas2023": "PUM+J"
         },
@@ -2747,7 +2747,7 @@
           "siglas": "PCTE",
           "nombre": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA",
           "grupo": "11",
-          "votos": 430,
+          "votos": 457,
           "escanos": 0
         }
       ]
@@ -2757,93 +2757,93 @@
       "nombre": "León",
       "escanos": 4,
       "censo": 370883,
-      "votantes": 290489,
-      "blanco": 4475,
-      "nulos": 3480,
-      "votosValidos": 287009,
+      "votantes": 293951,
+      "blanco": 4526,
+      "nulos": 3526,
+      "votosValidos": 290425,
       "candidaturas": [
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
           "grupo": "7",
-          "votos": 113783,
+          "votos": 115155,
           "escanos": 2
         },
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
           "grupo": "1",
-          "votos": 104905,
+          "votos": 106084,
           "escanos": 2
         },
         {
           "siglas": "VOX",
           "nombre": "VOX",
           "grupo": "6",
-          "votos": 48590,
+          "votos": 49233,
           "escanos": 0
         },
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
           "grupo": "13",
-          "votos": 5987,
+          "votos": 6045,
           "escanos": 0
         },
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
           "grupo": "3",
-          "votos": 3010,
+          "votos": 3053,
           "escanos": 0
         },
         {
           "siglas": "PREPAL",
           "nombre": "PARTIDO REGIONALISTA DEL PAIS LEONES",
           "grupo": "38",
-          "votos": 1734,
+          "votos": 1749,
           "escanos": 0
         },
         {
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
           "grupo": "12",
-          "votos": 993,
+          "votos": 1000,
           "escanos": 0
         },
         {
           "siglas": "PACMA",
           "nombre": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
           "grupo": "5",
-          "votos": 860,
+          "votos": 865,
           "escanos": 0
         },
         {
           "siglas": "ESCAÑOS EN BLANCO",
           "nombre": "ESCAÑOS EN BLANCO PARA DEJAR ESCAÑOS VACÍOS",
           "grupo": "10",
-          "votos": 831,
+          "votos": 856,
           "escanos": 0
         },
         {
           "siglas": "P. ALANTRE",
           "nombre": "PROYECTO ALANTRE",
           "grupo": "37",
-          "votos": 722,
+          "votos": 728,
           "escanos": 0
         },
         {
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
           "grupo": "2",
-          "votos": 682,
+          "votos": 689,
           "escanos": 0
         },
         {
           "siglas": "PCTE",
           "nombre": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA",
           "grupo": "11",
-          "votos": 437,
+          "votos": 442,
           "escanos": 0
         }
       ]
@@ -2853,37 +2853,37 @@
       "nombre": "Lleida",
       "escanos": 4,
       "censo": 304384,
-      "votantes": 219151,
-      "blanco": 2909,
-      "nulos": 2694,
-      "votosValidos": 216457,
+      "votantes": 222691,
+      "blanco": 2958,
+      "nulos": 2728,
+      "votosValidos": 219963,
       "candidaturas": [
         {
           "siglas": "PSC",
           "nombre": "PARTIT DELS SOCIALISTES DE CATALUNYA (PSC-PSOE)",
           "grupo": "1",
-          "votos": 59387,
+          "votos": 60244,
           "escanos": 1
         },
         {
           "siglas": "ERC",
           "nombre": "ESQUERRA REPUBLICANA DE CATALUNYA",
           "grupo": "43",
-          "votos": 50491,
+          "votos": 51467,
           "escanos": 1
         },
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
           "grupo": "7",
-          "votos": 37038,
+          "votos": 37510,
           "escanos": 1
         },
         {
           "siglas": "JxCat",
           "nombre": "JUNTS PER CATALUNYA",
           "grupo": "42",
-          "votos": 34286,
+          "votos": 34823,
           "escanos": 1,
           "siglas2023": "JxCAT - JUNTS"
         },
@@ -2891,42 +2891,42 @@
           "siglas": "VOX",
           "nombre": "VOX",
           "grupo": "6",
-          "votos": 22092,
+          "votos": 22493,
           "escanos": 0
         },
         {
           "siglas": "COMUNS-FRONT AMPLI",
           "nombre": "COMUNS-FRONT AMPLI",
           "grupo": "13",
-          "votos": 5413,
+          "votos": 5517,
           "escanos": 0
         },
         {
           "siglas": "ALHORA",
           "nombre": "ALHORA",
           "grupo": "48",
-          "votos": 2565,
+          "votos": 2632,
           "escanos": 0
         },
         {
           "siglas": "PACMA",
           "nombre": "PARTIT ANIMALISTA AMB EL MEDI AMBIENT",
           "grupo": "5",
-          "votos": 1319,
+          "votos": 1343,
           "escanos": 0
         },
         {
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
           "grupo": "2",
-          "votos": 625,
+          "votos": 636,
           "escanos": 0
         },
         {
           "siglas": "PCTC",
           "nombre": "PARTIT COMUNISTA DELS TREBALLADORS DE CATALUNYA",
           "grupo": "11",
-          "votos": 332,
+          "votos": 340,
           "escanos": 0
         }
       ]
@@ -2936,30 +2936,30 @@
       "nombre": "Lugo",
       "escanos": 4,
       "censo": 264095,
-      "votantes": 206195,
-      "blanco": 2481,
-      "nulos": 2655,
-      "votosValidos": 203540,
+      "votantes": 208566,
+      "blanco": 2503,
+      "nulos": 2687,
+      "votosValidos": 205879,
       "candidaturas": [
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
           "grupo": "7",
-          "votos": 101670,
+          "votos": 102807,
           "escanos": 3
         },
         {
           "siglas": "PSdeG-PSOE",
           "nombre": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
           "grupo": "1",
-          "votos": 60532,
+          "votos": 61268,
           "escanos": 1
         },
         {
           "siglas": "BNG",
           "nombre": "BLOQUE NACIONALISTA GALEGO",
           "grupo": "109",
-          "votos": 23993,
+          "votos": 24284,
           "escanos": 0,
           "siglas2023": "B.N.G."
         },
@@ -2967,35 +2967,35 @@
           "siglas": "VOX",
           "nombre": "VOX",
           "grupo": "6",
-          "votos": 11322,
+          "votos": 11447,
           "escanos": 0
         },
         {
           "siglas": "FRENTE AMPLIO-FRONTE AMPLA",
           "nombre": "FRENTE AMPLIO-FRONTE AMPLA",
           "grupo": "13",
-          "votos": 1539,
+          "votos": 1550,
           "escanos": 0
         },
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
           "grupo": "3",
-          "votos": 1298,
+          "votos": 1311,
           "escanos": 0
         },
         {
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
           "grupo": "2",
-          "votos": 395,
+          "votos": 396,
           "escanos": 0
         },
         {
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
           "grupo": "12",
-          "votos": 310,
+          "votos": 313,
           "escanos": 0
         }
       ]
@@ -3004,87 +3004,87 @@
       "id": "28",
       "nombre": "Madrid",
       "escanos": 38,
-      "censo": 5036938,
-      "votantes": 4155781,
-      "blanco": 55532,
-      "nulos": 36145,
-      "votosValidos": 4119636,
+      "censo": 5036939,
+      "votantes": 4182646,
+      "blanco": 55898,
+      "nulos": 36358,
+      "votosValidos": 4146288,
       "candidaturas": [
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
           "grupo": "7",
-          "votos": 1649340,
+          "votos": 1660453,
           "escanos": 17
         },
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
           "grupo": "1",
-          "votos": 1038334,
+          "votos": 1044641,
           "escanos": 10
         },
         {
           "siglas": "VOX",
           "nombre": "VOX",
           "grupo": "6",
-          "votos": 665261,
+          "votos": 669480,
           "escanos": 6
         },
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
           "grupo": "13",
-          "votos": 510501,
+          "votos": 513897,
           "escanos": 5
         },
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
           "grupo": "3",
-          "votos": 61633,
+          "votos": 62033,
           "escanos": 0
         },
         {
           "siglas": "D21",
           "nombre": "DEMOCRACIA PARA EL SIGLO 21",
           "grupo": "47",
-          "votos": 41614,
+          "votos": 41878,
           "escanos": 0
         },
         {
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
           "grupo": "12",
-          "votos": 41241,
+          "votos": 41526,
           "escanos": 0
         },
         {
           "siglas": "PACMA",
           "nombre": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
           "grupo": "5",
-          "votos": 18162,
+          "votos": 18265,
           "escanos": 0
         },
         {
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
           "grupo": "2",
-          "votos": 15475,
+          "votos": 15559,
           "escanos": 0
         },
         {
           "siglas": "IE",
           "nombre": "IUSTITIA EUROPA",
           "grupo": "61",
-          "votos": 6654,
+          "votos": 6686,
           "escanos": 0
         },
         {
           "siglas": "MUNDO+JUSTO",
           "nombre": "POR UN MUNDO MAS JUSTO",
           "grupo": "9",
-          "votos": 5226,
+          "votos": 5254,
           "escanos": 0,
           "siglas2023": "PUM+J"
         },
@@ -3092,21 +3092,21 @@
           "siglas": "FE de las JONS",
           "nombre": "FALANGE ESPAÑOLA DE LAS J.O.N.S.",
           "grupo": "102",
-          "votos": 4432,
+          "votos": 4453,
           "escanos": 0
         },
         {
           "siglas": "PCTE",
           "nombre": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA",
           "grupo": "11",
-          "votos": 3938,
+          "votos": 3958,
           "escanos": 0
         },
         {
           "siglas": "PH",
           "nombre": "PARTIDO HUMANISTA",
           "grupo": "60",
-          "votos": 2293,
+          "votos": 2307,
           "escanos": 0
         }
       ]
@@ -3116,86 +3116,86 @@
       "nombre": "Málaga",
       "escanos": 11,
       "censo": 1218883,
-      "votantes": 935708,
-      "blanco": 10277,
-      "nulos": 9537,
-      "votosValidos": 926171,
+      "votantes": 944056,
+      "blanco": 10356,
+      "nulos": 9613,
+      "votosValidos": 934443,
       "candidaturas": [
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
           "grupo": "7",
-          "votos": 329693,
+          "votos": 332746,
           "escanos": 4
         },
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
           "grupo": "1",
-          "votos": 217941,
+          "votos": 219759,
           "escanos": 3
         },
         {
           "siglas": "VOX",
           "nombre": "VOX",
           "grupo": "6",
-          "votos": 203062,
+          "votos": 204825,
           "escanos": 3
         },
         {
           "siglas": "ADELANTE ANDALUCÍA",
           "nombre": "ADELANTE ANDALUCÍA",
           "grupo": "4",
-          "votos": 102602,
+          "votos": 103562,
           "escanos": 1
         },
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
           "grupo": "13",
-          "votos": 26352,
+          "votos": 26617,
           "escanos": 0
         },
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
           "grupo": "3",
-          "votos": 25380,
+          "votos": 25630,
           "escanos": 0
         },
         {
           "siglas": "PACMA",
           "nombre": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
           "grupo": "5",
-          "votos": 4811,
+          "votos": 4850,
           "escanos": 0
         },
         {
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
           "grupo": "12",
-          "votos": 2255,
+          "votos": 2273,
           "escanos": 0
         },
         {
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
           "grupo": "2",
-          "votos": 1554,
+          "votos": 1568,
           "escanos": 0
         },
         {
           "siglas": "29",
           "nombre": "ALTERNATIVA MALAGUEÑA",
           "grupo": "17",
-          "votos": 1493,
+          "votos": 1501,
           "escanos": 0
         },
         {
           "siglas": "PCTE",
           "nombre": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA",
           "grupo": "11",
-          "votos": 751,
+          "votos": 756,
           "escanos": 0
         }
       ]
@@ -3205,44 +3205,44 @@
       "nombre": "Melilla",
       "escanos": 1,
       "censo": 57120,
-      "votantes": 39754,
-      "blanco": 433,
-      "nulos": 355,
-      "votosValidos": 39399,
+      "votantes": 40335,
+      "blanco": 439,
+      "nulos": 363,
+      "votosValidos": 39972,
       "candidaturas": [
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
           "grupo": "1",
-          "votos": 19812,
+          "votos": 19990,
           "escanos": 1
         },
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
           "grupo": "7",
-          "votos": 14997,
+          "votos": 15308,
           "escanos": 0
         },
         {
           "siglas": "VOX",
           "nombre": "VOX",
           "grupo": "6",
-          "votos": 3612,
+          "votos": 3681,
           "escanos": 0
         },
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
           "grupo": "3",
-          "votos": 416,
+          "votos": 423,
           "escanos": 0
         },
         {
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
           "grupo": "2",
-          "votos": 129,
+          "votos": 131,
           "escanos": 0
         }
       ]
@@ -3252,79 +3252,79 @@
       "nombre": "Murcia",
       "escanos": 10,
       "censo": 1099642,
-      "votantes": 876328,
-      "blanco": 9588,
-      "nulos": 9402,
-      "votosValidos": 866926,
+      "votantes": 882247,
+      "blanco": 9653,
+      "nulos": 9459,
+      "votosValidos": 872788,
       "candidaturas": [
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
           "grupo": "7",
-          "votos": 349967,
+          "votos": 352523,
           "escanos": 4
         },
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
           "grupo": "1",
-          "votos": 228274,
+          "votos": 229612,
           "escanos": 3
         },
         {
           "siglas": "VOX",
           "nombre": "VOX",
           "grupo": "6",
-          "votos": 216086,
+          "votos": 217539,
           "escanos": 3
         },
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
           "grupo": "13",
-          "votos": 32010,
+          "votos": 32263,
           "escanos": 0
         },
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
           "grupo": "3",
-          "votos": 18762,
+          "votos": 18881,
           "escanos": 0
         },
         {
           "siglas": "ESCAÑOS EN BLANCO",
           "nombre": "ESCAÑOS EN BLANCO PARA DEJAR ESCAÑOS VACÍOS",
           "grupo": "10",
-          "votos": 3869,
+          "votos": 3901,
           "escanos": 0
         },
         {
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
           "grupo": "12",
-          "votos": 3216,
+          "votos": 3228,
           "escanos": 0
         },
         {
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
           "grupo": "2",
-          "votos": 2563,
+          "votos": 2577,
           "escanos": 0
         },
         {
           "siglas": "3e",
           "nombre": "TERCERA EDAD EN ACCIÓN",
           "grupo": "75",
-          "votos": 1633,
+          "votos": 1648,
           "escanos": 0
         },
         {
           "siglas": "PCTE",
           "nombre": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA",
           "grupo": "11",
-          "votos": 958,
+          "votos": 963,
           "escanos": 0
         }
       ]
@@ -3334,30 +3334,30 @@
       "nombre": "Navarra",
       "escanos": 5,
       "censo": 500309,
-      "votantes": 397771,
-      "blanco": 5802,
-      "nulos": 3998,
-      "votosValidos": 393773,
+      "votantes": 400084,
+      "blanco": 5841,
+      "nulos": 4023,
+      "votosValidos": 396061,
       "candidaturas": [
         {
           "siglas": "PSN-PSOE",
           "nombre": "PARTIDO SOCIALISTA DE NAVARRA-PSOE",
           "grupo": "1",
-          "votos": 124478,
+          "votos": 125518,
           "escanos": 2
         },
         {
           "siglas": "UPN-PP",
           "nombre": "UNIÓN DEL PUEBLO NAVARRO EN COALICIÓN CON EL PARTIDO POPULAR",
           "grupo": "67",
-          "votos": 117882,
+          "votos": 118540,
           "escanos": 2
         },
         {
           "siglas": "EH BILDU",
           "nombre": "EUSKAL HERRIA BILDU",
           "grupo": "133",
-          "votos": 85368,
+          "votos": 85558,
           "escanos": 1,
           "siglas2023": "EH Bildu"
         },
@@ -3365,56 +3365,56 @@
           "siglas": "VOX",
           "nombre": "VOX",
           "grupo": "6",
-          "votos": 31791,
+          "votos": 32022,
           "escanos": 0
         },
         {
           "siglas": "FRENTE AMPLIO-FRONTE ZABALA",
           "nombre": "FRENTE AMPLIO-FRONTE ZABALA",
           "grupo": "13",
-          "votos": 13722,
+          "votos": 13789,
           "escanos": 0
         },
         {
           "siglas": "GBAI",
           "nombre": "GEROA BAI",
           "grupo": "66",
-          "votos": 6083,
+          "votos": 6090,
           "escanos": 0
         },
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
           "grupo": "3",
-          "votos": 2996,
+          "votos": 3019,
           "escanos": 0
         },
         {
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
           "grupo": "12",
-          "votos": 1447,
+          "votos": 1457,
           "escanos": 0
         },
         {
           "siglas": "PACMA",
           "nombre": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
           "grupo": "5",
-          "votos": 1264,
+          "votos": 1275,
           "escanos": 0
         },
         {
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
           "grupo": "2",
-          "votos": 1193,
+          "votos": 1199,
           "escanos": 0
         },
         {
           "siglas": "MUNDO+JUSTO",
           "nombre": "POR UN MUNDO MAS JUSTO",
           "grupo": "9",
-          "votos": 959,
+          "votos": 962,
           "escanos": 0,
           "siglas2023": "PUM+J"
         },
@@ -3422,14 +3422,14 @@
           "siglas": "EGUZKILORE",
           "nombre": "EGUZKILORE",
           "grupo": "65",
-          "votos": 411,
+          "votos": 412,
           "escanos": 0
         },
         {
           "siglas": "PCTE",
           "nombre": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA",
           "grupo": "11",
-          "votos": 377,
+          "votos": 379,
           "escanos": 0
         }
       ]
@@ -3439,30 +3439,30 @@
       "nombre": "Ourense",
       "escanos": 4,
       "censo": 249100,
-      "votantes": 194020,
-      "blanco": 2346,
-      "nulos": 2038,
-      "votosValidos": 191982,
+      "votantes": 194425,
+      "blanco": 2355,
+      "nulos": 2040,
+      "votosValidos": 192385,
       "candidaturas": [
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
           "grupo": "7",
-          "votos": 96539,
+          "votos": 96775,
           "escanos": 3
         },
         {
           "siglas": "PSdeG-PSOE",
           "nombre": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
           "grupo": "1",
-          "votos": 56417,
+          "votos": 56507,
           "escanos": 1
         },
         {
           "siglas": "BNG",
           "nombre": "BLOQUE NACIONALISTA GALEGO",
           "grupo": "109",
-          "votos": 22247,
+          "votos": 22282,
           "escanos": 0,
           "siglas2023": "B.N.G."
         },
@@ -3470,21 +3470,21 @@
           "siglas": "VOX",
           "nombre": "VOX",
           "grupo": "6",
-          "votos": 11038,
+          "votos": 11065,
           "escanos": 0
         },
         {
           "siglas": "FRENTE AMPLIO-FRONTE AMPLA",
           "nombre": "FRENTE AMPLIO-FRONTE AMPLA",
           "grupo": "13",
-          "votos": 1309,
+          "votos": 1312,
           "escanos": 0
         },
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
           "grupo": "3",
-          "votos": 1247,
+          "votos": 1249,
           "escanos": 0
         },
         {
@@ -3498,7 +3498,7 @@
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
           "grupo": "12",
-          "votos": 252,
+          "votos": 253,
           "escanos": 0
         },
         {
@@ -3523,10 +3523,10 @@
       "nombre": "Palencia",
       "escanos": 3,
       "censo": 128716,
-      "votantes": 104399,
-      "blanco": 1762,
+      "votantes": 104398,
+      "blanco": 1761,
       "nulos": 1336,
-      "votosValidos": 103063,
+      "votosValidos": 103062,
       "candidaturas": [
         {
           "siglas": "PP",
@@ -3613,30 +3613,30 @@
       "nombre": "Pontevedra",
       "escanos": 7,
       "censo": 776203,
-      "votantes": 617092,
-      "blanco": 6989,
-      "nulos": 7070,
-      "votosValidos": 610022,
+      "votantes": 622497,
+      "blanco": 7078,
+      "nulos": 7124,
+      "votosValidos": 615373,
       "candidaturas": [
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
           "grupo": "7",
-          "votos": 238082,
+          "votos": 240551,
           "escanos": 3
         },
         {
           "siglas": "PSdeG-PSOE",
           "nombre": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
           "grupo": "1",
-          "votos": 194144,
+          "votos": 195824,
           "escanos": 3
         },
         {
           "siglas": "BNG",
           "nombre": "BLOQUE NACIONALISTA GALEGO",
           "grupo": "109",
-          "votos": 104239,
+          "votos": 105141,
           "escanos": 1,
           "siglas2023": "B.N.G."
         },
@@ -3644,49 +3644,49 @@
           "siglas": "VOX",
           "nombre": "VOX",
           "grupo": "6",
-          "votos": 42280,
+          "votos": 42628,
           "escanos": 0
         },
         {
           "siglas": "FRENTE AMPLIO - FRONTE AMPLA",
           "nombre": "FRENTE AMPLIO - FRONTE AMPLA",
           "grupo": "13",
-          "votos": 13081,
+          "votos": 13161,
           "escanos": 0
         },
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
           "grupo": "3",
-          "votos": 6044,
-          "escanos": 0
-        },
-        {
-          "siglas": "ESCAÑOS EN BLANCO",
-          "nombre": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
-          "grupo": "10",
-          "votos": 1637,
+          "votos": 6114,
           "escanos": 0
         },
         {
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
           "grupo": "12",
-          "votos": 1621,
+          "votos": 1635,
+          "escanos": 0
+        },
+        {
+          "siglas": "ESCAÑOS EN BLANCO",
+          "nombre": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+          "grupo": "10",
+          "votos": 1448,
           "escanos": 0
         },
         {
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
           "grupo": "2",
-          "votos": 1354,
+          "votos": 1360,
           "escanos": 0
         },
         {
           "siglas": "PCTG",
           "nombre": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
           "grupo": "11",
-          "votos": 551,
+          "votos": 433,
           "escanos": 0
         }
       ]
@@ -3696,72 +3696,72 @@
       "nombre": "Salamanca",
       "escanos": 4,
       "censo": 268151,
-      "votantes": 215230,
-      "blanco": 3373,
-      "nulos": 2535,
-      "votosValidos": 212695,
+      "votantes": 217068,
+      "blanco": 3395,
+      "nulos": 2573,
+      "votosValidos": 214495,
       "candidaturas": [
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
           "grupo": "7",
-          "votos": 100522,
+          "votos": 101267,
           "escanos": 2
         },
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
           "grupo": "1",
-          "votos": 63656,
+          "votos": 64277,
           "escanos": 1
         },
         {
           "siglas": "VOX",
           "nombre": "VOX",
           "grupo": "6",
-          "votos": 37108,
+          "votos": 37424,
           "escanos": 1
         },
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
           "grupo": "13",
-          "votos": 3800,
+          "votos": 3843,
           "escanos": 0
         },
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
           "grupo": "3",
-          "votos": 2080,
+          "votos": 2100,
           "escanos": 0
         },
         {
           "siglas": "PREPAL",
           "nombre": "PARTIDO REGIONALISTA DEL PAIS LEONES",
           "grupo": "38",
-          "votos": 730,
+          "votos": 742,
           "escanos": 0
         },
         {
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
           "grupo": "12",
-          "votos": 692,
+          "votos": 698,
           "escanos": 0
         },
         {
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
           "grupo": "2",
-          "votos": 446,
+          "votos": 455,
           "escanos": 0
         },
         {
           "siglas": "PCTE",
           "nombre": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA",
           "grupo": "11",
-          "votos": 288,
+          "votos": 294,
           "escanos": 0
         }
       ]
@@ -3770,94 +3770,94 @@
       "id": "38",
       "nombre": "Santa Cruz de Tenerife",
       "escanos": 7,
-      "censo": 801968,
-      "votantes": 540081,
-      "blanco": 4518,
-      "nulos": 4875,
-      "votosValidos": 535206,
+      "censo": 801985,
+      "votantes": 593758,
+      "blanco": 4914,
+      "nulos": 5505,
+      "votosValidos": 588253,
       "candidaturas": [
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
           "grupo": "1",
-          "votos": 160008,
+          "votos": 176703,
           "escanos": 3
         },
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
           "grupo": "7",
-          "votos": 159890,
+          "votos": 175015,
           "escanos": 2
         },
         {
           "siglas": "VOX",
           "nombre": "VOX",
           "grupo": "6",
-          "votos": 104453,
+          "votos": 114649,
           "escanos": 1
         },
         {
           "siglas": "CCa-1ºCAN",
           "nombre": "COALICIÓN CANARIA-MUNICIPALISTAS PRIMERO CANARIAS",
           "grupo": "28",
-          "votos": 54041,
+          "votos": 59442,
           "escanos": 1
         },
         {
           "siglas": "NC-BC, PODEMOS, IU, SUMAR",
           "nombre": "UNIDAD DEL PUEBLO CANARIO UPC",
           "grupo": "30",
-          "votos": 27297,
+          "votos": 30048,
           "escanos": 0
         },
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
           "grupo": "3",
-          "votos": 14680,
+          "votos": 16137,
           "escanos": 0
         },
         {
           "siglas": "D.R.G",
           "nombre": "PARTIDO DRAGO CANARIAS",
           "grupo": "27",
-          "votos": 4253,
+          "votos": 4662,
           "escanos": 0
         },
         {
           "siglas": "PACMA",
           "nombre": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
           "grupo": "5",
-          "votos": 2967,
+          "votos": 3258,
           "escanos": 0
         },
         {
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
           "grupo": "2",
-          "votos": 1389,
+          "votos": 1524,
           "escanos": 0
         },
         {
           "siglas": "LIB",
           "nombre": "LIBERACIÓN CANARIA",
           "grupo": "26",
-          "votos": 822,
+          "votos": 913,
           "escanos": 0
         },
         {
           "siglas": "PCTE",
           "nombre": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA",
           "grupo": "11",
-          "votos": 450,
+          "votos": 505,
           "escanos": 0
         },
         {
           "siglas": "PARTIDO AUTÓNOMOS",
           "nombre": "PARTIDO AUTÓNOMOS",
           "grupo": "34",
-          "votos": 438,
+          "votos": 483,
           "escanos": 0
         }
       ]
@@ -3867,72 +3867,72 @@
       "nombre": "Segovia",
       "escanos": 3,
       "censo": 117273,
-      "votantes": 95644,
-      "blanco": 1510,
-      "nulos": 1518,
-      "votosValidos": 94126,
+      "votantes": 96818,
+      "blanco": 1528,
+      "nulos": 1527,
+      "votosValidos": 95291,
       "candidaturas": [
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
           "grupo": "7",
-          "votos": 41087,
+          "votos": 41541,
           "escanos": 2
         },
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
           "grupo": "1",
-          "votos": 29854,
+          "votos": 30262,
           "escanos": 1
         },
         {
           "siglas": "VOX",
           "nombre": "VOX",
           "grupo": "6",
-          "votos": 16678,
+          "votos": 16867,
           "escanos": 0
         },
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
           "grupo": "13",
-          "votos": 2588,
+          "votos": 2636,
           "escanos": 0
         },
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
           "grupo": "3",
-          "votos": 1086,
+          "votos": 1108,
           "escanos": 0
         },
         {
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
           "grupo": "12",
-          "votos": 416,
+          "votos": 429,
           "escanos": 0
         },
         {
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
           "grupo": "2",
-          "votos": 285,
+          "votos": 293,
           "escanos": 0
         },
         {
           "siglas": "PACMA",
           "nombre": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
           "grupo": "5",
-          "votos": 276,
+          "votos": 277,
           "escanos": 0
         },
         {
           "siglas": "MUNDO+JUSTO",
           "nombre": "POR UN MUNDO MAS JUSTO",
           "grupo": "9",
-          "votos": 228,
+          "votos": 230,
           "escanos": 0,
           "siglas2023": "PUM+J"
         },
@@ -3940,7 +3940,7 @@
           "siglas": "PCTE",
           "nombre": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA",
           "grupo": "11",
-          "votos": 118,
+          "votos": 120,
           "escanos": 0
         }
       ]
@@ -3950,79 +3950,79 @@
       "nombre": "Sevilla",
       "escanos": 12,
       "censo": 1564031,
-      "votantes": 1250259,
-      "blanco": 14542,
-      "nulos": 14440,
-      "votosValidos": 1235819,
+      "votantes": 1262772,
+      "blanco": 14725,
+      "nulos": 14628,
+      "votosValidos": 1248144,
       "candidaturas": [
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
           "grupo": "7",
-          "votos": 394706,
+          "votos": 398405,
           "escanos": 4
         },
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
           "grupo": "1",
-          "votos": 356119,
+          "votos": 359476,
           "escanos": 4
         },
         {
           "siglas": "VOX",
           "nombre": "VOX",
           "grupo": "6",
-          "votos": 207749,
+          "votos": 209966,
           "escanos": 2
         },
         {
           "siglas": "ADELANTE ANDALUCÍA",
           "nombre": "ADELANTE ANDALUCÍA",
           "grupo": "4",
-          "votos": 179024,
+          "votos": 181034,
           "escanos": 2
         },
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO ANDALUZ",
           "grupo": "13",
-          "votos": 37634,
+          "votos": 38043,
           "escanos": 0
         },
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
           "grupo": "3",
-          "votos": 32174,
+          "votos": 32498,
           "escanos": 0
         },
         {
           "siglas": "PACMA",
           "nombre": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
           "grupo": "5",
-          "votos": 5018,
+          "votos": 5059,
           "escanos": 0
         },
         {
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
           "grupo": "12",
-          "votos": 4438,
+          "votos": 4477,
           "escanos": 0
         },
         {
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
           "grupo": "2",
-          "votos": 2293,
+          "votos": 2318,
           "escanos": 0
         },
         {
           "siglas": "MUNDO+JUSTO",
           "nombre": "POR UN MUNDO MAS JUSTO",
           "grupo": "9",
-          "votos": 1138,
+          "votos": 1150,
           "escanos": 0,
           "siglas2023": "PUM+J"
         },
@@ -4030,7 +4030,7 @@
           "siglas": "PCTE",
           "nombre": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA",
           "grupo": "11",
-          "votos": 984,
+          "votos": 993,
           "escanos": 0
         }
       ]
@@ -4040,10 +4040,10 @@
       "nombre": "Soria",
       "escanos": 2,
       "censo": 68012,
-      "votantes": 54074,
-      "blanco": 694,
-      "nulos": 503,
-      "votosValidos": 53571,
+      "votantes": 54067,
+      "blanco": 692,
+      "nulos": 498,
+      "votosValidos": 53569,
       "candidaturas": [
         {
           "siglas": "PP",
@@ -4130,44 +4130,44 @@
       "nombre": "Tarragona",
       "escanos": 6,
       "censo": 599537,
-      "votantes": 449204,
-      "blanco": 5107,
-      "nulos": 4896,
-      "votosValidos": 444308,
+      "votantes": 451512,
+      "blanco": 5128,
+      "nulos": 4923,
+      "votosValidos": 446589,
       "candidaturas": [
         {
           "siglas": "PSC",
           "nombre": "PARTIT DELS SOCIALISTES DE CATALUNYA (PSC-PSOE)",
           "grupo": "1",
-          "votos": 130813,
+          "votos": 131612,
           "escanos": 2
         },
         {
           "siglas": "ERC",
           "nombre": "ESQUERRA REPUBLICANA DE CATALUNYA",
           "grupo": "43",
-          "votos": 95260,
+          "votos": 95703,
           "escanos": 2
         },
         {
           "siglas": "PP",
           "nombre": "PARTIT POPULAR / PARTIDO POPULAR",
           "grupo": "7",
-          "votos": 69649,
+          "votos": 69946,
           "escanos": 1
         },
         {
           "siglas": "VOX",
           "nombre": "VOX",
           "grupo": "6",
-          "votos": 65435,
+          "votos": 65835,
           "escanos": 1
         },
         {
           "siglas": "JxCat",
           "nombre": "JUNTS PER CATALUNYA",
           "grupo": "42",
-          "votos": 40694,
+          "votos": 40859,
           "escanos": 0,
           "siglas2023": "JxCAT - JUNTS"
         },
@@ -4175,56 +4175,56 @@
           "siglas": "COMUNS-FRONT AMPLI",
           "nombre": "COMUNS-FRONT AMPLI",
           "grupo": "13",
-          "votos": 19108,
+          "votos": 19167,
           "escanos": 0
         },
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
           "grupo": "3",
-          "votos": 9267,
+          "votos": 9321,
           "escanos": 0
         },
         {
           "siglas": "ALHORA",
           "nombre": "ALHORA",
           "grupo": "48",
-          "votos": 3543,
+          "votos": 3557,
           "escanos": 0
         },
         {
           "siglas": "PACMA",
           "nombre": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
           "grupo": "5",
-          "votos": 2978,
+          "votos": 2994,
           "escanos": 0
         },
         {
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
           "grupo": "2",
-          "votos": 1227,
+          "votos": 1234,
           "escanos": 0
         },
         {
           "siglas": "PCTC",
           "nombre": "PARTIT COMUNISTA DELS TREBALLADORS DE CATALUNYA",
           "grupo": "11",
-          "votos": 513,
+          "votos": 515,
           "escanos": 0
         },
         {
           "siglas": "MUNDO+JUSTO",
           "nombre": "POR UN MUNDO MAS JUSTO",
           "grupo": "9",
-          "votos": 460,
+          "votos": 462,
           "escanos": 0
         },
         {
           "siglas": "CNV",
           "nombre": "CONVERGENTS",
           "grupo": "50",
-          "votos": 254,
+          "votos": 256,
           "escanos": 0
         }
       ]
@@ -4317,72 +4317,72 @@
       "nombre": "Toledo",
       "escanos": 6,
       "censo": 553910,
-      "votantes": 446890,
-      "blanco": 5942,
-      "nulos": 7555,
-      "votosValidos": 439335,
+      "votantes": 449839,
+      "blanco": 5993,
+      "nulos": 7618,
+      "votosValidos": 442221,
       "candidaturas": [
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
           "grupo": "7",
-          "votos": 165353,
+          "votos": 166392,
           "escanos": 3
         },
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
           "grupo": "1",
-          "votos": 139489,
+          "votos": 140454,
           "escanos": 2
         },
         {
           "siglas": "VOX",
           "nombre": "VOX",
           "grupo": "6",
-          "votos": 103947,
+          "votos": 104622,
           "escanos": 1
         },
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
           "grupo": "13",
-          "votos": 12024,
+          "votos": 12093,
           "escanos": 0
         },
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
           "grupo": "3",
-          "votos": 8037,
+          "votos": 8103,
           "escanos": 0
         },
         {
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
           "grupo": "12",
-          "votos": 1715,
+          "votos": 1721,
           "escanos": 0
         },
         {
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
           "grupo": "2",
-          "votos": 1507,
+          "votos": 1519,
           "escanos": 0
         },
         {
           "siglas": "PCTE",
           "nombre": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA",
           "grupo": "11",
-          "votos": 752,
+          "votos": 753,
           "escanos": 0
         },
         {
           "siglas": "FE de las JONS",
           "nombre": "FALANGE ESPAÑOLA DE LAS J.O.N.S.",
           "grupo": "102",
-          "votos": 569,
+          "votos": 571,
           "escanos": 0
         }
       ]
@@ -4392,72 +4392,72 @@
       "nombre": "València/Valencia",
       "escanos": 16,
       "censo": 1985144,
-      "votantes": 1618763,
-      "blanco": 21027,
-      "nulos": 17747,
-      "votosValidos": 1601016,
+      "votantes": 1628910,
+      "blanco": 21160,
+      "nulos": 17851,
+      "votosValidos": 1611059,
       "candidaturas": [
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
           "grupo": "7",
-          "votos": 528178,
+          "votos": 531535,
           "escanos": 6
         },
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
           "grupo": "1",
-          "votos": 423173,
+          "votos": 425685,
           "escanos": 5
         },
         {
           "siglas": "VOX",
           "nombre": "VOX",
           "grupo": "6",
-          "votos": 315129,
+          "votos": 317072,
           "escanos": 3
         },
         {
           "siglas": "COMPROMIS-EUPV-PODEM-ERPV",
           "nombre": "COMPROMÍS: FRONT VALENCIÀ",
           "grupo": "77",
-          "votos": 252120,
+          "votos": 253854,
           "escanos": 2
         },
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
           "grupo": "3",
-          "votos": 33073,
+          "votos": 33280,
           "escanos": 0
         },
         {
           "siglas": "PACMA",
           "nombre": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
           "grupo": "5",
-          "votos": 9520,
+          "votos": 9567,
           "escanos": 0
         },
         {
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
           "grupo": "2",
-          "votos": 7465,
+          "votos": 7509,
           "escanos": 0
         },
         {
           "siglas": "VLC",
           "nombre": "VALENCIA UNIDA",
           "grupo": "78",
-          "votos": 2935,
+          "votos": 2953,
           "escanos": 0
         },
         {
           "siglas": "MUNDO+JUSTO",
           "nombre": "POR UN MUNDO MAS JUSTO",
           "grupo": "9",
-          "votos": 2539,
+          "votos": 2554,
           "escanos": 0,
           "siglas2023": "PUM+J"
         },
@@ -4465,28 +4465,28 @@
           "siglas": "AGENDA VALENCIANA",
           "nombre": "AGENDA VALENCIANA",
           "grupo": "81",
-          "votos": 2204,
+          "votos": 2214,
           "escanos": 0
         },
         {
           "siglas": "PCTE",
           "nombre": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA",
           "grupo": "11",
-          "votos": 1746,
+          "votos": 1760,
           "escanos": 0
         },
         {
           "siglas": "FE de las JONS",
           "nombre": "FALANGE ESPAÑOLA DE LAS J.O.N.S.",
           "grupo": "102",
-          "votos": 1276,
+          "votos": 1282,
           "escanos": 0
         },
         {
           "siglas": "RRB",
           "nombre": "RENACER RENAIXER",
           "grupo": "80",
-          "votos": 631,
+          "votos": 634,
           "escanos": 0
         }
       ]
@@ -4496,79 +4496,79 @@
       "nombre": "Valladolid",
       "escanos": 5,
       "censo": 422418,
-      "votantes": 350182,
-      "blanco": 5519,
-      "nulos": 3642,
-      "votosValidos": 346540,
+      "votantes": 350908,
+      "blanco": 5528,
+      "nulos": 3645,
+      "votosValidos": 347263,
       "candidaturas": [
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
           "grupo": "7",
-          "votos": 151317,
+          "votos": 151515,
           "escanos": 2
         },
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
           "grupo": "1",
-          "votos": 113740,
+          "votos": 114075,
           "escanos": 2
         },
         {
           "siglas": "VOX",
           "nombre": "VOX",
           "grupo": "6",
-          "votos": 55806,
+          "votos": 55915,
           "escanos": 1
         },
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
           "grupo": "13",
-          "votos": 9638,
+          "votos": 9669,
           "escanos": 0
         },
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
           "grupo": "3",
-          "votos": 3765,
+          "votos": 3778,
           "escanos": 0
         },
         {
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
           "grupo": "12",
-          "votos": 1384,
+          "votos": 1394,
           "escanos": 0
         },
         {
           "siglas": "PACMA",
           "nombre": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
           "grupo": "5",
-          "votos": 1277,
+          "votos": 1282,
           "escanos": 0
         },
         {
           "siglas": "ESCAÑOS EN BLANCO",
           "nombre": "ESCAÑOS EN BLANCO PARA DEJAR ESCAÑOS VACÍOS",
           "grupo": "10",
-          "votos": 1196,
+          "votos": 1201,
           "escanos": 0
         },
         {
           "siglas": "FO",
           "nombre": "FRENTE OBRERO",
           "grupo": "2",
-          "votos": 963,
+          "votos": 965,
           "escanos": 0
         },
         {
           "siglas": "MUNDO+JUSTO",
           "nombre": "POR UN MUNDO MAS JUSTO",
           "grupo": "9",
-          "votos": 564,
+          "votos": 566,
           "escanos": 0,
           "siglas2023": "PUM+J"
         },
@@ -4576,21 +4576,21 @@
           "siglas": "PANCAL-URCI",
           "nombre": "PARTIDO NACIONALISTA DE CASTILLA Y LEÓN - UNION REFORMISTA CIUDADANA",
           "grupo": "40",
-          "votos": 495,
+          "votos": 497,
           "escanos": 0
         },
         {
           "siglas": "PCTE",
           "nombre": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA",
           "grupo": "11",
-          "votos": 460,
+          "votos": 461,
           "escanos": 0
         },
         {
           "siglas": "FE de las JONS",
           "nombre": "FALANGE ESPAÑOLA DE LAS J.O.N.S.",
           "grupo": "102",
-          "votos": 416,
+          "votos": 417,
           "escanos": 0
         }
       ]
@@ -4600,58 +4600,58 @@
       "nombre": "Zamora",
       "escanos": 3,
       "censo": 138145,
-      "votantes": 108247,
-      "blanco": 1638,
-      "nulos": 1463,
-      "votosValidos": 106784,
+      "votantes": 108781,
+      "blanco": 1643,
+      "nulos": 1470,
+      "votosValidos": 107311,
       "candidaturas": [
         {
           "siglas": "PP",
           "nombre": "PARTIDO POPULAR",
           "grupo": "7",
-          "votos": 47390,
+          "votos": 47724,
           "escanos": 2
         },
         {
           "siglas": "PSOE",
           "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
           "grupo": "1",
-          "votos": 34839,
+          "votos": 35018,
           "escanos": 1
         },
         {
           "siglas": "VOX",
           "nombre": "VOX",
           "grupo": "6",
-          "votos": 18521,
+          "votos": 18601,
           "escanos": 0
         },
         {
           "siglas": "FA",
           "nombre": "FRENTE AMPLIO",
           "grupo": "13",
-          "votos": 1823,
+          "votos": 1830,
           "escanos": 0
         },
         {
           "siglas": "SALF",
           "nombre": "SE ACABÓ LA FIESTA",
           "grupo": "3",
-          "votos": 1160,
+          "votos": 1166,
           "escanos": 0
         },
         {
           "siglas": "PREPAL",
           "nombre": "PARTIDO REGIONALISTA DEL PAIS LEONES",
           "grupo": "38",
-          "votos": 608,
+          "votos": 611,
           "escanos": 0
         },
         {
           "siglas": "PODEMOS",
           "nombre": "PODEMOS",
           "grupo": "12",
-          "votos": 422,
+          "votos": 334,
           "escanos": 0
         },
         {
@@ -4665,7 +4665,7 @@
           "siglas": "PCTE",
           "nombre": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA",
           "grupo": "11",
-          "votos": 109,
+          "votos": 110,
           "escanos": 0
         }
       ]
