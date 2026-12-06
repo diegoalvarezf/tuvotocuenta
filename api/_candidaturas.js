@@ -40,7 +40,9 @@ function resumen2023(c) {
 }
 
 // Resultado del Congreso del 29 de noviembre de 2026 en una provincia o en toda España: votos, porcentaje y escaños
-const estado = (r) => (r.provisional ? `Resultado provisional, con el ${String(r.escrutado).replace('.', ',')} % escrutado` : 'Resultado definitivo');
+// Mientras el resultado es provisional falta el escrutinio general (LOREG, arts. 75 y 103), que suma el voto exterior
+const PENDIENTE = 'Falta el escrutinio general de las juntas electorales, que suma el voto de los residentes en el extranjero y puede cambiar el reparto';
+const estado = (r) => (r.provisional ? `Resultado provisional, con el ${String(r.escrutado).replace('.', ',')} % escrutado. ${PENDIENTE}` : 'Resultado definitivo');
 function resumenCongreso(r) {
   const pct = (v) => Math.round((v / r.votosValidos) * 1000) / 10;
   const con = r.candidaturas.filter((c) => c.escanos > 0 || c.votos / r.votosValidos >= 0.01);
@@ -133,7 +135,7 @@ export function crearCandidaturas(congreso, senado, escanos, resultados2023, sen
         const c26 = s26.circunscripciones.filter((c) => !lugar.isla || c.isla === lugar.isla);
         salida.senado.resultado_2026 = {
           id: idCandidaturas(p.id, 'senado2026'),
-          estado: senadoRes2026.provisional ? 'Resultado provisional' : 'Resultado definitivo',
+          estado: senadoRes2026.provisional ? `Resultado provisional. ${PENDIENTE}` : 'Resultado definitivo',
           circunscripciones: c26.map((c) => ({ ...resumen2023(c), ...(senadoRes2026.provisional && { porcentaje_escrutado: c.escrutado }) })),
         };
       }

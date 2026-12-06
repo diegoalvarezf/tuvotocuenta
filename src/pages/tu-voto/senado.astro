@@ -46,6 +46,12 @@ const porNombre = [...provincias].sort((a, b) => a.slug.localeCompare(b.slug, 'e
     <section class="res-26" aria-labelledby="res-26-titulo">
       <h2 id="res-26-titulo">{res2026.provisional ? 'Resultado provisional' : 'Resultado definitivo'}</h2>
       <p class="suave">{res2026.provisional && `Escrutado el ${res2026.escrutado.toLocaleString('es-ES')} % · `}{elegidos} senadores elegidos por los votantes</p>
+      {res2026.provisional && (
+        <p class="suave">
+          Falta el escrutinio general de las juntas electorales, que suma el voto de los residentes en el extranjero y puede cambiar el reparto de algún senador.
+          <Fuente de="loreg" detalle="arts. 75 y 103" />
+        </p>
+      )}
       <ul class="res-26-lista">
         {res2026.total.map((t) => <li><span>{t.siglas}</span><strong class="cifra">{t.senadores}</strong></li>)}
       </ul>

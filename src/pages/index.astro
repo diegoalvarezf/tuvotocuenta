@@ -75,6 +75,12 @@ const senadores = senado2026.provincias.flatMap((p) => p.circunscripciones).redu
       <p class="estado suave">
         {resultados2026.provisional && `Escrutado el ${resultados2026.escrutado.toLocaleString('es-ES')} % · `}actualizado el {hora26}
       </p>
+      {resultados2026.provisional && (
+        <p class="aviso-26 suave">
+          Falta el escrutinio general de las juntas electorales, que suma el voto de los residentes en el extranjero y puede cambiar el reparto de algún escaño.
+          <Fuente de="loreg" detalle="arts. 75 y 103" />
+        </p>
+      )}
       <Hemiciclo reparto={reparto26} etiqueta={`Congreso tras el 29 de noviembre: ${reparto26.map((r) => `${r.nombre} ${r.escanos}`).join(', ')}`} />
       <p class="pie-grafico suave">La mayoría absoluta son 176 escaños.</p>
       <table class="tabla-26">
@@ -159,6 +165,7 @@ const senadores = senado2026.provincias.flatMap((p) => p.circunscripciones).redu
   .participacion { display: flex; flex-direction: column; gap: 2px; margin: 16px 0 0; padding: 14px 0 0; border-top: 1px solid var(--linea); font-size: 14px; }
   .participacion strong { font-family: var(--serif); font-weight: 400; font-size: 44px; line-height: 1.05; letter-spacing: -0.02em; }
   .estado { font-size: 14px; margin: 6px 0 0; }
+  .aviso-26 { font-size: 14px; margin: 6px 0 0; max-width: 60ch; }
   .tabla-26 { width: 100%; border-collapse: collapse; font-size: 14px; margin-top: 14px; }
   .tabla-26 th { text-align: left; font-weight: 500; color: var(--suave); font-size: 13px; padding: 8px 0; border-bottom: 1px solid var(--linea); }
   .tabla-26 td { padding: 9px 0; border-bottom: 1px solid var(--linea); }

@@ -115,6 +115,12 @@ const bloquesSenado = [
       <p class="estado suave">
         {resultados2026.provisional ? `Provisional · escrutado el ${resultados2026.escrutado.toLocaleString('es-ES')} %` : 'Resultado definitivo'} · actualizado el {hora}
       </p>
+      {resultados2026.provisional && (
+        <p class="aviso-26 suave">
+          Falta el escrutinio general de las juntas electorales, que suma el voto de los residentes en el extranjero y puede cambiar el reparto de algún escaño.
+          <Fuente de="loreg" detalle="arts. 75 y 103" />
+        </p>
+      )}
       <Escanos reparto={r26.candidaturas} />
       <table class="tabla">
         <thead>
@@ -528,6 +534,7 @@ const bloquesSenado = [
   .tabla td:first-child { overflow-wrap: anywhere; }
   .fuera td { color: var(--suave); }
   .estado { font-size: 14px; margin: 0; }
+  .aviso-26 { font-size: 14px; margin: 6px 0 0; max-width: 60ch; }
   .participacion { font-size: 14px; margin: 12px 0 0; }
   .participacion strong { color: var(--tinta); font-weight: 600; }
   .participacion a { color: var(--suave); }
