@@ -5,7 +5,17 @@
     "tema": "Empleo y salarios",
     "fecha": "2026-11-25",
     "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24700",
-    "resultado": null
+    "resultado": "convalidado",
+    "votacion": "2026-12-22",
+    "totales": {
+      "si": 34,
+      "no": 6,
+      "abstencion": 2
+    },
+    "fuenteResultado": {
+      "nombre": "Congreso de los Diputados, nota de prensa del 22 de diciembre de 2026",
+      "url": "https://www.congreso.es/es/notas-de-prensa?p_p_id=notasprensa&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_notasprensa_mvcPath=detalle&_notasprensa_notaId=52856"
+    }
   },
   {
     "nombre": "Real Decreto-ley 43/2026",
@@ -13,7 +23,17 @@
     "tema": "Impuestos",
     "fecha": "2026-11-25",
     "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24701",
-    "resultado": null
+    "resultado": "convalidado",
+    "votacion": "2026-12-22",
+    "totales": {
+      "si": 36,
+      "no": 6,
+      "abstencion": 1
+    },
+    "fuenteResultado": {
+      "nombre": "Congreso de los Diputados, nota de prensa del 22 de diciembre de 2026",
+      "url": "https://www.congreso.es/es/notas-de-prensa?p_p_id=notasprensa&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_notasprensa_mvcPath=detalle&_notasprensa_notaId=52853"
+    }
   },
   {
     "nombre": "Real Decreto-ley 44/2026",
@@ -21,7 +41,17 @@
     "tema": "Economía y empresas",
     "fecha": "2026-11-25",
     "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24702",
-    "resultado": null
+    "resultado": "convalidado",
+    "votacion": "2026-12-22",
+    "totales": {
+      "si": 36,
+      "no": 6,
+      "abstencion": 0
+    },
+    "fuenteResultado": {
+      "nombre": "Congreso de los Diputados, nota de prensa del 22 de diciembre de 2026",
+      "url": "https://www.congreso.es/es/notas-de-prensa?p_p_id=notasprensa&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_notasprensa_mvcPath=detalle&_notasprensa_notaId=52855"
+    }
   },
   {
     "nombre": "Real Decreto-ley 45/2026",
@@ -29,7 +59,17 @@
     "tema": "Otros",
     "fecha": "2026-11-25",
     "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24703",
-    "resultado": null
+    "resultado": "convalidado",
+    "votacion": "2026-12-22",
+    "totales": {
+      "si": 36,
+      "no": 6,
+      "abstencion": 0
+    },
+    "fuenteResultado": {
+      "nombre": "Congreso de los Diputados, nota de prensa del 22 de diciembre de 2026",
+      "url": "https://www.congreso.es/es/notas-de-prensa?p_p_id=notasprensa&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_notasprensa_mvcPath=detalle&_notasprensa_notaId=52854"
+    }
   },
   {
     "nombre": "Real Decreto-ley 46/2026",
@@ -37,6 +77,40 @@
     "tema": "Pensiones",
     "fecha": "2026-12-16",
     "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373",
+    "resultado": "convalidado",
+    "votacion": "2026-12-22",
+    "totales": {
+      "si": 63,
+      "no": 6,
+      "abstencion": 0
+    },
+    "fuenteResultado": {
+      "nombre": "Congreso de los Diputados, nota de prensa del 22 de diciembre de 2026",
+      "url": "https://www.congreso.es/es/notas-de-prensa?p_p_id=notasprensa&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_notasprensa_mvcPath=detalle&_notasprensa_notaId=52857"
+    }
+  },
+  {
+    "nombre": "Real Decreto-ley 47/2026",
+    "titulo": "Medidas urgentes en materia económica y empresarial: control de determinadas inversiones extranjeras y cómputo de las pérdidas de 2020 y 2021 en la causa de disolución de las sociedades.",
+    "tema": "Economía y empresas",
+    "fecha": "2026-12-22",
+    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26785",
+    "resultado": null
+  },
+  {
+    "nombre": "Real Decreto-ley 48/2026",
+    "titulo": "Medidas para garantizar la prestación del servicio público encomendado a la Corporación Radio Televisión Española (RTVE).",
+    "tema": "Otros",
+    "fecha": "2026-12-22",
+    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26786",
+    "resultado": null
+  },
+  {
+    "nombre": "Real Decreto-ley 49/2026",
+    "titulo": "Adopción y prórroga de determinadas medidas en el marco del Plan Integral de Respuesta a la Crisis en Oriente Medio.",
+    "tema": "Economía y empresas",
+    "fecha": "2026-12-22",
+    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26787",
     "resultado": null
   }
 ]

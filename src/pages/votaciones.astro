@@ -74,7 +74,7 @@ const mayuscula = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
   {pendientes.length > 0 && (
     <section class="pendientes" aria-labelledby="pendientes-titulo">
       <h2 id="pendientes-titulo">Decretos con las Cortes disueltas</h2>
-      <p>Los vota la Diputación Permanente del Congreso, que decide si se mantienen o se derogan.</p>
+      <p>El Congreso decide si se mantienen o se derogan. Con las Cortes disueltas los votó su Diputación Permanente{sinVotar.length > 0 && '; los pendientes le tocan al nuevo Congreso, constituido el 23 de diciembre'}.</p>
       <Fuente de="constitucion" detalle="arts. 78.2 y 86.2" />
       <p class="resumen-dp">
         <strong>{votadosDP.length}</strong> votados ({convalidadosDP} convalidados{derogadosDP > 0 && ` y ${derogadosDP} ${derogadosDP === 1 ? 'derogado' : 'derogados'}`}){sinVotar.length > 0 && <> · <strong>{sinVotar.length}</strong> pendientes de votar</>}

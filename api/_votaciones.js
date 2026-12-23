@@ -60,7 +60,7 @@ export function crearVotaciones(votaciones, decretos, pendientes, coincidencias)
     publicado_en_el_boe: d.fecha,
     ...(d.resultado
       ? { fecha_votacion: d.votacion, resultado: d.resultado, organo: 'Diputación Permanente', totales: d.totales, nota: 'No hay datos publicados del voto de cada grupo en esta votación.' }
-      : { resultado: 'pendiente de votar en la Diputación Permanente (las Cortes están disueltas)' }),
+      : { resultado: 'pendiente de votar en el nuevo Congreso, constituido el 23 de diciembre de 2026' }),
   });
 
   /**
