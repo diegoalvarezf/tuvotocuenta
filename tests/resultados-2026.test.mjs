@@ -14,8 +14,12 @@ test('resultados de 2026 coherentes con el Real Decreto y la ley D\'Hondt', { sk
   assert.equal(r.provincias.reduce((s, p) => s + p.escanos, 0), 350);
   for (const p of r.provincias) {
     assert.equal(p.escanos, escanos2026.find((e) => e.id === p.id).escanos, p.nombre);
+    // Los escaños oficiales pueden diferir del reparto con votos provisionales solo en los cambios declarados
+    const cambios = (r.escanosOficiales?.cambios ?? []).filter((x) => x.provincia === p.id);
+    for (const x of cambios) for (const s of [x.de, x.a]) assert.ok(p.candidaturas.some((c) => c.siglas === s), `${p.nombre}: ${s}`);
+    const ajuste = (s) => cambios.filter((x) => x.a === s).length - cambios.filter((x) => x.de === s).length;
     const calc = repartir(p.candidaturas.map((c, i) => ({ id: String(i), votos: c.votos })), p.escanos, p.votosValidos);
-    p.candidaturas.forEach((c, i) => assert.equal(calc.get(String(i)), c.escanos, `${p.nombre}, ${c.siglas}`));
+    p.candidaturas.forEach((c, i) => assert.equal(calc.get(String(i)) + ajuste(c.siglas), c.escanos, `${p.nombre}, ${c.siglas}`));
   }
   // El total nacional, si está, reparte los 350 y coincide con la suma de las provincias por partido
   if (r.total) {

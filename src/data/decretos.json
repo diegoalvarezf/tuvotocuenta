@@ -1546,5 +1546,100 @@
     },
     "grupos": null,
     "sinDatosAbiertos": true
+  },
+  {
+    "nombre": "Real Decreto-ley 42/2026",
+    "titulo": "modificación del Estatuto de los Trabajadores y del Estatuto Básico del Empleado Público: adaptación y reducción de jornada, permisos por duelo, prestación de ayuda para morir y nacimiento y cuidado del menor",
+    "votacion": "2026-12-22",
+    "resultado": "convalidado",
+    "organo": "Diputación Permanente",
+    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27039",
+    "totales": {
+      "si": 34,
+      "no": 6,
+      "abstencion": 2
+    },
+    "fuenteVotos": {
+      "nombre": "Congreso de los Diputados, nota de prensa del 22 de diciembre de 2026",
+      "url": "https://www.congreso.es/es/notas-de-prensa?p_p_id=notasprensa&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_notasprensa_mvcPath=detalle&_notasprensa_notaId=52856"
+    },
+    "grupos": null,
+    "sinDatosAbiertos": true
+  },
+  {
+    "nombre": "Real Decreto-ley 43/2026",
+    "titulo": "prórroga para 2027 del impuesto sobre el margen de intereses y comisiones de determinadas entidades financieras, medidas tributarias para los trabajadores autónomos y medidas de competitividad económica",
+    "votacion": "2026-12-22",
+    "resultado": "convalidado",
+    "organo": "Diputación Permanente",
+    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27040",
+    "totales": {
+      "si": 36,
+      "no": 6,
+      "abstencion": 1
+    },
+    "fuenteVotos": {
+      "nombre": "Congreso de los Diputados, nota de prensa del 22 de diciembre de 2026",
+      "url": "https://www.congreso.es/es/notas-de-prensa?p_p_id=notasprensa&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_notasprensa_mvcPath=detalle&_notasprensa_notaId=52853"
+    },
+    "grupos": null,
+    "sinDatosAbiertos": true
+  },
+  {
+    "nombre": "Real Decreto-ley 44/2026",
+    "titulo": "contratos de créditos al consumo y protección de los prestatarios en la cesión de carteras de créditos dudosos",
+    "votacion": "2026-12-22",
+    "resultado": "convalidado",
+    "organo": "Diputación Permanente",
+    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27041",
+    "totales": {
+      "si": 36,
+      "no": 6,
+      "abstencion": 0
+    },
+    "fuenteVotos": {
+      "nombre": "Congreso de los Diputados, nota de prensa del 22 de diciembre de 2026",
+      "url": "https://www.congreso.es/es/notas-de-prensa?p_p_id=notasprensa&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_notasprensa_mvcPath=detalle&_notasprensa_notaId=52855"
+    },
+    "grupos": null,
+    "sinDatosAbiertos": true
+  },
+  {
+    "nombre": "Real Decreto-ley 45/2026",
+    "titulo": "bonificación de abonos y títulos multiviaje del transporte público en 2027 y medidas financieras para la renovación de la flota española por razones medioambientales",
+    "votacion": "2026-12-22",
+    "resultado": "convalidado",
+    "organo": "Diputación Permanente",
+    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27037",
+    "totales": {
+      "si": 36,
+      "no": 6,
+      "abstencion": 0
+    },
+    "fuenteVotos": {
+      "nombre": "Congreso de los Diputados, nota de prensa del 22 de diciembre de 2026",
+      "url": "https://www.congreso.es/es/notas-de-prensa?p_p_id=notasprensa&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_notasprensa_mvcPath=detalle&_notasprensa_notaId=52854"
+    },
+    "grupos": null,
+    "sinDatosAbiertos": true
+  },
+  {
+    "nombre": "Real Decreto-ley 46/2026",
+    "titulo": "revalorización de las pensiones públicas para 2027 y otras medidas urgentes en materia de Seguridad Social",
+    "votacion": "2026-12-22",
+    "resultado": "convalidado",
+    "organo": "Diputación Permanente",
+    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27038",
+    "totales": {
+      "si": 63,
+      "no": 6,
+      "abstencion": 0
+    },
+    "fuenteVotos": {
+      "nombre": "Congreso de los Diputados, nota de prensa del 22 de diciembre de 2026",
+      "url": "https://www.congreso.es/es/notas-de-prensa?p_p_id=notasprensa&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_notasprensa_mvcPath=detalle&_notasprensa_notaId=52857"
+    },
+    "grupos": null,
+    "sinDatosAbiertos": true
   }
 ]

@@ -28,6 +28,8 @@ const palabra = (x: number) => (x === 1 ? 'diputado' : 'diputados');
 
 // Resultado del 29 de noviembre (si ya existe) y cambio de escaños frente a 2023 por siglas
 const r26 = p.r2026;
+const oficiales = resultados2026?.escanosOficiales;
+const cambioOficial = oficiales?.cambios.find((c) => c.provincia === p.id);
 // Último avance de participación de la jornada en esta provincia; deja de mostrarse cuando hay resultados
 const avance = r26 ? undefined : participacion.provincias.find((x) => x.id === p.id)?.avances.at(-1);
 const dec = (x: number) => x.toLocaleString('es-ES', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
@@ -70,13 +72,15 @@ const senado23 = resumir(senado2023.provincias.find((x) => x.id === p.id)?.circu
 const circs26 = senadoRes2026.provincias.find((x) => x.id === p.id)?.circunscripciones ?? [];
 const escrutados26 = circs26.map((c) => c.escrutado);
 const fmtPct = (x: number) => x.toLocaleString('es-ES');
+const suplentes26 = senadoRes2026.escanosOficiales?.suplentes.filter((s) => s.provincia === p.id) ?? [];
+const provSenado = senadoRes2026.escanosOficiales ? 'Elegidos oficiales, votos provisionales' : 'Provisional';
 const estadoSenado26 = !senadoRes2026.provisional
   ? 'Resultado definitivo'
   : escrutados26.length === 0
     ? ''
     : Math.min(...escrutados26) === Math.max(...escrutados26)
-      ? `Provisional · escrutado el ${fmtPct(escrutados26[0])} %`
-      : `Provisional · escrutado entre el ${fmtPct(Math.min(...escrutados26))} % y el ${fmtPct(Math.max(...escrutados26))} %, según la isla`;
+      ? `${provSenado} · escrutado el ${fmtPct(escrutados26[0])} %`
+      : `${provSenado} · escrutado entre el ${fmtPct(Math.min(...escrutados26))} % y el ${fmtPct(Math.max(...escrutados26))} %, según la isla`;
 const bloquesSenado = [
   { anio: 2026, id: 'senado-2026', titulo: 'Resultado del 29 de noviembre', estado: estadoSenado26, circs: resumir(circs26) },
   { anio: 2023, id: 'senado-2023', titulo: 'Así votó en 2023', estado: '', circs: senado23 },
@@ -113,11 +117,14 @@ const bloquesSenado = [
     <section class="r26" id="resultado">
       <h2>Resultado del 29 de noviembre</h2>
       <p class="estado suave">
-        {resultados2026.provisional ? `Provisional · escrutado el ${resultados2026.escrutado.toLocaleString('es-ES')} %` : 'Resultado definitivo'} · actualizado el {hora}
+        {resultados2026.provisional ? `${oficiales ? 'Escaños oficiales, votos provisionales' : 'Provisional'} · escrutado el ${resultados2026.escrutado.toLocaleString('es-ES')} %` : 'Resultado definitivo'} · actualizado el {hora}
       </p>
       {resultados2026.provisional && (
         <p class="aviso-26 suave">
-          Falta el escrutinio general de las juntas electorales, que suma el voto de los residentes en el extranjero y puede cambiar el reparto de algún escaño.
+          {oficiales
+            ? 'Los escaños son los oficiales, según la lista de diputados del Congreso. Los votos son aún los provisionales: no incluyen los de los residentes en el extranjero.'
+            : 'Falta el escrutinio general de las juntas electorales, que suma el voto de los residentes en el extranjero y puede cambiar el reparto de algún escaño.'}
+          {cambioOficial && ` Con los votos de esta tabla, el último escaño sería de ${cambioOficial.de}; en la lista oficial es de ${cambioOficial.a}.`}
           <Fuente de="loreg" detalle="arts. 75 y 103" />
         </p>
       )}
@@ -148,7 +155,7 @@ const bloquesSenado = [
         </tbody>
       </table>
       <p class="suave nota">«vs. 2023» compara con la candidatura de las mismas siglas; «nueva» indica que no se presentó con esas siglas en 2023.</p>
-      <span class="fuente-26">Fuente: <a href={resultados2026.fuente.url} target="_blank" rel="noopener">{resultados2026.fuente.nombre}</a></span>
+      <span class="fuente-26">Fuente: <a href={resultados2026.fuente.url} target="_blank" rel="noopener">{resultados2026.fuente.nombre}</a>{oficiales && <> (votos) y <a href={oficiales.url} target="_blank" rel="noopener">{oficiales.nombre}</a> (escaños)</>}</span>
     </section>
   )}
 
@@ -264,8 +271,9 @@ const bloquesSenado = [
               <div class="circ-2023">{bloque}</div>
             );
           })}
+          {b.anio === 2026 && suplentes26.map((s) => <p class="margen">En la lista del Senado, el escaño de {s.elegido} lo ocupa {s.ocupa}, que figuraba como suplente en su candidatura. <Fuente de="candidaturas2026" /></p>)}
           {b.anio === 2026
-            ? <span class="fuente-26">Fuente: <a href={senadoRes2026.fuente.url} target="_blank" rel="noopener">{senadoRes2026.fuente.nombre}</a></span>
+            ? <span class="fuente-26">Fuente: <a href={senadoRes2026.fuente.url} target="_blank" rel="noopener">{senadoRes2026.fuente.nombre}</a>{senadoRes2026.escanosOficiales && <> (votos) y <a href={senadoRes2026.escanosOficiales.url} target="_blank" rel="noopener">{senadoRes2026.escanosOficiales.nombre}</a></>}</span>
             : <Fuente de="resultadosSenado2023" calculo />}
         </div>
       ))}
@@ -352,6 +360,7 @@ const bloquesSenado = [
   <p class="suave">Mueve votos de una candidatura a otra y {r26
     ? `mira cómo habrían quedado los ${p.escanos2026} escaños, partiendo de los votos del 29 de noviembre${resultados2026?.provisional ? ' (resultado provisional)' : ''}.`
     : `mira cómo quedarían los ${p.escanos2026} escaños de 2026, partiendo de los votos de 2023.`}</p>
+  {cambioOficial && <p class="suave">El simulador parte de los votos provisionales, así que empieza con un escaño más para {cambioOficial.de} y uno menos para {cambioOficial.a} que el reparto oficial.</p>}
 
   <div class="simulador" data-simulador data-datos={JSON.stringify(datos)}>
     <div class="controles">

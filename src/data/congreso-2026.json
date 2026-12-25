@@ -6,6 +6,18 @@
     "nombre": "Ministerio del Interior, resultados provisionales",
     "url": "https://resultados.29neleccionesgenerales.es"
   },
+  "escanosOficiales": {
+    "nombre": "Congreso de los Diputados, diputados de la XVI Legislatura",
+    "url": "https://www.congreso.es/es/busqueda-de-diputados",
+    "consultado": "2026-12-24",
+    "cambios": [
+      {
+        "provincia": "15",
+        "de": "B.N.G.",
+        "a": "PSdeG-PSOE"
+      }
+    ]
+  },
   "total": {
     "censo": 35958965,
     "votantes": 28593848,
@@ -25,7 +37,7 @@
         "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
         "grupo": "1",
         "votos": 8168941,
-        "escanos": 116
+        "escanos": 117
       },
       {
         "siglas": "VOX",
@@ -81,7 +93,7 @@
         "nombre": "BLOQUE NACIONALISTA GALEGO",
         "grupo": "109",
         "votos": 287072,
-        "escanos": 3
+        "escanos": 2
       },
       {
         "siglas": "EAJ-PNV",
@@ -374,14 +386,14 @@
           "nombre": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
           "grupo": "1",
           "votos": 201429,
-          "escanos": 2
+          "escanos": 3
         },
         {
           "siglas": "B.N.G.",
           "nombre": "BLOQUE NACIONALISTA GALEGO",
           "grupo": "109",
           "votos": 135365,
-          "escanos": 2
+          "escanos": 1
         },
         {
           "siglas": "VOX",

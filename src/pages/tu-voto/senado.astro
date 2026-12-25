@@ -44,18 +44,20 @@ const porNombre = [...provincias].sort((a, b) => a.slug.localeCompare(b.slug, 'e
 
   {res2026.total.length > 0 && (
     <section class="res-26" aria-labelledby="res-26-titulo">
-      <h2 id="res-26-titulo">{res2026.provisional ? 'Resultado provisional' : 'Resultado definitivo'}</h2>
-      <p class="suave">{res2026.provisional && `Escrutado el ${res2026.escrutado.toLocaleString('es-ES')} % · `}{elegidos} senadores elegidos por los votantes</p>
+      <h2 id="res-26-titulo">{!res2026.provisional ? 'Resultado definitivo' : res2026.escanosOficiales ? 'Senadores elegidos' : 'Resultado provisional'}</h2>
+      <p class="suave">{res2026.provisional && !res2026.escanosOficiales && `Escrutado el ${res2026.escrutado.toLocaleString('es-ES')} % · `}{elegidos} senadores elegidos por los votantes</p>
       {res2026.provisional && (
         <p class="suave">
-          Falta el escrutinio general de las juntas electorales, que suma el voto de los residentes en el extranjero y puede cambiar el reparto de algún senador.
+          {res2026.escanosOficiales
+            ? 'El reparto es el oficial, según la lista de senadores electos del Senado. Los votos de cada provincia son aún los provisionales: no incluyen los de los residentes en el extranjero.'
+            : 'Falta el escrutinio general de las juntas electorales, que suma el voto de los residentes en el extranjero y puede cambiar el reparto de algún senador.'}
           <Fuente de="loreg" detalle="arts. 75 y 103" />
         </p>
       )}
       <ul class="res-26-lista">
         {res2026.total.map((t) => <li><span>{t.siglas}</span><strong class="cifra">{t.senadores}</strong></li>)}
       </ul>
-      <span class="fuente-26">Fuente: <a href={res2026.fuente.url} target="_blank" rel="noopener">{res2026.fuente.nombre}</a>, con sus siglas y agrupaciones</span>
+      <span class="fuente-26">Fuente: <a href={res2026.fuente.url} target="_blank" rel="noopener">{res2026.fuente.nombre}</a>, con sus siglas y agrupaciones{res2026.escanosOficiales && <>, y <a href={res2026.escanosOficiales.url} target="_blank" rel="noopener">{res2026.escanosOficiales.nombre}</a></>}</span>
     </section>
   )}
 

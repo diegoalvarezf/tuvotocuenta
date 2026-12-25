@@ -42,7 +42,21 @@ function resumen2023(c) {
 // Resultado del Congreso del 29 de noviembre de 2026 en una provincia o en toda España: votos, porcentaje y escaños
 // Mientras el resultado es provisional falta el escrutinio general (LOREG, arts. 75 y 103), que suma el voto exterior
 const PENDIENTE = 'Falta el escrutinio general de las juntas electorales, que suma el voto de los residentes en el extranjero y puede cambiar el reparto';
-const estado = (r) => (r.provisional ? `Resultado provisional, con el ${String(r.escrutado).replace('.', ',')} % escrutado. ${PENDIENTE}` : 'Resultado definitivo');
+// Con escanosOficiales, el reparto ya es el de las listas del Congreso y del Senado; solo los votos siguen siendo provisionales
+const OFICIALES = 'Escaños oficiales, según la lista de miembros de la cámara. Votos provisionales: no incluyen los de los residentes en el extranjero';
+const estado = (r, conPct = true) => {
+  if (!r.provisional) return 'Resultado definitivo';
+  if (r.escanosOficiales) return OFICIALES;
+  return `Resultado provisional${conPct ? `, con el ${String(r.escrutado).replace('.', ',')} % escrutado` : ''}. ${PENDIENTE}`;
+};
+const notaSuplentes = (r, id) => {
+  const s = (r.escanosOficiales?.suplentes ?? []).filter((x) => x.provincia === id);
+  return s.length && { nota: s.map((x) => `En la lista del Senado, el escaño de ${x.elegido} lo ocupa ${x.ocupa}, que figuraba como suplente en su candidatura.`).join(" ") };
+};
+const notaCambio = (r, id) => {
+  const c = r.escanosOficiales?.cambios?.find((x) => x.provincia === id);
+  return c && { nota: `Con los votos provisionales el último escaño sería de ${c.de}; en la lista oficial del Congreso es de ${c.a}.` };
+};
 function resumenCongreso(r) {
   const pct = (v) => Math.round((v / r.votosValidos) * 1000) / 10;
   const con = r.candidaturas.filter((c) => c.escanos > 0 || c.votos / r.votosValidos >= 0.01);
@@ -114,7 +128,7 @@ export function crearCandidaturas(congreso, senado, escanos, resultados2023, sen
         candidaturas: c.candidaturas.map((k) => ({ candidatura: k.texto, cabeza_de_lista: k.candidatos[0], personas_en_la_lista: k.candidatos.length })),
       };
       const r26 = congreso2026?.provincias.find((x) => x.id === p.id);
-      if (r26) salida.congreso.resultado_2026 = { id: idCandidaturas(p.id, 'congreso2026'), estado: estado(congreso2026), ...resumenCongreso(r26) };
+      if (r26) salida.congreso.resultado_2026 = { id: idCandidaturas(p.id, 'congreso2026'), estado: estado(congreso2026), ...notaCambio(congreso2026, p.id), ...resumenCongreso(r26) };
     }
     if (camara !== 'congreso') {
       const s = senado.provincias.find((x) => x.id === p.id);
@@ -135,7 +149,8 @@ export function crearCandidaturas(congreso, senado, escanos, resultados2023, sen
         const c26 = s26.circunscripciones.filter((c) => !lugar.isla || c.isla === lugar.isla);
         salida.senado.resultado_2026 = {
           id: idCandidaturas(p.id, 'senado2026'),
-          estado: senadoRes2026.provisional ? `Resultado provisional. ${PENDIENTE}` : 'Resultado definitivo',
+          estado: estado(senadoRes2026, false),
+          ...notaSuplentes(senadoRes2026, p.id),
           circunscripciones: c26.map((c) => ({ ...resumen2023(c), ...(senadoRes2026.provisional && { porcentaje_escrutado: c.escrutado }) })),
         };
       }
@@ -167,7 +182,7 @@ export function crearCandidaturas(congreso, senado, escanos, resultados2023, sen
       return {
         partido: `${nombreCamara} 2026 · ${donde}`,
         origen: `Resultado del ${nombreCamara} en ${donde} · ${datos.fuente.nombre}`,
-        cita: `${estado(datos)} de las elecciones del 29 de noviembre de 2026 al ${nombreCamara} en ${donde}.`,
+        cita: `Elecciones del 29 de noviembre de 2026 al ${nombreCamara} en ${donde}. ${estado(datos)}.`,
         pagina: null,
         enlace: p26 ? `/tu-voto/${p26.slug}#${camara === 'congreso2026' ? 'resultado' : 'senado-2026'}` : camara === 'congreso2026' ? '/' : '/tu-voto/senado',
         textoEnlace: 'Ver el resultado completo',

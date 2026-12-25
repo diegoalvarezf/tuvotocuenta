@@ -1,6 +1,7 @@
 {
  "escrutado": 99.36,
  "provisional": true,
+ "escanosOficiales": {"nombre":"Senado de España, senadores electos por circunscripciones","url":"https://www.senado.es/web/composicionorganizacion/senadores/composicionsenado/consultaprocedenciageografica/electoscircunscripciones/index.html","consultado":"2026-12-24","suplentes":[{"provincia":"08","elegido":"Gabriel Colomé Garcia","ocupa":"Beatriz Moreno Martín"}]},
  "actualizado": "2026-11-30T04:20:47.011+00:00",
  "total": [
   {

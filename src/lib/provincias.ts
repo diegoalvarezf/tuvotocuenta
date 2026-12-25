@@ -19,6 +19,9 @@ export interface Resultados2026 {
   provisional: boolean;
   actualizado: string;
   fuente: { nombre: string; url: string };
+  // Escaños según la lista de diputados del Congreso, mientras los votos siguen siendo los provisionales de Interior.
+  // «cambios»: último escaño que pasó de una candidatura a otra respecto al reparto con los votos provisionales
+  escanosOficiales?: { nombre: string; url: string; consultado: string; cambios: { provincia: string; de: string; a: string }[] };
   // Total nacional que da Interior, con las candidaturas agrupadas por partido
   total?: { censo: number; votantes: number; blanco: number; nulos: number; votosValidos: number; candidaturas: Candidatura[] };
   provincias: DatosProvincia[];

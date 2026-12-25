@@ -33,6 +33,7 @@ const reparto = [...grupos.values()].map((g) => {
 // Resultado del 29 de noviembre, si ya se ha cargado: el total nacional que da Interior
 const NOMBRES_2026: Record<string, string> = { FA: 'Frente Amplio', VOX: 'Vox', PODEMOS: 'Podemos', JxCat: 'Junts', 'EAJ-PNV': 'PNV', 'EH BILDU': 'EH Bildu', 'B.N.G.': 'BNG', 'CCa-1ºCAN': 'CCa' };
 const t26 = resultados2026?.total;
+const oficiales = resultados2026?.escanosOficiales;
 const reparto26 = t26 ? t26.candidaturas.filter((c) => c.escanos > 0).map((c) => ({ siglas: c.siglas, nombre: NOMBRES_2026[c.siglas] ?? c.siglas, escanos: c.escanos, votos: c.votos })) : [];
 const hora26 = resultados2026
   ? new Date(resultados2026.actualizado).toLocaleString('es-ES', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Madrid' })
@@ -71,13 +72,15 @@ const senadores = senado2026.provincias.flatMap((p) => p.circunscripciones).redu
   {t26 && resultados2026 && (
     <section class="congreso resultado" aria-labelledby="resultado-titulo">
       <p class="antetitulo">Elecciones del 29 de noviembre</p>
-      <h2 id="resultado-titulo">{resultados2026.provisional ? 'Resultado provisional' : 'Resultado definitivo'}</h2>
+      <h2 id="resultado-titulo">{!resultados2026.provisional ? 'Resultado definitivo' : oficiales ? 'Escaños oficiales, votos provisionales' : 'Resultado provisional'}</h2>
       <p class="estado suave">
-        {resultados2026.provisional && `Escrutado el ${resultados2026.escrutado.toLocaleString('es-ES')} % · `}actualizado el {hora26}
+        {resultados2026.provisional && `${oficiales ? 'Votos: escrutado' : 'Escrutado'} el ${resultados2026.escrutado.toLocaleString('es-ES')} % · `}actualizado el {hora26}
       </p>
       {resultados2026.provisional && (
         <p class="aviso-26 suave">
-          Falta el escrutinio general de las juntas electorales, que suma el voto de los residentes en el extranjero y puede cambiar el reparto de algún escaño.
+          {oficiales
+            ? 'Los escaños son los oficiales, según la lista de diputados del Congreso. Los votos son aún los provisionales: no incluyen los de los residentes en el extranjero.'
+            : 'Falta el escrutinio general de las juntas electorales, que suma el voto de los residentes en el extranjero y puede cambiar el reparto de algún escaño.'}
           <Fuente de="loreg" detalle="arts. 75 y 103" />
         </p>
       )}
@@ -98,7 +101,7 @@ const senadores = senado2026.provincias.flatMap((p) => p.circunscripciones).redu
           ))}
         </tbody>
       </table>
-      <span class="fuente-26">Fuente: <a href={resultados2026.fuente.url} target="_blank" rel="noopener">{resultados2026.fuente.nombre}</a></span>
+      <span class="fuente-26">Fuente: <a href={resultados2026.fuente.url} target="_blank" rel="noopener">{resultados2026.fuente.nombre}</a>{oficiales && <> (votos) y <a href={oficiales.url} target="_blank" rel="noopener">{oficiales.nombre}</a> (escaños)</>}</span>
       <p class="pie-grafico suave">En 2023: {en2023}.</p>
       <Fuente de="resultados2023" calculo />
       <a class="a-senado" href="/tu-voto"><span class="subrayado">El resultado en tu provincia</span> <span aria-hidden="true">→</span></a>
